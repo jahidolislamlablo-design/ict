@@ -222,7 +222,7 @@
     "correctAnswer": "! DOCTYPE html >",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.144Z",
-    "liveExamNo": "Live Exam 51"
+    "liveExamNo": ""
   },
   {
     "chapters": [],
@@ -9876,14 +9876,12 @@
     "correctAnswer": "ন্যানোটেকনোলজি",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.435Z",
-    "liveExamNo": "Live Exam 15, Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47",
       "Model Test 49",
-      "Live Exam 49",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 49"
     ],
     "boardNames": [
       "Chattogram Board"
@@ -11088,7 +11086,7 @@
     "boardName": "",
     "examYear": "2024",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "কৃত্রিম বুদ্ধিমত্তায় ব্যবহৃত হয় কোন প্রোগ্রামিং ভাষা? [ঢা.বো.'২৪]",
     "options": [
       "COBOL",
@@ -11099,11 +11097,7 @@
     "correctAnswer": "PROLOG",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.453Z",
-    "liveExamNo": "Live Exam 51",
-    "modelTestNos": [
-      "Model Test 51",
-      "Live Exam 51"
-    ]
+    "liveExamNo": ""
   },
   {
     "chapters": [],
@@ -17299,7 +17293,7 @@
     "boardName": "",
     "examYear": "2024",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "নিচের উদ্দীপকটি পড় এবং  প্রশ্নের উত্তর দাও:  [ব.বো. ২৪]\nআরিয়া স্কেলে পন্য উৎপাদন নিয়ে গবেষণা করে। তাদের উৎপাদিত পণ্য সূক্ষ্ণ, ছোট হলেও মজবুত ও টেকসই হয়। হাজিরার জন্য অফিসে তাকে একটি ডিভাইসে হাতের আঙ্গুলের ছাদ দিতে হয়।\nউদ্দীপকে ডিভাইসটি নিচের কোন প্রযুক্তির সাথে সম্পর্কিত",
     "options": [
       "কৃত্রিম বুদ্ধিমত্তু",
@@ -17310,12 +17304,10 @@
     "correctAnswer": "বায়োমেট্রিক",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.545Z",
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 47",
-      "Live Exam 47",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 47"
     ]
   },
   {
@@ -19444,7 +19436,7 @@
     "boardName": "",
     "examYear": "2016",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "বিশ্বগ্রামের কারণে-        \t[সি.বো '১৬]",
     "options": [
       "বাস্তব সামাজিক যোগাযোগ হ্রাস পায়",
@@ -19455,11 +19447,7 @@
     "correctAnswer": "বাস্তব সামাজিক যোগাযোগ হ্রাস পায়",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.570Z",
-    "liveExamNo": "Live Exam 51",
-    "modelTestNos": [
-      "Model Test 51",
-      "Live Exam 51"
-    ]
+    "liveExamNo": ""
   },
   {
     "chapters": [],
@@ -19922,7 +19910,7 @@
     "boardName": "ঢাকা বোর্ড",
     "examYear": "2016",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "বিশ্বগ্রাম ধারণার সাথে কোন বিষয়টি বিশেষভাবে সম্পৃক্ত? \t[ঢা.বো.'১৬]",
     "options": [
       "গ্রামের সাথে শহররে সহজ যোগাযোগ",
@@ -19934,12 +19922,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.576Z",
     "__v": 1,
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 46",
-      "Live Exam 46",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 46"
     ]
   },
   {
@@ -22301,7 +22287,7 @@
     "boardName": "কুমিল্লা বোর্ড",
     "examYear": "2016",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "সাধারনভাবে ভার্চুয়াল রিয়েলিটির পরিবেশ হলো- \t[কু.বো.১৬]",
     "options": [
       "এক-মাত্রিক",
@@ -22312,11 +22298,7 @@
     "correctAnswer": "ত্রি-মাত্রিক",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.605Z",
-    "liveExamNo": "Live Exam 51",
-    "modelTestNos": [
-      "Model Test 51",
-      "Live Exam 51"
-    ]
+    "liveExamNo": ""
   },
   {
     "chapters": [],
@@ -23726,7 +23708,7 @@
     "boardName": "কুমিল্লা বোর্ড",
     "examYear": "2023",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "রোবটিক্স কী? \t\t[কু.বো.'২৩]",
     "options": [
       "বোবট বিজ্ঞান",
@@ -23737,12 +23719,10 @@
     "correctAnswer": "বোবট বিজ্ঞান",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.621Z",
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 47",
-      "Live Exam 47",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 47"
     ]
   },
   {
@@ -24679,7 +24659,7 @@
     "boardName": "চট্টগ্রাম বোর্ড",
     "examYear": "2017",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "কোন পদ্ধতিতে Actuator ব্যবহৃত হয়? \t[চ.বো.'১৭]",
     "options": [
       "জেনেটিক ইঞ্জিনিয়ারিং",
@@ -24691,12 +24671,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.634Z",
     "__v": 1,
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 41",
-      "Live Exam 41",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 41"
     ]
   },
   {
@@ -38325,7 +38303,7 @@
     "boardName": "রাজশাহী বোর্ড",
     "examYear": "2016",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "কর্মসংস্থানের জন্য বর্তমানে- \t \t[রা.বো.'১৬]\ni. ঘরে বসেই কাজ পাওয়া যায়\n\nii. ইন্টারনেট সুবিধা নেওয়া যায়\niii. বিভিন্ন Iয়েব সুবিধা নেওয়া যায়\n\nনিচের কোনটি সঠিক?",
     "options": [
       "i ও ii",
@@ -38337,11 +38315,7 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.815Z",
     "__v": 1,
-    "liveExamNo": "Live Exam 51",
-    "modelTestNos": [
-      "Model Test 51",
-      "Live Exam 51"
-    ]
+    "liveExamNo": ""
   },
   {
     "chapters": [],
@@ -47442,7 +47416,7 @@
     "boardName": "",
     "examYear": "2016",
     "testPaperName": "",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "নিচের উদ্দীপকটি পড়ে এবং  প্রশ্নের উত্তর দাও:\nচার বন্ধু ভিন্ন ভিন্ন কোম্পানিতে কর্মকর্তা হিসেবে কর্মরত। এদের অফিসের প্রবেশ পথে কাউকে হাতের আঙুল বা কাউকে সম্পূর্ণ হাত একটি যন্ত্রের ওপর রেখে অফিসে ঢুকতে হয়। কাউকে একটি ক্যামেরার সামনে কয়েক মুহূর্ত রাখতে হয়। এদের প্রত্যেকের দাবি হচ্ছে, অফিসের উপস্থিতি I নিরাপত্তা নিশ্চিতকরণে স্ব-স্ব অফিসে ব্যবহৃহ পদ্ধতি অধিক কার্যকর। \t\t[চ.বো.'১৬]\nউদ্দীপকে অফিসের প্রবেশ পথে কোন প্রযুক্তি ব্যবহার করা হয়েছে?",
     "options": [
       "ভার্চুয়াল রিয়েলিটি",
@@ -47453,12 +47427,10 @@
     "correctAnswer": "বায়োমেট্রিক্স",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.953Z",
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 47",
-      "Live Exam 47",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 47"
     ]
   },
   {
@@ -61368,7 +61340,7 @@
     "boardName": "",
     "examYear": "2017",
     "testPaperName": "টেস্ট পেপার ২০২৬",
-    "modelTestNo": "Model Test 51",
+    "modelTestNo": "",
     "question": "বায়োমেট্রিক্স কোথায় ব্যবহৃত হয় ?",
     "options": [
       "চিকিৎসা বিজ্ঞানে",
@@ -61379,16 +61351,14 @@
     "correctAnswer": "ব্যক্তি শনাক্তকরণে",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.264Z",
-    "liveExamNo": "Live Exam 51",
+    "liveExamNo": "",
     "modelTestNos": [
       "Model Test 43",
       "Live Exam 43",
       "Model Test 44",
       "Live Exam 44",
       "Model Test 41",
-      "Live Exam 41",
-      "Model Test 51",
-      "Live Exam 51"
+      "Live Exam 41"
     ]
   },
   {
