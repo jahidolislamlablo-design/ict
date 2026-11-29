@@ -577,7 +577,7 @@ async function startExam(testTitle, durationMins = 25, examNo = '', forceRestart
         }
         if (dbQuestions && dbQuestions.length > 0) {
             // মডেল টেস্টের নির্ধারিত প্রশ্ন সংখ্যা (ডিফল্ট ২৫) অনুযায়ী কাটছাঁট
-            const limit = totalQuestions || 25;
+            const limit = (examItem && examItem.totalQuestions) ? Number(examItem.totalQuestions) : 25;
             if (dbQuestions.length > limit) {
                 dbQuestions = dbQuestions.slice(0, limit);
             }
