@@ -914,9 +914,12 @@ function readJsonDatabase(filename) {
 
 function writeJsonDatabase(filename, data) {
   const destDirs = [
-    path.join(__dirname, 'database'),
-    'C:/Users/taibu/OneDrive/Desktop/Antygravity project/ict-easy-learning/database'
+    path.join(__dirname, 'database')
   ];
+  if (process.platform === 'win32') {
+    const winAlt = 'C:/Users/taibu/OneDrive/Desktop/Antygravity project/ict-easy-learning/database';
+    if (fs.existsSync(winAlt)) destDirs.push(winAlt);
+  }
   const jsonStr = JSON.stringify(data, null, 2);
   destDirs.forEach(dir => {
     try {
@@ -2968,15 +2971,17 @@ app.post('/api/git-sync', requireAdmin, (req, res) => {
 // ডাটাবেজ ব্যাকআপ ডাউনলোড এন্ডপয়েন্ট (GET /api/admin/export/:file)
 app.get('/api/debug-git', requireAdmin, (req, res) => {
   const repoDir = __dirname;
-  execGit('git status --porcelain -uall && git diff --name-only && git remote -v', { cwd: repoDir }, (err, stdout, stderr) => {
+  const token = (process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '').trim();
+  const remoteUrl = token ? `https://${token}@github.com/jahidolislamlablo-design/ict.git` : 'origin';
+  const cmd = `git add database/ && git diff --cached --name-only && git push --dry-run ${remoteUrl} main`;
+  execGit(cmd, { cwd: repoDir, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } }, (err, stdout, stderr) => {
     res.json({
       success: !err,
       err: err ? err.message : null,
       stdout,
       stderr,
       cwd: repoDir,
-      gitExists: fs.existsSync(path.join(repoDir, '.git')),
-      hasGitHubToken: !!(process.env.GITHUB_TOKEN || process.env.GH_TOKEN)
+      tokenLength: token.length
     });
   });
 });
