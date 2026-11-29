@@ -217,13 +217,15 @@ const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/ict_easy_l
 let isConnected = false;
 mongoose.set('bufferCommands', false);
 
-mongoose.connection.on('connected', () => {
+mongoose.connection.on('connected', async () => {
   isConnected = true;
   console.log('----------------------------------------------------');
-  seedInitialModelTestsIfEmpty();
-  seedInitialStudentsIfEmpty();
-  console.log('âœ… ICT Easy Learning Database Connected Successfully!');
-  console.log(`ðŸ“¡ Database URI: ${MONGO_URI}`);
+  await seedInitialMcqsIfEmpty();
+  await seedInitialCqsIfEmpty();
+  await seedInitialModelTestsIfEmpty();
+  await seedInitialStudentsIfEmpty();
+  console.log('✅ ICT Easy Learning Database Connected Successfully!');
+  console.log(`📡 Database URI: ${MONGO_URI}`);
   console.log('----------------------------------------------------');
 });
 
@@ -642,18 +644,58 @@ function syncImageFileToFrontend(filename) {
   });
 }
 
-// অটোমেটিক গিট সিঙ্ক (GitHub Pages আপডেট)
+// অটোমেটিক গিট সিঙ্ক (GitHub Pages আপডেট ও স্থায়ী ক্লাউড প্রিজার্ভেশন)
 const { exec: execGit } = require('child_process');
 let gitSyncTimer = null;
+
+function getGitRemotePushUrl(customToken) {
+  const token = (customToken || process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '').trim();
+  if (token) {
+    return `https://${token}@github.com/jahidolislamlablo-design/ict.git`;
+  }
+  return 'origin';
+}
+
+function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToStage = 'database/', customToken } = {}, callback) {
+  const repoDir = __dirname;
+  if (!fs.existsSync(path.join(repoDir, '.git'))) {
+    if (callback) callback(new Error('No .git directory found'));
+    return;
+  }
+
+  const escapedMsg = (commitMsg || 'Update ICT data').replace(/"/g, '\\"');
+  const remoteUrl = getGitRemotePushUrl(customToken);
+  const setupConfig = 'git config user.name "ICT Easy Learning Admin" && git config user.email "admin@icteasylearning.com"';
+  const stageCmd = `git add ${filesToStage} && git status --porcelain`;
+
+  execGit(stageCmd, { cwd: repoDir }, (stErr, stdout) => {
+    if (stErr) {
+      if (callback) callback(stErr);
+      return;
+    }
+    const hasChanges = stdout && stdout.trim().length > 0;
+    if (!hasChanges) {
+      if (callback) callback(null, 'No changes to commit');
+      return;
+    }
+
+    const commitAndPushCmd = `${setupConfig} && git commit -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
+    execGit(commitAndPushCmd, { cwd: repoDir }, (error, pStdout, pStderr) => {
+      if (error) {
+        console.warn('⚠️ Git push notice:', pStderr || error.message);
+        if (callback) callback(error, pStderr);
+      } else {
+        console.log('✅ Git push succeeded to main branch:', (pStdout || '').trim().split('\n').pop());
+        if (callback) callback(null, pStdout);
+      }
+    });
+  });
+}
+
 function triggerGitPushDebounced(commitMsg = 'Auto sync dashboard updates') {
   if (gitSyncTimer) clearTimeout(gitSyncTimer);
   gitSyncTimer = setTimeout(() => {
-    const cmd = `git add database/ uploads/ && git commit -m "${commitMsg}" && git -c http.version=HTTP/1.1 push origin main`;
-    execGit(cmd, { cwd: __dirname }, (error, stdout) => {
-      if (!error) {
-        console.log('✅ Git sync auto-completed:', stdout.trim().split('\n').pop());
-      }
-    });
+    runGitPush({ commitMsg, filesToStage: 'database/ uploads/' });
   }, 4000);
 }
 
@@ -1215,24 +1257,7 @@ async function moveToTrash(itemType, originalId, title, details, data) {
 
 // অটো গিট পুশ হেল্পার (GitHub Pages এ অটোমেটিক সিঙ্ক করার জন্য)
 function autoPushToGitHub(commitMsg = 'Update ICT learning data & PDFs') {
-  const repoDir = __dirname;
-  if (!fs.existsSync(path.join(repoDir, '.git'))) return;
-
-  exec('git add . && git status --porcelain', { cwd: repoDir }, (stErr, stdout) => {
-    if (stErr) return;
-    const hasChanges = stdout && stdout.trim().length > 0;
-    if (!hasChanges) return;
-
-    const escapedMsg = commitMsg.replace(/"/g, '\"');
-    const cmd = `git commit -m "${escapedMsg}" && git push origin main`;
-    exec(cmd, { cwd: repoDir }, (error, stdout, stderr) => {
-      if (error) {
-        console.warn('Auto GitHub push notice:', stderr || error.message);
-      } else {
-        console.log('✅ GitHub Pages-এ সফলভাবে ডেটা পুশ ও সিঙ্ক হয়েছে!');
-      }
-    });
-  });
+  runGitPush({ commitMsg, filesToStage: 'database/' });
 }
 
 // ফাইল সিঙ্ক হেল্পার: আপলোড করা PDF ফাইল ফ্রন্টএন্ড ও গিটহাব পেজেস ডিরেক্টরিতে কপি করা
@@ -1343,6 +1368,72 @@ async function syncDatabaseJson(type = 'all') {
   }
 }
 
+
+// প্রাথমিক MCQ সিডিং (যদি ডাটাবেজে MCQ না থাকে)
+async function seedInitialMcqsIfEmpty() {
+  try {
+    if (!isConnected) return;
+    const count = await Mcq.countDocuments();
+    if (count === 0) {
+      const jsonPath = path.join(__dirname, 'database', 'mcqs.json');
+      if (fs.existsSync(jsonPath)) {
+        const raw = fs.readFileSync(jsonPath, 'utf8');
+        const list = JSON.parse(raw);
+        if (Array.isArray(list) && list.length > 0) {
+          const toInsert = list.map(item => {
+            const copy = { ...item };
+            if (copy._id && mongoose.Types.ObjectId.isValid(copy._id)) {
+              copy._id = new mongoose.Types.ObjectId(copy._id);
+            } else {
+              delete copy._id;
+            }
+            return copy;
+          });
+          const chunkSize = 500;
+          for (let i = 0; i < toInsert.length; i += chunkSize) {
+            await Mcq.insertMany(toInsert.slice(i, i + chunkSize), { ordered: false });
+          }
+          console.log(`✅ [MCQ Seed] ${toInsert.length}টি MCQ সফলভাবে MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
+        }
+      }
+    }
+  } catch (err) {
+    console.warn('seedInitialMcqsIfEmpty warning:', err.message);
+  }
+}
+
+// প্রাথমিক CQ সিডিং (যদি ডাটাবেজে CQ না থাকে)
+async function seedInitialCqsIfEmpty() {
+  try {
+    if (!isConnected) return;
+    const count = await Cq.countDocuments();
+    if (count === 0) {
+      const jsonPath = path.join(__dirname, 'database', 'cqs.json');
+      if (fs.existsSync(jsonPath)) {
+        const raw = fs.readFileSync(jsonPath, 'utf8');
+        const list = JSON.parse(raw);
+        if (Array.isArray(list) && list.length > 0) {
+          const toInsert = list.map(item => {
+            const copy = { ...item };
+            if (copy._id && mongoose.Types.ObjectId.isValid(copy._id)) {
+              copy._id = new mongoose.Types.ObjectId(copy._id);
+            } else {
+              delete copy._id;
+            }
+            return copy;
+          });
+          const chunkSize = 500;
+          for (let i = 0; i < toInsert.length; i += chunkSize) {
+            await Cq.insertMany(toInsert.slice(i, i + chunkSize), { ordered: false });
+          }
+          console.log(`✅ [CQ Seed] ${toInsert.length}টি CQ সফলভাবে MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
+        }
+      }
+    }
+  } catch (err) {
+    console.warn('seedInitialCqsIfEmpty warning:', err.message);
+  }
+}
 
 // প্রাথমিক মডেল টেস্ট সিডিং (যদি ডাটাবেজে মডেল টেস্ট না থাকে)
 async function seedInitialModelTestsIfEmpty() {
@@ -1601,10 +1692,17 @@ app.get('/api/health', (req, res) => {
       }
     }
   }
+  const hasToken = !!(process.env.GITHUB_TOKEN || process.env.GH_TOKEN);
   res.status(200).json({
     success: true,
     status: 'online',
     port: PORT,
+    databaseConnected: isConnected,
+    dbType: isConnected ? 'MongoDB Atlas' : 'Local JSON File',
+    hasGitHubToken: hasToken,
+    storagePersistence: isConnected 
+      ? 'Permanent (Cloud MongoDB)' 
+      : (hasToken ? 'Permanent (GitHub Auto-Sync)' : 'Ephemeral (Requires MongoDB or GitHub Token)'),
     wifiIps,
     suggestedMobileUrl: wifiIps.length > 0 ? `http://${wifiIps[0]}:${PORT}/login.html` : `http://localhost:${PORT}/login.html`,
     timestamp: new Date()
@@ -2784,13 +2882,41 @@ app.post('/api/upload-image', requireAdmin, (req, res) => {
 // ------------------------------------------
 app.post('/api/git-sync', requireAdmin, (req, res) => {
   const commitMsg = (req.body && req.body.message) || 'Sync latest updates to GitHub Pages';
-  const cmd = `git add database/ uploads/ assets/ pages/ && git commit -m "${commitMsg}" && git -c http.version=HTTP/1.1 push origin main`;
-  execGit(cmd, { cwd: __dirname }, (error, stdout, stderr) => {
+  const customToken = req.body && req.body.githubToken;
+  runGitPush({
+    commitMsg,
+    filesToStage: 'database/ uploads/ assets/ pages/',
+    customToken
+  }, (error, output) => {
     if (error) {
-      return res.status(500).json({ success: false, message: 'Git sync error: ' + error.message, details: stderr });
+      return res.status(500).json({
+        success: false,
+        message: 'গিটহাব সিঙ্ক ব্যর্থ হয়েছে: ' + (error.message || 'Authentication error'),
+        details: output
+      });
     }
-    res.status(200).json({ success: true, message: 'সফলভাবে গিটহাবে পুশ ও লাইভ করা হয়েছে!', output: stdout });
+    res.status(200).json({
+      success: true,
+      message: '✅ সফলভাবে গিটহাবে পুশ ও স্থায়ীভাবে সংরক্ষণ করা হয়েছে!',
+      output: output || 'Updated'
+    });
   });
+});
+
+// ডাটাবেজ ব্যাকআপ ডাউনলোড এন্ডপয়েন্ট (GET /api/admin/export/:file)
+app.get('/api/admin/export/:file', requireAdmin, (req, res) => {
+  const allowed = ['mcqs.json', 'cqs.json', 'students.json', 'model_tests.json', 'exam_results.json', 'trash.json'];
+  const file = req.params.file.endsWith('.json') ? req.params.file : `${req.params.file}.json`;
+  if (!allowed.includes(file)) {
+    return res.status(400).json({ success: false, message: 'অননুমোদিত ফাইল রিকোয়েস্ট' });
+  }
+  const filePath = path.join(__dirname, 'database', file);
+  if (!fs.existsSync(filePath)) {
+    return res.status(404).json({ success: false, message: 'ফাইলটি পাওয়া যায়নি' });
+  }
+  res.setHeader('Content-Disposition', `attachment; filename="${file}"`);
+  res.setHeader('Content-Type', 'application/json');
+  res.download(filePath, file);
 });
 
 // ------------------------------------------

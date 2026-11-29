@@ -864,12 +864,15 @@
           <p>অ্যাডমিন ডাটা এন্ট্রি ও এডিট পোর্টাল (MCQ & CQ Management)</p>
         </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
         <a href="index.html" class="btn btn-secondary" style="padding: 0.35rem 0.85rem; font-size: 0.82rem; text-decoration: none;">
-          🌐 মূল ওয়েবসাইট দেখুন
+          🌐 মূল ওয়েবসাইট
         </a>
-        <button type="button" id="gitSyncNavBtn" class="btn" onclick="syncToGitHubPages(event)" style="padding: 0.35rem 0.85rem; font-size: 0.82rem; background: #059669; color: white; border-radius: 6px; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);" title="সর্বশেষ ডাটা ও পিডিএফ GitHub Pages এ লাইভ করুন">
-          🚀 লাইভ সাইটে সিঙ্ক (Git Push)
+        <button type="button" id="downloadBackupNavBtn" class="btn btn-secondary" onclick="downloadDatabaseBackup('mcqs.json')" style="padding: 0.35rem 0.85rem; font-size: 0.82rem;" title="সর্বশেষ mcqs.json ব্যাকআপ ফাইল ডাউনলোড করুন">
+          📥 ব্যাকআপ ডাউনলোড
+        </button>
+        <button type="button" id="gitSyncNavBtn" class="btn" onclick="syncToGitHubPages(event)" style="padding: 0.35rem 0.85rem; font-size: 0.82rem; background: #059669; color: white; border-radius: 6px; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);" title="সর্বশেষ ডাটা ও পিডিএফ GitHub-এ স্থায়ীভাবে সেভ করুন">
+          🚀 গিটহাবে সিঙ্ক (স্থায়ী সংরক্ষণ)
         </button>
         <div class="server-status" id="serverStatusBadge">
           <span class="status-dot" id="serverStatusDot"></span>
@@ -3119,10 +3122,38 @@
         btn.innerHTML = '⏳ সিঙ্ক হচ্ছে...';
       }
       try {
-        const res = await fetch(`${API_BASE}/api/git-sync`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Manual sync from Admin Panel' }) });
-        const data = await res.json();
+        let savedGhToken = localStorage.getItem('ICT_ADMIN_GH_TOKEN') || '';
+        let res = await fetch(`${API_BASE}/api/git-sync`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: 'Manual sync from Admin Panel',
+            githubToken: savedGhToken || undefined
+          })
+        });
+        let data = await res.json();
+
+        // If git-sync failed due to authentication/token, ask user for Personal Access Token
+        if (!res.ok && (!savedGhToken || (data.message && (data.message.includes('Authentication') || data.message.includes('Token') || data.message.includes('error'))))) {
+          const userToken = prompt('Render সার্ভারে GITHUB_TOKEN কনফিগার করা নেই। আপনার GitHub Personal Access Token (PAT) দিন (এটি আপনার ব্রাউজারে সুরক্ষিত থাকবে):', savedGhToken);
+          if (userToken && userToken.trim()) {
+            savedGhToken = userToken.trim();
+            localStorage.setItem('ICT_ADMIN_GH_TOKEN', savedGhToken);
+            if (btn) btn.innerHTML = '⏳ টোকেন দিয়ে সিঙ্ক হচ্ছে...';
+            res = await fetch(`${API_BASE}/api/git-sync`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                message: 'Manual sync from Admin Panel with PAT',
+                githubToken: savedGhToken
+              })
+            });
+            data = await res.json();
+          }
+        }
+
         if (res.ok && data.success) {
-          showToast('সফল!', data.message || 'GitHub Pages এ সফলভাবে সিঙ্ক হয়েছে!', 'success');
+          showToast('সফল!', data.message || 'GitHub-এ সফলভাবে সিঙ্ক ও স্থায়ী সংরক্ষণ হয়েছে!', 'success');
         } else {
           showToast('ত্রুটি', data.message || 'সিঙ্ক করতে সমস্যা হয়েছে', 'error');
         }
@@ -3133,6 +3164,49 @@
           btn.disabled = false;
           btn.innerHTML = originalText;
         }
+      }
+    }
+
+    async function downloadDatabaseBackup(filename = 'mcqs.json') {
+      try {
+        showToast('অপেক্ষা করুন', `${filename} ব্যাকআপ ডাউনলোড হচ্ছে...`, 'info');
+        const token = localStorage.getItem(ADMIN_TOKEN_KEY);
+        const headers = {};
+        if (token) headers['Authorization'] = `Bearer ${token}`;
+
+        let blob = null;
+        try {
+          const res = await fetch(`${API_BASE}/api/admin/export/${filename}`, { headers });
+          if (res.ok) {
+            blob = await res.blob();
+          }
+        } catch (e) {}
+
+        if (!blob) {
+          const apiType = filename.replace('.json', '');
+          const apiRes = await fetch(`${API_BASE}/api/${apiType}`, { headers });
+          if (apiRes.ok) {
+            const data = await apiRes.json();
+            blob = new Blob([JSON.stringify(data.data || data, null, 2)], { type: 'application/json' });
+          }
+        }
+
+        if (blob) {
+          const url = window.URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          const dateStr = new Date().toISOString().slice(0, 10);
+          a.download = `backup_${filename.replace('.json', '')}_${dateStr}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          window.URL.revokeObjectURL(url);
+          showToast('সফল!', `${filename} ব্যাকআপ সফলভাবে ডাউনলোড হয়েছে!`, 'success');
+        } else {
+          showToast('ত্রুটি', 'ব্যাকআপ ডাউনলোড সম্ভব হয়নি', 'error');
+        }
+      } catch (err) {
+        showToast('ত্রুটি', 'ডাউনলোড ব্যর্থ: ' + err.message, 'error');
       }
     }
 
@@ -3155,15 +3229,19 @@
       }
     }
 
-        async function checkServerHealth() {
+    async function checkServerHealth() {
       const dot = document.getElementById('serverStatusDot');
       const text = document.getElementById('serverStatusText');
 
       try {
         let isOnline = false;
+        let healthData = null;
         try {
           const hRes = await fetch(`${API_BASE}/api/health`, { cache: 'no-cache' });
-          if (hRes.ok) isOnline = true;
+          if (hRes.ok) {
+            isOnline = true;
+            healthData = await hRes.json();
+          }
         } catch (hErr) {}
 
         if (!isOnline) {
@@ -3173,7 +3251,16 @@
 
         if (isOnline) {
           dot.className = 'status-dot online';
-          text.textContent = API_BASE ? `সার্ভার অনলাইন (${API_BASE.replace(/^https?:\/\//, '')})` : 'সার্ভার অনলাইন';
+          if (healthData && healthData.databaseConnected) {
+            text.innerHTML = '🟢 ক্লাউড DB (স্থায়ী)';
+            text.title = 'MongoDB Atlas সক্রিয় - সমস্ত তথ্য স্থায়ীভাবে ক্লাউডে সংরক্ষিত হচ্ছে।';
+          } else if (healthData && healthData.hasGitHubToken) {
+            text.innerHTML = '🟢 গিটহাব সিঙ্ক (স্থায়ী)';
+            text.title = 'GitHub Token সক্রিয় - সমস্ত পরিবর্তন সরাসরি গিটহাবে পুশ ও স্থায়ী হচ্ছে।';
+          } else {
+            text.innerHTML = '⚠️ অস্থায়ী মেমোরি মোড';
+            text.title = 'সতর্কতা: রেন্ডার স্লিপ হলে এডিট রিসেট হতে পারে। Render-এ GITHUB_TOKEN বা MONGO_URI সেট করুন অথবা ব্যাকআপ ডাউনলোড করুন।';
+          }
           updateCounts();
         } else {
           throw new Error('Server unreachable');
