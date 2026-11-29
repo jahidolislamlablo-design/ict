@@ -3134,8 +3134,8 @@
         let data = await res.json();
 
         // If git-sync failed due to authentication/token, ask user for Personal Access Token
-        if (!res.ok && (!savedGhToken || (data.message && (data.message.includes('Authentication') || data.message.includes('Token') || data.message.includes('error'))))) {
-          const userToken = prompt('Render সার্ভারে GITHUB_TOKEN কনফিগার করা নেই। আপনার GitHub Personal Access Token (PAT) দিন (এটি আপনার ব্রাউজারে সুরক্ষিত থাকবে):', savedGhToken);
+        if (!res.ok && (data.message && (data.message.includes('Authentication failed') || data.message.includes('Bad credentials') || data.message.includes('could not read Username')))) {
+          const userToken = prompt('GitHub অথেনটিকেশন সমস্যা। আপনার GitHub Personal Access Token দিন:', savedGhToken);
           if (userToken && userToken.trim()) {
             savedGhToken = userToken.trim();
             localStorage.setItem('ICT_ADMIN_GH_TOKEN', savedGhToken);

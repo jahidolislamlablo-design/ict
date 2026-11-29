@@ -666,28 +666,37 @@ function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToSt
   const escapedMsg = (commitMsg || 'Update ICT data').replace(/"/g, '\\"');
   const remoteUrl = getGitRemotePushUrl(customToken);
   const setupConfig = 'git config user.name "ICT Easy Learning Admin" && git config user.email "admin@icteasylearning.com"';
-  const stageCmd = `git add ${filesToStage} && git status --porcelain`;
+  const stageCmd = `git add ${filesToStage}`;
 
-  execGit(stageCmd, { cwd: repoDir }, (stErr, stdout) => {
+  execGit(stageCmd, { cwd: repoDir }, (stErr) => {
     if (stErr) {
       if (callback) callback(stErr);
       return;
     }
-    const hasChanges = stdout && stdout.trim().length > 0;
-    if (!hasChanges) {
-      if (callback) callback(null, 'No changes to commit');
-      return;
-    }
 
-    const commitAndPushCmd = `${setupConfig} && git commit -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
-    execGit(commitAndPushCmd, { cwd: repoDir }, (error, pStdout, pStderr) => {
-      if (error) {
-        console.warn('⚠️ Git push notice:', pStderr || error.message);
-        if (callback) callback(error, pStderr);
-      } else {
-        console.log('✅ Git push succeeded to main branch:', (pStdout || '').trim().split('\n').pop());
-        if (callback) callback(null, pStdout);
+    execGit('git diff --cached --name-only', { cwd: repoDir }, (diffErr, diffStdout) => {
+      const hasStaged = diffStdout && diffStdout.trim().length > 0;
+      if (!hasStaged) {
+        console.log('ℹ️ Git push: No new changes to commit (already up to date).');
+        if (callback) callback(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে (কোনো পরিবর্তন নেই)');
+        return;
       }
+
+      const commitAndPushCmd = `${setupConfig} && git commit -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
+      execGit(commitAndPushCmd, { cwd: repoDir }, (error, pStdout, pStderr) => {
+        if (error) {
+          const errOutput = pStderr || error.message;
+          if (errOutput && errOutput.includes('nothing to commit')) {
+            if (callback) callback(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে');
+            return;
+          }
+          console.warn('⚠️ Git push notice:', errOutput);
+          if (callback) callback(error, errOutput);
+        } else {
+          console.log('✅ Git push succeeded to main branch:', (pStdout || '').trim().split('\n').pop());
+          if (callback) callback(null, pStdout);
+        }
+      });
     });
   });
 }
