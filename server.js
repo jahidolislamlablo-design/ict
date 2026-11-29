@@ -3708,6 +3708,7 @@ app.post('/api/students/point', async (req, res) => {
         list.push(s);
       }
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
       if (!student) student = s;
     }
 
@@ -3853,6 +3854,7 @@ app.post('/api/results', async (req, res) => {
           sList.push(s);
         }
         fs.writeFileSync(studentsPath, JSON.stringify(sList, null, 2), 'utf8');
+        triggerGitPushDebounced('Update student exam results & rankings');
       } catch(e) {}
     }
 
@@ -4183,6 +4185,7 @@ app.post('/api/profile', async (req, res) => {
       student.isCurrentUser = true;
 
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
     }
 
     const safeUser = student.toObject ? student.toObject() : { ...student };
@@ -4319,6 +4322,8 @@ app.post('/api/auth/register', async (req, res) => {
       };
       list.unshift(newStudent);
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
+      triggerGitPushDebounced('Auto push new student registration: ' + cleanName);
 
       const token = signStudentToken(newStudent);
       return res.json({
@@ -4420,6 +4425,7 @@ app.post('/api/auth/sync-profile', async (req, res) => {
         if (numTests > (s.testsCompleted || 0)) s.testsCompleted = numTests;
       }
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
       if (!student) student = s;
     }
 
@@ -4511,6 +4517,7 @@ app.post('/api/auth/login', async (req, res) => {
         const list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
         list.forEach(s => s.isCurrentUser = (s._id === student._id || s.emailOrNumber === student.emailOrNumber));
         fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
       }
     }
 
@@ -4569,6 +4576,7 @@ app.post('/api/auth/reset-password', async (req, res) => {
       if (found) {
         found.password = hashedNewPass;
         fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
         if (!student) student = found;
       }
     }
@@ -4666,6 +4674,7 @@ app.delete('/api/users/:id', requireAdmin, async (req, res) => {
       if (target) studentName = target.name;
       list = list.filter(s => String(s._id) !== String(id) && s.emailOrNumber !== id && s.name !== id);
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
     }
     if (mongoose.connection.readyState === 1) {
       if (mongoose.Types.ObjectId.isValid(id)) {
@@ -4930,6 +4939,7 @@ async function syncCloudAccountsToMongo() {
                           createdAt: new Date().toISOString()
                         });
                         fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
                         console.log(`[Cloud Sync] নতুন অ্যাকাউন্ট students.json-এ যুক্ত হয়েছে: ${acc.name} (${num})`);
                       }
                     }

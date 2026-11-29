@@ -979,19 +979,39 @@ function continueAsGuest() {
 window.continueAsGuest = continueAsGuest;
 
 /**
- * পূর্ববর্তী সেশন চেক (যদি ইতিমধ্যে লগইন থাকে)
+ * পূর্ববর্তী সেশন চেক (যদি ইতিমধ্যে আসল অ্যাকাউন্টে লগইন থাকে)
  */
 function checkExistingSession() {
     const isLoggedIn = localStorage.getItem('ict_is_logged_in') === 'true';
+    let profile = null;
+    try {
+        profile = JSON.parse(localStorage.getItem('ict_student_profile') || 'null');
+    } catch(e) {}
+
+    const contact = profile ? String(profile.emailOrNumber || profile.email || '').trim() : '';
+    const hasValidAccount = isLoggedIn && profile && contact && contact.length >= 6 && !profile.isGuest;
+
+    if (!hasValidAccount) {
+        // গেস্ট মোডের পুরনো সমস্ত ক্যাশ মুছে ফেলা যাতে কোনো অবস্থাতেই গেস্টে প্রবেশ না করা যায়
+        try {
+            localStorage.removeItem('ict_is_logged_in');
+            localStorage.removeItem('ict_student_profile');
+            localStorage.removeItem('ict_auth_token');
+            localStorage.removeItem('ict_logged_in_user');
+            localStorage.removeItem('ict_remember_login');
+        } catch(e) {}
+        return;
+    }
+
     const params = new URLSearchParams(window.location.search);
     const forceShow = params.get('force') === 'true';
 
-    if (isLoggedIn && !forceShow) {
+    if (hasValidAccount && !forceShow) {
         const guestFooter = document.querySelector('.auth-guest-footer');
         if (guestFooter) {
             guestFooter.innerHTML = `
                 <button type="button" onclick="redirectToHome()" class="guest-link-btn" style="color: #0066FF; font-weight: 700;">
-                    <i class="fa-solid fa-house"></i> আপনি ইতিমধ্যে লগইন আছেন - হোম পেজে প্রবেশ করুন &rarr;
+                    <i class="fa-solid fa-house"></i> আপনি ইতিমধ্যে লগইন আছেন (${escapeHtml(profile.name || 'শিক্ষার্থী')}) - হোম পেজে প্রবেশ করুন &rarr;
                 </button>
             `;
         }

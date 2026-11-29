@@ -326,14 +326,38 @@ function initPreventPullToRefresh() {
 
 
 /**
- * ওয়েবসাইট প্রবেশ নিয়ন্ত্রণ ও অথেনটিকেশন চেক
+ * ওয়েবসাইট প্রবেশ নিয়ন্ত্রণ ও কঠোর অথেনটিকেশন চেক (গেস্ট মোড সম্পূর্ণ ব্লক)
  */
 function checkWebsiteAuthentication() {
     const isLoginPage = window.location.pathname.toLowerCase().includes('login.html');
     if (isLoginPage) return;
 
-    const isLoggedIn = localStorage.getItem('ict_is_logged_in') === 'true';
-    if (!isLoggedIn) {
+    let isValidUser = false;
+    try {
+        const isLoggedIn = localStorage.getItem('ict_is_logged_in') === 'true';
+        const profileRaw = localStorage.getItem('ict_student_profile');
+        if (isLoggedIn && profileRaw) {
+            const profile = JSON.parse(profileRaw);
+            const contact = String(profile.emailOrNumber || profile.email || '').trim();
+            // একজন আসল শিক্ষার্থীর অবশ্যই একটি ভ্যালিড মোবাইল নম্বর বা ইমেইল থাকবে (কমপক্ষে ৬ অক্ষর)
+            if (contact && contact.length >= 6 && !profile.isGuest && profile.name && profile.name.trim() !== '') {
+                isValidUser = true;
+            }
+        }
+    } catch (e) {
+        isValidUser = false;
+    }
+
+    if (!isValidUser) {
+        // গেস্ট মোডের সমস্ত ডেটা স্থায়ীভাবে মুছে ফেলা
+        try {
+            localStorage.removeItem('ict_is_logged_in');
+            localStorage.removeItem('ict_student_profile');
+            localStorage.removeItem('ict_auth_token');
+            localStorage.removeItem('ict_logged_in_user');
+            localStorage.removeItem('ict_remember_login');
+        } catch (e) {}
+
         let targetLogin = 'login.html';
         const isPages = window.location.pathname.includes('/pages/');
         if (isPages) {
@@ -348,6 +372,7 @@ function checkWebsiteAuthentication() {
     }
 }
 window.checkWebsiteAuthentication = checkWebsiteAuthentication;
+try { checkWebsiteAuthentication(); } catch(e) {}
 
 /**
  * গ্লোবাল হেডার প্রোফাইল ইনফো সিঙ্ক (সকল পেজের হেডারে নাম ও ছবি আপডেট)
