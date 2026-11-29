@@ -16,13 +16,18 @@ const app = express();
 const IS_PRODUCTION = process.env.NODE_ENV === 'production';
 app.set('trust proxy', 1);
 
-// সার্ভার স্টার্টআপে যদি পূর্বের ক্র্যাশ হওয়া কোনো git index.lock থাকে, তা স্বয়ংক্রিয়ভাবে মুছে ফেলা
+// সার্ভার স্টার্টআপে যদি পূর্বের ক্র্যাশ হওয়া কোনো git lock ফাইল থাকে, তা স্বয়ংক্রিয়ভাবে মুছে ফেলা
 try {
-  const staleGitLock = path.join(__dirname, '.git', 'index.lock');
-  if (fs.existsSync(staleGitLock)) {
-    fs.unlinkSync(staleGitLock);
-    console.log('🧹 Cleaned up stale .git/index.lock on server startup');
-  }
+  ['index.lock', 'config.lock', 'HEAD.lock'].forEach(lf => {
+    const p = path.join(__dirname, '.git', lf);
+    if (fs.existsSync(p)) {
+      fs.unlinkSync(p);
+      console.log(`🧹 Cleaned up stale .git/${lf} on server startup`);
+    }
+  });
+  // গিট ব্যবহারকারী কনফিগারেশন আগে থেকেই সেট করে রাখা
+  const { exec: runStartupGit } = require('child_process');
+  runStartupGit('git config user.name "ICT Easy Learning Admin" && git config user.email "admin@icteasylearning.com"', { cwd: __dirname }, () => {});
 } catch (e) {}
 
 // ==========================================
@@ -681,24 +686,24 @@ function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToSt
 
   isGitPushInProgress = true;
 
-  // ক্র্যাশ হওয়া বা আটকে থাকা .git/index.lock ফাইল স্বয়ংক্রিয়ভাবে ক্লিন করা
-  const lockFile = path.join(repoDir, '.git', 'index.lock');
-  try {
-    if (fs.existsSync(lockFile)) {
-      const stats = fs.statSync(lockFile);
-      if (Date.now() - stats.mtimeMs > 3000) {
-        fs.unlinkSync(lockFile);
-        console.log('🧹 Cleaned stale .git/index.lock before push operation');
-      }
-    }
-  } catch (e) {}
+  // ক্র্যাশ হওয়া বা আটকে থাকা .git/index.lock, config.lock ইত্যাদি স্বয়ংক্রিয়ভাবে ক্লিন করা
+  const clearGitLocks = () => {
+    ['index.lock', 'config.lock', 'HEAD.lock'].forEach(lf => {
+      try {
+        const p = path.join(repoDir, '.git', lf);
+        if (fs.existsSync(p)) {
+          fs.unlinkSync(p);
+          console.log(`🧹 Cleaned stale .git/${lf}`);
+        }
+      } catch (e) {}
+    });
+  };
+
+  clearGitLocks();
 
   const finish = (err, res) => {
     isGitPushInProgress = false;
-    // কাজ শেষ হলে লক ফাইল অবশিষ্ট থাকলে সরিয়ে দেওয়া
-    try {
-      if (fs.existsSync(lockFile)) fs.unlinkSync(lockFile);
-    } catch(e) {}
+    clearGitLocks();
 
     if (callback) callback(err, res);
 
@@ -712,20 +717,23 @@ function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToSt
 
   const escapedMsg = (commitMsg || 'Update ICT data').replace(/"/g, '\\"');
   const remoteUrl = getGitRemotePushUrl(customToken);
-  const setupConfig = 'git config user.name "ICT Easy Learning Admin" && git config user.email "admin@icteasylearning.com"';
   const stageCmd = `git add ${filesToStage}`;
   const execOpts = {
     cwd: repoDir,
     timeout: 30000,
-    env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }
+    env: {
+      ...process.env,
+      GIT_TERMINAL_PROMPT: '0',
+      GIT_AUTHOR_NAME: 'ICT Easy Learning Admin',
+      GIT_AUTHOR_EMAIL: 'admin@icteasylearning.com',
+      GIT_COMMITTER_NAME: 'ICT Easy Learning Admin',
+      GIT_COMMITTER_EMAIL: 'admin@icteasylearning.com'
+    }
   };
 
   execGit(stageCmd, execOpts, (stErr) => {
     if (stErr) {
-      // যদি লক সমস্যার কারণে add ফেইল করে, লক সরিয়ে একবার পুনরায় চেষ্টা করি
-      try {
-        if (fs.existsSync(lockFile)) fs.unlinkSync(lockFile);
-      } catch(e) {}
+      clearGitLocks();
       console.warn('⚠️ Git add warning:', stErr.message);
       return finish(stErr);
     }
@@ -737,7 +745,7 @@ function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToSt
         return finish(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে (কোনো পরিবর্তন নেই)');
       }
 
-      const commitAndPushCmd = `${setupConfig} && git commit -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
+      const commitAndPushCmd = `git commit --no-gpg-sign -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
       execGit(commitAndPushCmd, execOpts, (error, pStdout, pStderr) => {
         if (error) {
           const errOutput = pStderr || error.message;
@@ -3182,23 +3190,17 @@ app.post('/api/sync-github', requireAdmin, async (req, res) => {
 
   await syncDatabaseJson('all');
 
-  exec('git add . && git status --porcelain', { cwd: repoDir }, (stErr, stdout) => {
-    if (stErr) {
-      return res.status(500).json({ success: false, message: 'Git status ত্রুটি: ' + stErr.message });
+  runGitPush({
+    commitMsg: `Manual sync from Admin Dashboard [${new Date().toLocaleString()}]`,
+    filesToStage: 'database/ uploads/'
+  }, (pushErr, pushOut) => {
+    if (pushErr) {
+      return res.status(500).json({ success: false, message: 'Git push ত্রুটি: ' + pushErr.message, details: pushOut });
     }
-    const hasChanges = stdout && stdout.trim().length > 0;
-    const finalCmd = hasChanges
-      ? `git commit -m "Manual sync from Admin Dashboard [${new Date().toLocaleString()}]" && git push origin main`
-      : `git push origin main`;
-
-    exec(finalCmd, { cwd: repoDir }, (pushErr, pushOut, pushStderr) => {
-      if (pushErr) {
-        return res.status(500).json({ success: false, message: 'Git push ত্রুটি: ' + (pushStderr || pushErr.message) });
-      }
-      res.status(200).json({
-        success: true,
-        message: 'GitHub Pages-এ সফলভাবে ডেটা সিঙ্ক করা হয়েছে! ১ মিনিটের মধ্যে লাইভ আপডেট দেখতে পাবেন।'
-      });
+    res.status(200).json({
+      success: true,
+      message: 'GitHub Pages-এ সফলভাবে ডেটা সিঙ্ক করা হয়েছে! ১ মিনিটের মধ্যে লাইভ আপডেট দেখতে পাবেন।',
+      output: pushOut
     });
   });
 });
