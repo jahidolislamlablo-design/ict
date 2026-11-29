@@ -2105,11 +2105,11 @@ const ApiService = {
         };
     },
 
-    // ১৩. মডেল টেস্টে ২০ এর উপরে পেলে ১ পয়েন্ট যোগ করা (Add +1 Point if score > 20)
+    // ১৩. মডেল টেস্টে ২০ বা তার বেশি পেলে ১ পয়েন্ট যোগ করা (Add +1 Point if score >= 20)
     async addModelTestPoint(data) {
         const { score } = data || {};
-        if (Number(score) <= 20) {
-            return { success: true, pointsAwarded: false, message: 'স্কোর ২০ এর বেশি হলে পয়েন্ট যোগ হয়।' };
+        if (Number(score) < 20) {
+            return { success: true, pointsAwarded: false, message: 'স্কোর ২০ বা তার বেশি হলে পয়েন্ট যোগ হয়।' };
         }
 
         try {

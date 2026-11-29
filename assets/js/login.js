@@ -42,8 +42,8 @@ function getAuthApiBaseUrl() {
         return window.BACKEND_URL.trim().replace(/\/+$/, '');
     }
 
-    // ৩. ব্যাকএন্ড সার্ভার পোর্ট (৫০০০) থেকে সরাসরি ব্রাউজ করলে রিলেটিভ রুট ''
-    if (window.location.port === '5000' || (window.location.origin && window.location.origin.includes(':5000'))) {
+    // ৩. ব্যাকএন্ড সার্ভার পোর্ট (৫০০০ বা ১০০০০) থেকে সরাসরি ব্রাউজ করলে রিলেটিভ রুট ''
+    if (window.location.port === '5000' || window.location.port === '10000' || (window.location.origin && (window.location.origin.includes(':5000') || window.location.origin.includes(':10000')))) {
         return '';
     }
 
@@ -61,14 +61,20 @@ function getAuthApiBaseUrl() {
 
     // ৬. ফাইল সিস্টেম (file:///)
     if (window.location.protocol === 'file:') {
-        return 'http://localhost:5000';
+        return 'https://hscict.onrender.com';
     }
 
-    // ৭. গিটহাব পেজ বা অন্যান্য ওয়েব হোস্টিং - ডিফল্ট লাইভ Render ব্যাকএন্ড ব্যবহার করবে
+    // ৭. গিটহাব পেজ - ডিফল্ট লাইভ Render ব্যাকএন্ড ব্যবহার করবে
     if (window.location.host.includes('github.io')) {
         return 'https://hscict.onrender.com';
     }
-    return 'http://localhost:5000';
+
+    // ৮. যদি কোনো লাইভ ডোমেইনে থাকে (যেমন onrender.com বা অন্য কোনো হোস্টিং)
+    if (window.location.protocol.startsWith('http') && window.location.origin) {
+        return window.location.origin;
+    }
+
+    return 'https://hscict.onrender.com';
 }
 window.getAuthApiBaseUrl = getAuthApiBaseUrl;
 
@@ -964,30 +970,11 @@ async function handleResetPassword(e) {
 window.handleResetPassword = handleResetPassword;
 
 /**
- * গেস্ট হিসেবে প্রবেশ
+ * গেস্ট হিসেবে প্রবেশ (বর্তমানে বন্ধ রাখা হয়েছে)
  */
 function continueAsGuest() {
-    let profile = JSON.parse(localStorage.getItem('ict_student_profile') || 'null');
-    if (!profile) {
-        profile = {
-            name: 'তানভীর',
-            email: 'guest@ictlearning.com',
-            emailOrNumber: 'guest@ictlearning.com',
-            college: 'সরকারি মুজিব কলেজ',
-            hsc_batch: 'HSC 2026',
-            batch: 'HSC 2026',
-            hscYear: 'HSC 2026',
-            avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
-            points: 25,
-            isCurrentUser: true
-        };
-        localStorage.setItem('ict_student_profile', JSON.stringify(profile));
-    }
-    localStorage.setItem('ict_is_logged_in', 'true');
-    setAuthAlert('গেস্ট হিসেবে প্রবেশ করা হচ্ছে...', 'info');
-    setTimeout(() => {
-        redirectToHome();
-    }, 500);
+    setAuthAlert('গেস্ট মোড বন্ধ রয়েছে। দয়া করে অ্যাকাউন্ট তৈরি করে লগইন করুন।', 'error', 'login');
+    return false;
 }
 window.continueAsGuest = continueAsGuest;
 

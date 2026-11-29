@@ -35,9 +35,30 @@ async function loadRankingsData() {
             res = await ApiService.getRankings();
         }
 
+        const localProfile = JSON.parse(localStorage.getItem('ict_student_profile') || 'null');
+
         if (res && res.success && Array.isArray(res.data)) {
             allStudentsData = res.data;
-            currentLoggedInUser = res.currentUser || null;
+            if (localProfile) {
+                const myIdx = allStudentsData.findIndex(s => 
+                    (localProfile.emailOrNumber && s.emailOrNumber === localProfile.emailOrNumber) ||
+                    (localProfile._id && String(s._id) === String(localProfile._id)) ||
+                    (localProfile.id && String(s._id) === String(localProfile.id)) ||
+                    (s.name && s.name.trim().toLowerCase() === localProfile.name.trim().toLowerCase())
+                );
+                if (myIdx !== -1) {
+                    allStudentsData[myIdx] = { ...allStudentsData[myIdx], ...localProfile, isCurrentUser: true };
+                    currentLoggedInUser = allStudentsData[myIdx];
+                } else {
+                    const myUser = { ...localProfile, isCurrentUser: true };
+                    allStudentsData.push(myUser);
+                    allStudentsData.sort((a, b) => (b.points || 0) - (a.points || 0));
+                    allStudentsData.forEach((s, idx) => s.position = idx + 1);
+                    currentLoggedInUser = allStudentsData.find(s => s.isCurrentUser);
+                }
+            } else {
+                currentLoggedInUser = res.currentUser || allStudentsData[0] || null;
+            }
         } else {
             // Fallback to static fetch
             let list = [];
@@ -49,9 +70,6 @@ async function loadRankingsData() {
             } catch (e) {
                 list = [];
             }
-
-            // কেবল ব্যাকএন্ড / students.json থেকে প্রাপ্ত ইউজার ও কারেন্ট প্রোফাইল রাখা (ডিলিট হওয়া লোকাল একাউন্ট বাদ দেওয়া)
-            const localProfile = JSON.parse(localStorage.getItem('ict_student_profile') || 'null');
 
             if (localProfile) {
                 const myIdx = list.findIndex(s => s.name === localProfile.name || (s.emailOrNumber && s.emailOrNumber === localProfile.emailOrNumber));

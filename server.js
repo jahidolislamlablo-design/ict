@@ -3423,15 +3423,34 @@ app.get('/api/rankings', async (req, res) => {
   try {
     let students = [];
     if (mongoose.connection.readyState === 1) {
-      students = await Student.find({}).sort({ points: -1, updatedAt: -1 }).lean();
+      try {
+        students = await Student.find({}).sort({ points: -1, updatedAt: -1 }).lean();
+      } catch(e) {}
     }
-    if (!students || students.length === 0) {
-      const fallbackPath = path.join(__dirname, 'database', 'students.json');
-      if (fs.existsSync(fallbackPath)) {
-        students = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
-        students.sort((a, b) => (b.points || 0) - (a.points || 0));
-      }
+
+    // লোকাল students.json এর সাথে মার্জ করা যাতে কোনো শিক্ষার্থী বাদ না পড়ে
+    const fallbackPath = path.join(__dirname, 'database', 'students.json');
+    if (fs.existsSync(fallbackPath)) {
+      try {
+        const fileStudents = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
+        fileStudents.forEach(fsItem => {
+          const fsContact = String(fsItem.emailOrNumber || '').trim();
+          const fsName = String(fsItem.name || '').trim().toLowerCase();
+          const fsId = String(fsItem._id || '');
+          const exists = students.some(s => 
+            (fsId && String(s._id) === fsId) ||
+            (fsContact && String(s.emailOrNumber || '').trim() === fsContact) ||
+            (fsName && String(s.name || '').trim().toLowerCase() === fsName)
+          );
+          if (!exists) {
+            students.push(fsItem);
+          }
+        });
+      } catch(e) {}
     }
+
+    students.sort((a, b) => (b.points || 0) - (a.points || 0));
+
     const ranked = students.map((s, idx) => {
       const safe = { ...s };
       delete safe.password; // পাসওয়ার্ড নিরাপত্তা নিশ্চিতকরণ
@@ -3440,7 +3459,26 @@ app.get('/api/rankings', async (req, res) => {
         position: idx + 1
       };
     });
-    const currentUser = ranked.find(s => s.isCurrentUser) || ranked[0] || null;
+
+    let currentUser = null;
+    // টোকেন বা হেডার চেক করি
+    const authHeader = req.headers.authorization;
+    if (authHeader && authHeader.startsWith('Bearer ')) {
+      try {
+        const token = authHeader.split(' ')[1];
+        const decoded = jwt.verify(token, JWT_SECRET);
+        if (decoded && (decoded.id || decoded.emailOrNumber)) {
+          currentUser = ranked.find(s => 
+            (decoded.id && String(s._id) === String(decoded.id)) ||
+            (decoded.emailOrNumber && s.emailOrNumber === decoded.emailOrNumber)
+          );
+        }
+      } catch(e) {}
+    }
+    if (!currentUser) {
+      currentUser = ranked.find(s => s.isCurrentUser) || ranked[0] || null;
+    }
+
     res.json({
       success: true,
       data: ranked,
@@ -3451,60 +3489,97 @@ app.get('/api/rankings', async (req, res) => {
   }
 });
 
-// ২. মডেল টেস্টে ২০ এর উপরে পেলে ১ পয়েন্ট যোগ (Award +1 Point if score > 20)
+// ২. মডেল টেস্টে ২০ বা তার বেশি পেলে ১ পয়েন্ট যোগ (Award +1 Point if score >= 20)
 app.post('/api/students/point', async (req, res) => {
   try {
-    const { score, studentName, college, avatar } = req.body || {};
+    const { score, studentName, emailOrNumber, studentId, college, avatar } = req.body || {};
     const scoreNum = Number(score) || 0;
     
-    if (scoreNum <= 20) {
+    if (scoreNum < 20) {
       return res.json({
         success: true,
         pointsAwarded: false,
-        message: 'স্কোর ২০ এর বেশি হলে পয়েন্ট যোগ হয়।'
+        message: 'স্কোর ২০ বা তার বেশি হলে পয়েন্ট যোগ হয়।'
       });
     }
 
+    const cleanName = studentName ? String(studentName).trim() : '';
+    const cleanContact = emailOrNumber ? String(emailOrNumber).trim() : '';
+    const normContact = cleanContact ? normalizePhoneOrEmail(cleanContact) : '';
+
     let student = null;
     if (mongoose.connection.readyState === 1) {
-      student = await Student.findOne({ isCurrentUser: true });
-      if (!student && studentName) {
-        student = await Student.findOne({ name: studentName });
+      if (studentId && mongoose.Types.ObjectId.isValid(studentId)) {
+        student = await Student.findById(studentId);
+      }
+      if (!student && normContact) {
+        student = await Student.findOne({
+          $or: [{ emailOrNumber: cleanContact }, { emailOrNumber: normContact }]
+        });
+      }
+      if (!student && cleanName) {
+        student = await Student.findOne({ name: cleanName });
       }
       if (!student) {
         student = new Student({
-          name: studentName || 'জাহিদুল ইসলাম লাভলু',
+          name: cleanName || 'শিক্ষার্থী',
+          emailOrNumber: normContact || ('student_' + Date.now()),
           college: college || 'সরকারি মুজিব কলেজ, সখিপুর, টাঙ্গাইল',
-          avatar: avatar || '/assets/images/developer.jpg',
-          points: 1,
+          avatar: avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+          points: 26,
           testsCompleted: 1,
-          isCurrentUser: true
+          isCurrentUser: false
         });
         await student.save();
       } else {
         student.points = (student.points || 0) + 1;
         student.testsCompleted = (student.testsCompleted || 0) + 1;
+        if (college && (!student.college || student.college === 'এইচএসসি পরীক্ষার্থী')) {
+          student.college = college;
+        }
         await student.save();
       }
       await syncDatabaseJson('students');
-    } else {
-      const fallbackPath = path.join(__dirname, 'database', 'students.json');
+    }
+
+    // লোকাল students.json এও পয়েন্ট যোগ নিশ্চিত করা
+    const fallbackPath = path.join(__dirname, 'database', 'students.json');
+    if (fs.existsSync(fallbackPath)) {
       let list = [];
-      if (fs.existsSync(fallbackPath)) {
-        list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
+      try { list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8')); } catch(e) {}
+      let s = list.find(item =>
+        (studentId && String(item._id) === String(studentId)) ||
+        (normContact && (item.emailOrNumber === cleanContact || item.emailOrNumber === normContact)) ||
+        (cleanName && item.name && item.name.toLowerCase() === cleanName.toLowerCase())
+      );
+      if (s) {
+        s.points = (s.points || 0) + 1;
+        s.testsCompleted = (s.testsCompleted || 0) + 1;
+        if (college && (!s.college || s.college === 'এইচএসসি পরীক্ষার্থী')) s.college = college;
+      } else {
+        s = {
+          _id: student ? String(student._id) : ('user_' + Date.now()),
+          name: cleanName || 'শিক্ষার্থী',
+          emailOrNumber: normContact || ('student_' + Date.now()),
+          password: '',
+          college: college || 'এইচএসসি পরীক্ষার্থী',
+          hscYear: 'HSC 2026',
+          avatar: avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+          points: 26,
+          testsCompleted: 1,
+          isCurrentUser: false,
+          createdAt: new Date().toISOString()
+        };
+        list.push(s);
       }
-      student = list.find(s => s.isCurrentUser) || list[0];
-      if (student) {
-        student.points = (student.points || 0) + 1;
-        student.testsCompleted = (student.testsCompleted || 0) + 1;
-        fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
-      }
+      fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      if (!student) student = s;
     }
 
     res.json({
       success: true,
       pointsAwarded: true,
-      newPoints: student ? student.points : 1,
+      newPoints: student ? student.points : 26,
       message: 'অভিনন্দন! আপনার প্রোফাইলে ১ পয়েন্ট যোগ হয়েছে।'
     });
   } catch (err) {
@@ -3556,22 +3631,52 @@ app.post('/api/results', async (req, res) => {
     };
 
     let savedResult = null;
+    const cleanStudentName = studentName && studentName !== 'শিক্ষার্থী' ? String(studentName).trim() : '';
+    const cleanContact = emailOrNumber ? String(emailOrNumber).trim() : '';
+    const normContact = cleanContact ? normalizePhoneOrEmail(cleanContact) : '';
+
     if (isConnected) {
       savedResult = await ExamResult.create(resultDoc);
-      // Update student testsCompleted and points
-      if (emailOrNumber || studentId) {
-        const query = studentId && mongoose.Types.ObjectId.isValid(studentId)
-          ? { _id: studentId }
-          : { emailOrNumber: emailOrNumber };
-        const student = await Student.findOne(query);
+      // Update or create student testsCompleted and points
+      if (cleanContact || studentId || cleanStudentName) {
+        let student = null;
+        if (studentId && mongoose.Types.ObjectId.isValid(studentId)) {
+          student = await Student.findById(studentId);
+        }
+        if (!student && normContact) {
+          student = await Student.findOne({
+            $or: [{ emailOrNumber: cleanContact }, { emailOrNumber: normContact }]
+          });
+        }
+        if (!student && cleanStudentName) {
+          student = await Student.findOne({ name: cleanStudentName });
+        }
+
         if (student) {
           student.testsCompleted = (student.testsCompleted || 0) + 1;
-          if (finalScore > 20) {
+          if (finalScore >= 20) {
             student.points = (student.points || 0) + 1;
           }
+          if (college && (!student.college || student.college === 'এইচএসসি পরীক্ষার্থী')) {
+            student.college = college;
+          }
           await student.save();
-          await syncDatabaseJson('students');
+        } else if (cleanStudentName || cleanContact) {
+          // নতুন স্টুডেন্ট তৈরি করি যাতে র‍্যাংকিং তালিকায় নাম চলে আসে
+          student = new Student({
+            name: cleanStudentName || 'শিক্ষার্থী',
+            emailOrNumber: normContact || ('student_' + Date.now()),
+            password: await hashPassword('12345'),
+            college: college || 'এইচএসসি পরীক্ষার্থী',
+            hscYear: 'HSC 2026',
+            avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+            points: 25 + (finalScore >= 20 ? 1 : 0),
+            testsCompleted: 1,
+            isCurrentUser: false
+          });
+          await student.save();
         }
+        await syncDatabaseJson('students');
       }
       await syncDatabaseJson('examResults');
     }
@@ -3582,20 +3687,38 @@ app.post('/api/results', async (req, res) => {
     fileResults.unshift(localEntry);
     writeExamResultsFile(fileResults);
 
-    // Also update student in students.json if offline
-    if (!isConnected && (emailOrNumber || studentId)) {
-      const studentsPath = path.join(__dirname, 'database', 'students.json');
-      if (fs.existsSync(studentsPath)) {
-        try {
-          const sList = JSON.parse(fs.readFileSync(studentsPath, 'utf8'));
-          const s = sList.find(item => (studentId && String(item._id) === String(studentId)) || (emailOrNumber && item.emailOrNumber === emailOrNumber));
-          if (s) {
-            s.testsCompleted = (s.testsCompleted || 0) + 1;
-            if (finalScore > 20) s.points = (s.points || 0) + 1;
-            fs.writeFileSync(studentsPath, JSON.stringify(sList, null, 2), 'utf8');
-          }
-        } catch(e) {}
-      }
+    // Also update or create student in database/students.json
+    const studentsPath = path.join(__dirname, 'database', 'students.json');
+    if (fs.existsSync(studentsPath)) {
+      try {
+        let sList = JSON.parse(fs.readFileSync(studentsPath, 'utf8'));
+        let s = sList.find(item =>
+          (studentId && String(item._id) === String(studentId)) ||
+          (normContact && (item.emailOrNumber === cleanContact || item.emailOrNumber === normContact)) ||
+          (cleanStudentName && item.name && item.name.toLowerCase() === cleanStudentName.toLowerCase())
+        );
+        if (s) {
+          s.testsCompleted = (s.testsCompleted || 0) + 1;
+          if (finalScore >= 20) s.points = (s.points || 0) + 1;
+          if (college && (!s.college || s.college === 'এইচএসসি পরীক্ষার্থী')) s.college = college;
+        } else if (cleanStudentName || cleanContact) {
+          s = {
+            _id: 'user_' + Date.now(),
+            name: cleanStudentName || 'শিক্ষার্থী',
+            emailOrNumber: normContact || ('student_' + Date.now()),
+            password: '',
+            college: college || 'এইচএসসি পরীক্ষার্থী',
+            hscYear: 'HSC 2026',
+            avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+            points: 25 + (finalScore >= 20 ? 1 : 0),
+            testsCompleted: 1,
+            isCurrentUser: false,
+            createdAt: new Date().toISOString()
+          };
+          sList.push(s);
+        }
+        fs.writeFileSync(studentsPath, JSON.stringify(sList, null, 2), 'utf8');
+      } catch(e) {}
     }
 
     res.status(201).json({
@@ -4075,6 +4198,106 @@ app.post('/api/auth/register', async (req, res) => {
   }
 });
 
+// ৫.১ শিক্ষার্থী অ্যাকাউন্ট ক্লাউড ও লোকাল স্টোরেজ থেকে স্বয়ংক্রিয় সিঙ্ক (Auto Sync Profile)
+app.post('/api/auth/sync-profile', async (req, res) => {
+  try {
+    const { name, emailOrNumber, college, hscYear, avatar, points, testsCompleted } = req.body || {};
+    if (!name || (!emailOrNumber && !name)) {
+      return res.status(400).json({ success: false, message: 'শিক্ষার্থীর তথ্য অসম্পূর্ণ' });
+    }
+
+    const cleanInput = (emailOrNumber || '').trim();
+    const normEmailOrNumber = cleanInput ? normalizePhoneOrEmail(cleanInput) : '';
+    const cleanName = String(name).trim();
+    const cleanCollege = (college || 'এইচএসসি পরীক্ষার্থী').trim();
+    const cleanHscYear = (hscYear || 'HSC 2026').trim();
+    const cleanAvatar = avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80';
+    const numPoints = Number(points) || 25;
+    const numTests = Number(testsCompleted) || 0;
+
+    let student = null;
+    if (mongoose.connection.readyState === 1) {
+      if (normEmailOrNumber) {
+        student = await Student.findOne({
+          $or: [
+            { emailOrNumber: cleanInput },
+            { emailOrNumber: normEmailOrNumber }
+          ]
+        });
+      }
+      if (!student && cleanName) {
+        student = await Student.findOne({ name: cleanName });
+      }
+
+      if (!student) {
+        student = new Student({
+          name: cleanName,
+          emailOrNumber: normEmailOrNumber || ('student_' + Date.now()),
+          password: await hashPassword('12345'),
+          college: cleanCollege,
+          hscYear: cleanHscYear,
+          avatar: cleanAvatar,
+          points: numPoints,
+          testsCompleted: numTests,
+          isCurrentUser: false
+        });
+        await student.save();
+      } else {
+        if (cleanCollege && cleanCollege !== 'এইচএসসি পরীক্ষার্থী') student.college = cleanCollege;
+        if (cleanHscYear) student.hscYear = cleanHscYear;
+        if (cleanAvatar && !cleanAvatar.includes('placeholder')) student.avatar = cleanAvatar;
+        if (numPoints > (student.points || 0)) student.points = numPoints;
+        if (numTests > (student.testsCompleted || 0)) student.testsCompleted = numTests;
+        await student.save();
+      }
+      await syncDatabaseJson('students');
+    }
+
+    // লোকাল students.json এও সিঙ্ক নিশ্চিত করা
+    const fallbackPath = path.join(__dirname, 'database', 'students.json');
+    if (fs.existsSync(fallbackPath)) {
+      let list = [];
+      try { list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8')); } catch(e) {}
+      let s = list.find(item => 
+        (normEmailOrNumber && (item.emailOrNumber === cleanInput || item.emailOrNumber === normEmailOrNumber)) ||
+        (cleanName && item.name && item.name.toLowerCase() === cleanName.toLowerCase())
+      );
+      if (!s) {
+        s = {
+          _id: student ? String(student._id) : ('user_' + Date.now()),
+          name: cleanName,
+          emailOrNumber: normEmailOrNumber || ('student_' + Date.now()),
+          password: '',
+          college: cleanCollege,
+          hscYear: cleanHscYear,
+          avatar: cleanAvatar,
+          points: numPoints,
+          testsCompleted: numTests,
+          isCurrentUser: false,
+          createdAt: new Date().toISOString()
+        };
+        list.push(s);
+      } else {
+        if (cleanCollege && cleanCollege !== 'এইচএসসি পরীক্ষার্থী') s.college = cleanCollege;
+        if (cleanHscYear) s.hscYear = cleanHscYear;
+        if (cleanAvatar) s.avatar = cleanAvatar;
+        if (numPoints > (s.points || 0)) s.points = numPoints;
+        if (numTests > (s.testsCompleted || 0)) s.testsCompleted = numTests;
+      }
+      fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      if (!student) student = s;
+    }
+
+    return res.json({
+      success: true,
+      message: 'প্রোফাইল সফলভাবে সিঙ্ক হয়েছে!',
+      user: sanitizeUser(student)
+    });
+  } catch(err) {
+    return res.status(500).json({ success: false, message: err.message });
+  }
+});
+
 // ৬. ইউজার লগইন যাচাইকরণ (User Login Verification)
 app.post('/api/auth/login', async (req, res) => {
   try {
@@ -4533,22 +4756,48 @@ async function syncCloudAccountsToMongo() {
               const ev = JSON.parse(line);
               if (ev.message) {
                 const acc = typeof ev.message === 'string' ? JSON.parse(ev.message) : ev.message;
-                if (acc && acc.emailOrNumber && typeof Student !== 'undefined' && mongoose.connection.readyState === 1) {
+                if (acc && acc.emailOrNumber) {
                   const num = String(acc.emailOrNumber).trim();
-                  const exists = await Student.findOne({ emailOrNumber: num });
-                  if (!exists) {
-                    await Student.create({
-                      name: acc.name || 'শিক্ষার্থী',
-                      emailOrNumber: num,
-                      password: acc.password || '123456',
-                      college: acc.college || 'এইচএসসি পরীক্ষার্থী',
-                      hscYear: acc.hscYear || 'HSC 2026',
-                      avatar: acc.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
-                      points: acc.points || 25,
-                      testsCompleted: acc.testsCompleted || 0,
-                      isCurrentUser: false
-                    });
-                    console.log(`[Cloud Sync] নতুন অ্যাকাউন্ট MongoDB-তে যুক্ত হয়েছে: ${acc.name} (${num})`);
+                  if (typeof Student !== 'undefined' && mongoose.connection.readyState === 1) {
+                    const exists = await Student.findOne({ emailOrNumber: num });
+                    if (!exists) {
+                      await Student.create({
+                        name: acc.name || 'শিক্ষার্থী',
+                        emailOrNumber: num,
+                        password: acc.password || '123456',
+                        college: acc.college || 'এইচএসসি পরীক্ষার্থী',
+                        hscYear: acc.hscYear || 'HSC 2026',
+                        avatar: acc.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+                        points: acc.points || 25,
+                        testsCompleted: acc.testsCompleted || 0,
+                        isCurrentUser: false
+                      });
+                      console.log(`[Cloud Sync] নতুন অ্যাকাউন্ট MongoDB-তে যুক্ত হয়েছে: ${acc.name} (${num})`);
+                    }
+                  } else {
+                    const fallbackPath = path.join(__dirname, 'database', 'students.json');
+                    if (fs.existsSync(fallbackPath)) {
+                      let list = [];
+                      try { list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8')); } catch(e) {}
+                      const exists = list.find(s => s.emailOrNumber === num || (acc.name && s.name && s.name.toLowerCase() === acc.name.toLowerCase()));
+                      if (!exists) {
+                        list.push({
+                          _id: 'user_' + Date.now() + Math.floor(Math.random()*1000),
+                          name: acc.name || 'শিক্ষার্থী',
+                          emailOrNumber: num,
+                          password: acc.password || '123456',
+                          college: acc.college || 'এইচএসসি পরীক্ষার্থী',
+                          hscYear: acc.hscYear || 'HSC 2026',
+                          avatar: acc.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
+                          points: acc.points || 25,
+                          testsCompleted: acc.testsCompleted || 0,
+                          isCurrentUser: false,
+                          createdAt: new Date().toISOString()
+                        });
+                        fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+                        console.log(`[Cloud Sync] নতুন অ্যাকাউন্ট students.json-এ যুক্ত হয়েছে: ${acc.name} (${num})`);
+                      }
+                    }
                   }
                 }
               }

@@ -200,11 +200,8 @@
             </div>
         </div>
 
-        <!-- গেস্ট হিসেবে চালিয়ে যান (স্কিপ অপশন) -->
-        <div class="auth-guest-footer">
-            <button type="button" class="guest-link-btn" onclick="continueAsGuest()">
-                <i class="fa-solid fa-compass"></i> গেস্ট হিসেবে প্রবেশ করুন &rarr;
-            </button>
+        <!-- সার্ভার স্ট্যাটাস ফুটার (গেস্ট মোড বন্ধ) -->
+        <div class="auth-guest-footer" style="justify-content: center;">
             <button type="button" class="server-config-link" onclick="openServerConfigModal()" title="সার্ভার সংযোগ ও লাইভ API কনফিগারেশন">
                 <span class="server-status-dot" id="serverStatusDot"></span> <span id="serverStatusText">সার্ভার সেটিংস</span>
             </button>
@@ -239,6 +236,7 @@
     </div>
 
     <!-- অথেনটিকেশন স্ক্রিপ্ট -->
-    <script src="../assets/js/login.js?v=9.0"></script>
+    <script src="../assets/js/api.js?v=10.0"></script>
+    <script src="../assets/js/login.js?v=10.0"></script>
 </body>
 </html>

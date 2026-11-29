@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initGlobalHelpers();
     initHeroSlider();
     checkWebsiteAuthentication();
+    autoSyncStudentProfileToBackend();
     syncGlobalHeaderUserProfile();
 
     updateHeaderActualHeight();
@@ -371,3 +372,41 @@ function syncGlobalHeaderUserProfile() {
     } catch (e) {}
 }
 window.syncGlobalHeaderUserProfile = syncGlobalHeaderUserProfile;
+
+/**
+ * ব্যাকএন্ডে লোকাল প্রোফাইল স্বয়ংক্রিয় সিঙ্ক (র‍্যাংকিং ও রিডিং রুমে উপস্থিতি নিশ্চিতকরণ)
+ */
+async function autoSyncStudentProfileToBackend() {
+    try {
+        const cached = localStorage.getItem('ict_student_profile');
+        if (!cached) return;
+        const user = JSON.parse(cached);
+        if (!user || !user.name) return;
+
+        let baseUrl = '';
+        if (typeof getAuthApiBaseUrl === 'function') {
+            baseUrl = getAuthApiBaseUrl();
+        } else if (typeof getApiBaseUrl === 'function') {
+            baseUrl = getApiBaseUrl();
+        } else if (window.location.protocol.startsWith('http') && !window.location.host.includes('github.io') && window.location.hostname !== 'localhost') {
+            baseUrl = window.location.origin;
+        } else if (window.location.host.includes('github.io')) {
+            baseUrl = 'https://hscict.onrender.com';
+        }
+
+        fetch(`${baseUrl}/api/auth/sync-profile`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                name: user.name,
+                emailOrNumber: user.emailOrNumber || user.email || '',
+                college: user.college || '',
+                hscYear: user.hscYear || user.hsc_batch || 'HSC 2026',
+                avatar: user.avatar || '',
+                points: user.points || 25,
+                testsCompleted: user.testsCompleted || 0
+            })
+        }).catch(() => {});
+    } catch (e) {}
+}
+window.autoSyncStudentProfileToBackend = autoSyncStudentProfileToBackend;

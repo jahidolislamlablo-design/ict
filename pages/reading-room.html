@@ -1777,8 +1777,8 @@
     </nav>
 
     <!-- Global App Scripts -->
-    <script src="../assets/js/api.js?v=9.0"></script>
-    <script src="../assets/js/main.js?v=9.0"></script>
+    <script src="../assets/js/api.js?v=10.0"></script>
+    <script src="../assets/js/main.js?v=10.0"></script>
 
     <!-- Reading Room Interactive Logic -->
     <script>
@@ -2333,7 +2333,8 @@
                 backendStudents.forEach((st, idx) => {
                     const stName = st.name || 'শিক্ষার্থী';
                     const stPhone = st.emailOrNumber ? String(st.emailOrNumber).trim() : '';
-                    if ((myPhone && stPhone && stPhone === myPhone) || (myNameLower && stName.trim().toLowerCase() === myNameLower) || st.isCurrentUser) {
+                    const isMe = (myPhone && stPhone && stPhone === myPhone) || (myNameLower && stName.trim().toLowerCase() === myNameLower);
+                    if (isMe) {
                         return; // কারেন্ট ইউজার ইতিমধ্যে উপরে যুক্ত আছে
                     }
 

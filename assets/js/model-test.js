@@ -576,6 +576,11 @@ async function startExam(testTitle, durationMins = 25, examNo = '', forceRestart
             dbQuestions = await ApiService.getModelTestMCQ(testTitle, examKey);
         }
         if (dbQuestions && dbQuestions.length > 0) {
+            // মডেল টেস্টের নির্ধারিত প্রশ্ন সংখ্যা (ডিফল্ট ২৫) অনুযায়ী কাটছাঁট
+            const limit = totalQuestions || 25;
+            if (dbQuestions.length > limit) {
+                dbQuestions = dbQuestions.slice(0, limit);
+            }
             activeExamQuestions = dbQuestions.map((q, idx) => {
                 let opts = q.options;
                 if (typeof opts === 'string') {
@@ -1013,19 +1018,27 @@ function submitExam() {
         retakeBtn.style.display = currentExamIsLive ? 'none' : 'inline-flex';
     }
 
-    // ২০ এর উপরে পেলে ১ পয়েন্ট যোগ হবে
+    // ২০ বা তার বেশি পেলে ১ পয়েন্ট যোগ হবে
     const pointAwardEl = document.getElementById('modal-point-award');
     if (pointAwardEl) pointAwardEl.style.display = 'none';
 
-    if (correctCount > 20) {
+    if (correctCount >= 20) {
         if (window.ApiService && typeof ApiService.addModelTestPoint === 'function') {
-            ApiService.addModelTestPoint({ score: correctCount, examName: currentExamTitle || 'মডেল টেস্ট' })
+            ApiService.addModelTestPoint({
+                score: correctCount,
+                examName: currentExamTitle || 'মডেল টেস্ট',
+                studentName: (studentInfo && studentInfo.name) || '',
+                emailOrNumber: (studentInfo && (studentInfo.emailOrNumber || studentInfo.email)) || '',
+                studentId: (studentInfo && (studentInfo._id || studentInfo.id)) || '',
+                college: (studentInfo && studentInfo.college) || '',
+                avatar: (studentInfo && studentInfo.avatar) || ''
+            })
                 .then(res => {
                     if (res && res.pointsAwarded && pointAwardEl) {
                         pointAwardEl.style.display = 'flex';
-                        pointAwardEl.innerHTML = `<i class="fa-solid fa-trophy" style="color: #F59E0B; font-size: 1.35rem;"></i> <span>অভিনন্দন! ২০-এর উপরে (${toBanglaNum(correctCount)}) স্কোর করায় আপনার প্রোফাইলে <strong>+১ পয়েন্ট</strong> যোগ হয়েছে! মোট পয়েন্ট: <strong>${toBanglaNum(res.newPoints)}</strong></span>`;
+                        pointAwardEl.innerHTML = `<i class="fa-solid fa-trophy" style="color: #F59E0B; font-size: 1.35rem;"></i> <span>অভিনন্দন! ২০ বা তার বেশি (${toBanglaNum(correctCount)}) স্কোর করায় আপনার প্রোফাইলে <strong>+১ পয়েন্ট</strong> যোগ হয়েছে! মোট পয়েন্ট: <strong>${toBanglaNum(res.newPoints)}</strong></span>`;
                         if (window.showToast) {
-                            window.showToast('🎉 অভিনন্দন! মডেল টেস্টে ২০ এর উপরে স্কোর করায় ১ পয়েন্ট অর্জিত হয়েছে!', 'success');
+                            window.showToast('🎉 অভিনন্দন! মডেল টেস্টে ২০ বা তার বেশি স্কোর করায় ১ পয়েন্ট অর্জিত হয়েছে!', 'success');
                         }
                     }
                 })
@@ -1347,6 +1360,10 @@ async function showAnswerSheetFromMarksheet(examKey, title) {
             </div>`;
         }
         return;
+    }
+
+    if (questions && questions.length > 25) {
+        questions = questions.slice(0, 25);
     }
 
     activeExamQuestions = questions.map((q, idx) => {
