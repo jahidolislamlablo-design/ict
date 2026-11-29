@@ -2966,6 +2966,21 @@ app.post('/api/git-sync', requireAdmin, (req, res) => {
 });
 
 // ডাটাবেজ ব্যাকআপ ডাউনলোড এন্ডপয়েন্ট (GET /api/admin/export/:file)
+app.get('/api/debug-git', requireAdmin, (req, res) => {
+  const repoDir = __dirname;
+  execGit('git status --porcelain -uall && git diff --name-only && git remote -v', { cwd: repoDir }, (err, stdout, stderr) => {
+    res.json({
+      success: !err,
+      err: err ? err.message : null,
+      stdout,
+      stderr,
+      cwd: repoDir,
+      gitExists: fs.existsSync(path.join(repoDir, '.git')),
+      hasGitHubToken: !!(process.env.GITHUB_TOKEN || process.env.GH_TOKEN)
+    });
+  });
+});
+
 app.get('/api/admin/export/:file', requireAdmin, (req, res) => {
   const allowed = ['mcqs.json', 'cqs.json', 'students.json', 'model_tests.json', 'exam_results.json', 'trash.json'];
   const file = req.params.file.endsWith('.json') ? req.params.file : `${req.params.file}.json`;
