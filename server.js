@@ -14,9 +14,16 @@ require('dotenv').config();
 
 const app = express();
 const IS_PRODUCTION = process.env.NODE_ENV === 'production';
-
-// Render / Railway / Nginx proxy support
 app.set('trust proxy', 1);
+
+// সার্ভার স্টার্টআপে যদি পূর্বের ক্র্যাশ হওয়া কোনো git index.lock থাকে, তা স্বয়ংক্রিয়ভাবে মুছে ফেলা
+try {
+  const staleGitLock = path.join(__dirname, '.git', 'index.lock');
+  if (fs.existsSync(staleGitLock)) {
+    fs.unlinkSync(staleGitLock);
+    console.log('🧹 Cleaned up stale .git/index.lock on server startup');
+  }
+} catch (e) {}
 
 // ==========================================
 // 0. Security Helpers (JWT, Bcrypt, Rate Limit, Helmet)
@@ -647,6 +654,8 @@ function syncImageFileToFrontend(filename) {
 // অটোমেটিক গিট সিঙ্ক (GitHub Pages আপডেট ও স্থায়ী ক্লাউড প্রিজার্ভেশন)
 const { exec: execGit } = require('child_process');
 let gitSyncTimer = null;
+let isGitPushInProgress = false;
+let queuedPush = null;
 
 function getGitRemotePushUrl(customToken) {
   const token = (customToken || process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '').trim();
@@ -663,39 +672,83 @@ function runGitPush({ commitMsg = 'Auto update ICT database & assets', filesToSt
     return;
   }
 
+  // যদি ইতিমধ্যেই কোনো গিট পুশ চলতে থাকে, তবে নতুন টাস্কটি কিউ (Queue)-তে জমা রাখি
+  if (isGitPushInProgress) {
+    console.log('⏳ Git push is currently running. Queuing this push request...');
+    queuedPush = { commitMsg, filesToStage, customToken, callback };
+    return;
+  }
+
+  isGitPushInProgress = true;
+
+  // ক্র্যাশ হওয়া বা আটকে থাকা .git/index.lock ফাইল স্বয়ংক্রিয়ভাবে ক্লিন করা
+  const lockFile = path.join(repoDir, '.git', 'index.lock');
+  try {
+    if (fs.existsSync(lockFile)) {
+      const stats = fs.statSync(lockFile);
+      if (Date.now() - stats.mtimeMs > 3000) {
+        fs.unlinkSync(lockFile);
+        console.log('🧹 Cleaned stale .git/index.lock before push operation');
+      }
+    }
+  } catch (e) {}
+
+  const finish = (err, res) => {
+    isGitPushInProgress = false;
+    // কাজ শেষ হলে লক ফাইল অবশিষ্ট থাকলে সরিয়ে দেওয়া
+    try {
+      if (fs.existsSync(lockFile)) fs.unlinkSync(lockFile);
+    } catch(e) {}
+
+    if (callback) callback(err, res);
+
+    // কিউতে পরবর্তী কোনো পুশ অপেক্ষা করলে তা চালু করা
+    if (queuedPush) {
+      const next = queuedPush;
+      queuedPush = null;
+      setTimeout(() => runGitPush(next, next.callback), 500);
+    }
+  };
+
   const escapedMsg = (commitMsg || 'Update ICT data').replace(/"/g, '\\"');
   const remoteUrl = getGitRemotePushUrl(customToken);
   const setupConfig = 'git config user.name "ICT Easy Learning Admin" && git config user.email "admin@icteasylearning.com"';
   const stageCmd = `git add ${filesToStage}`;
+  const execOpts = {
+    cwd: repoDir,
+    timeout: 30000,
+    env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }
+  };
 
-  execGit(stageCmd, { cwd: repoDir }, (stErr) => {
+  execGit(stageCmd, execOpts, (stErr) => {
     if (stErr) {
-      if (callback) callback(stErr);
-      return;
+      // যদি লক সমস্যার কারণে add ফেইল করে, লক সরিয়ে একবার পুনরায় চেষ্টা করি
+      try {
+        if (fs.existsSync(lockFile)) fs.unlinkSync(lockFile);
+      } catch(e) {}
+      console.warn('⚠️ Git add warning:', stErr.message);
+      return finish(stErr);
     }
 
-    execGit('git diff --cached --name-only', { cwd: repoDir }, (diffErr, diffStdout) => {
+    execGit('git diff --cached --name-only', execOpts, (diffErr, diffStdout) => {
       const hasStaged = diffStdout && diffStdout.trim().length > 0;
       if (!hasStaged) {
         console.log('ℹ️ Git push: No new changes to commit (already up to date).');
-        if (callback) callback(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে (কোনো পরিবর্তন নেই)');
-        return;
+        return finish(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে (কোনো পরিবর্তন নেই)');
       }
 
       const commitAndPushCmd = `${setupConfig} && git commit -m "${escapedMsg}" && git -c http.version=HTTP/1.1 push ${remoteUrl} main`;
-      execGit(commitAndPushCmd, { cwd: repoDir }, (error, pStdout, pStderr) => {
+      execGit(commitAndPushCmd, execOpts, (error, pStdout, pStderr) => {
         if (error) {
           const errOutput = pStderr || error.message;
           if (errOutput && errOutput.includes('nothing to commit')) {
-            if (callback) callback(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে');
-            return;
+            return finish(null, 'সব প্রশ্ন ও ফাইল ইতিমধ্যে GitHub-এ সম্পূর্ণ আপ-টু-ডেট আছে');
           }
-          console.warn('⚠️ Git push notice:', errOutput);
-          if (callback) callback(error, errOutput);
-        } else {
-          console.log('✅ Git push succeeded to main branch:', (pStdout || '').trim().split('\n').pop());
-          if (callback) callback(null, pStdout);
+          console.warn('⚠️ Git push error notice:', errOutput);
+          return finish(error, errOutput);
         }
+        console.log('✅ Git push succeeded to main branch:', (pStdout || '').trim().split('\n').pop());
+        return finish(null, pStdout);
       });
     });
   });
