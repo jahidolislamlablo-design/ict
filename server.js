@@ -4362,6 +4362,7 @@ app.post('/api/auth/register', async (req, res) => {
         isCurrentUser: true
       });
       await newStudent.save();
+      removeDeletedUserEntry(normEmailOrNumber);
       await syncDatabaseJson('students');
 
       const token = signStudentToken(newStudent);
@@ -4414,7 +4415,7 @@ app.post('/api/auth/register', async (req, res) => {
       };
       list.unshift(newStudent);
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
-      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
+      removeDeletedUserEntry(normEmailOrNumber);
       triggerGitPushDebounced('Auto push new student registration: ' + cleanName);
 
       const token = signStudentToken(newStudent);
@@ -4784,6 +4785,78 @@ app.post('/api/auth/reset-password', async (req, res) => {
   }
 });
 
+const DELETED_USERS_FILE = path.join(__dirname, 'database', 'deleted_users.json');
+
+function readDeletedUsersList() {
+  try {
+    if (fs.existsSync(DELETED_USERS_FILE)) {
+      const parsed = JSON.parse(fs.readFileSync(DELETED_USERS_FILE, 'utf8'));
+      return Array.isArray(parsed) ? parsed : [];
+    }
+  } catch (e) {}
+  return [];
+}
+
+function getDeletedUsersSet() {
+  const list = readDeletedUsersList();
+  const set = new Set();
+  list.forEach(item => {
+    if (!item) return;
+    if (typeof item === 'string') {
+      set.add(item.trim().toLowerCase());
+      return;
+    }
+    if (item.id) set.add(String(item.id).trim().toLowerCase());
+    if (item.contact) {
+      const c = String(item.contact).trim();
+      set.add(c.toLowerCase());
+      const norm = normalizePhoneOrEmail(c);
+      if (norm) set.add(norm.toLowerCase());
+    }
+  });
+  return set;
+}
+
+function addDeletedUserEntry({ id, contact, name }) {
+  try {
+    const list = readDeletedUsersList();
+    const norm = contact ? normalizePhoneOrEmail(String(contact).trim()) : '';
+    const entry = {
+      id: id ? String(id).trim() : '',
+      contact: norm || (contact ? String(contact).trim() : ''),
+      name: name ? String(name).trim() : '',
+      deletedAt: new Date().toISOString()
+    };
+    if (!entry.id && !entry.contact && !entry.name) return;
+    const exists = list.some(item =>
+      item &&
+      ((entry.contact && item.contact && item.contact.toLowerCase() === entry.contact.toLowerCase()) ||
+       (entry.id && item.id && String(item.id) === entry.id))
+    );
+    if (!exists) {
+      list.push(entry);
+      fs.writeFileSync(DELETED_USERS_FILE, JSON.stringify(list, null, 2), 'utf8');
+    }
+  } catch (e) {}
+}
+
+function removeDeletedUserEntry(contact) {
+  try {
+    if (!contact) return;
+    const norm = normalizePhoneOrEmail(String(contact).trim()).toLowerCase();
+    const raw = String(contact).trim().toLowerCase();
+    let list = readDeletedUsersList();
+    const next = list.filter(item => {
+      if (!item) return false;
+      const ic = String(item.contact || '').trim().toLowerCase();
+      return ic !== raw && ic !== norm;
+    });
+    if (next.length !== list.length) {
+      fs.writeFileSync(DELETED_USERS_FILE, JSON.stringify(next, null, 2), 'utf8');
+    }
+  } catch (e) {}
+}
+
 // ৮. ইউজার ম্যানেজমেন্ট তালিকা (Registered Users List with Exam Results)
 app.get('/api/users', requireAdmin, async (req, res) => {
   try {
@@ -4843,7 +4916,7 @@ app.get('/api/users', requireAdmin, async (req, res) => {
       };
     });
 
-    res.json({ success: true, count: users.length, data: users });
+    res.json({ success: true, count: users.length, data: users, deletedContacts: Array.from(getDeletedUsersSet()) });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
   }
@@ -4852,38 +4925,92 @@ app.get('/api/users', requireAdmin, async (req, res) => {
 // ৯. ইউজার ডিলিট করা (Delete User by ID or emailOrNumber)
 app.delete('/api/users/:id', requireAdmin, async (req, res) => {
   try {
-    const id = req.params.id;
-    let studentName = '';
+    const rawId = String(req.params.id || '').trim();
+    const queryContact = String(req.query.contact || '').trim();
+    const queryName = String(req.query.name || '').trim();
+    const strippedId = rawId.replace(/^(cloud_|local_)/, '');
+    const normId = normalizePhoneOrEmail(strippedId);
+    const normQueryContact = queryContact ? normalizePhoneOrEmail(queryContact) : '';
+
+    let studentName = queryName;
+    let studentContact = normQueryContact || queryContact || (!rawId.startsWith('cloud_') && !rawId.startsWith('local_') ? '' : strippedId);
+
+    const matchesStudentObj = (s) => {
+      if (!s) return false;
+      const sId = String(s._id || '');
+      const sContact = String(s.emailOrNumber || '').trim();
+      const sNorm = normalizePhoneOrEmail(sContact);
+      const sName = String(s.name || '').trim();
+      return (sId && (sId === rawId || sId === strippedId)) ||
+             (sContact && (sContact === rawId || sContact === strippedId || (normId && sNorm === normId) || (queryContact && sContact === queryContact) || (normQueryContact && sNorm === normQueryContact))) ||
+             (queryName && sName && sName.toLowerCase() === queryName.toLowerCase()) ||
+             (!queryName && sName && sName === rawId);
+    };
+
     const fallbackPath = path.join(__dirname, 'database', 'students.json');
     if (fs.existsSync(fallbackPath)) {
-      let list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
-      const target = list.find(s => String(s._id) === String(id) || s.emailOrNumber === id || s.name === id);
-      if (target) studentName = target.name;
-      list = list.filter(s => String(s._id) !== String(id) && s.emailOrNumber !== id && s.name !== id);
+      let list = [];
+      try { list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8')); } catch (e) {}
+      const target = list.find(matchesStudentObj);
+      if (target) {
+        if (target.name) studentName = target.name;
+        if (target.emailOrNumber) studentContact = target.emailOrNumber;
+      }
+      list = list.filter(s => !matchesStudentObj(s));
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
-      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
     }
+
     if (mongoose.connection.readyState === 1) {
-      if (mongoose.Types.ObjectId.isValid(id)) {
-        await Student.findByIdAndDelete(id);
-      } else {
-        await Student.deleteOne({ $or: [{ emailOrNumber: id }, { name: id }] });
+      const orClauses = [];
+      if (mongoose.Types.ObjectId.isValid(rawId)) orClauses.push({ _id: rawId });
+      if (strippedId) orClauses.push({ emailOrNumber: strippedId }, { name: strippedId });
+      if (normId) orClauses.push({ emailOrNumber: normId });
+      if (queryContact) orClauses.push({ emailOrNumber: queryContact });
+      if (normQueryContact) orClauses.push({ emailOrNumber: normQueryContact });
+      if (queryName) orClauses.push({ name: queryName });
+
+      if (orClauses.length > 0) {
+        const mongoTarget = await Student.findOne({ $or: orClauses }).lean();
+        if (mongoTarget) {
+          if (mongoTarget.name && !studentName) studentName = mongoTarget.name;
+          if (mongoTarget.emailOrNumber && !studentContact) studentContact = mongoTarget.emailOrNumber;
+        }
+        await Student.deleteMany({ $or: orClauses });
       }
-      if (studentName) {
-        await ExamResult.deleteMany({ $or: [{ studentId: id }, { studentName: studentName }, { emailOrNumber: id }] });
-      } else {
-        await ExamResult.deleteMany({ $or: [{ studentId: id }, { emailOrNumber: id }] });
-      }
+
+      const resultClauses = [{ studentId: rawId }, { studentId: strippedId }];
+      if (studentContact) resultClauses.push({ emailOrNumber: studentContact });
+      if (queryContact) resultClauses.push({ emailOrNumber: queryContact });
+      if (studentName) resultClauses.push({ studentName: studentName });
+      await ExamResult.deleteMany({ $or: resultClauses });
+
       await syncDatabaseJson('students');
       await syncDatabaseJson('exam_results');
     }
+
+    // ক্লাউড সিঙ্ক থেকে যেন পুনরায় যুক্ত না হয় সেজন্য ডিলিটেড তালিকায় সংরক্ষণ
+    addDeletedUserEntry({
+      id: rawId,
+      contact: studentContact || normQueryContact || normId,
+      name: studentName
+    });
+
     // লোকাল exam_results.json থেকেও মুছে ফেলা
     const examPath = path.join(__dirname, 'database', 'exam_results.json');
     if (fs.existsSync(examPath)) {
-      let exams = JSON.parse(fs.readFileSync(examPath, 'utf8'));
-      exams = exams.filter(e => String(e.studentId) !== String(id) && e.emailOrNumber !== id && (!studentName || e.studentName !== studentName));
+      let exams = [];
+      try { exams = JSON.parse(fs.readFileSync(examPath, 'utf8')); } catch (e) {}
+      exams = exams.filter(e =>
+        String(e.studentId) !== rawId &&
+        String(e.studentId) !== strippedId &&
+        (!studentContact || e.emailOrNumber !== studentContact) &&
+        (!queryContact || e.emailOrNumber !== queryContact) &&
+        (!studentName || e.studentName !== studentName)
+      );
       fs.writeFileSync(examPath, JSON.stringify(exams, null, 2), 'utf8');
     }
+
+    triggerGitPushDebounced('Delete student: ' + (studentName || studentContact || rawId));
     res.json({ success: true, message: 'ব্যবহারকারী ও তার সকল পরীক্ষার ফলাফল সফলভাবে ডিলিট করা হয়েছে।' });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -5088,7 +5215,11 @@ async function syncCloudAccountsToMongo() {
               if (ev.message) {
                 const acc = typeof ev.message === 'string' ? JSON.parse(ev.message) : ev.message;
                 if (acc && acc.emailOrNumber) {
-                  const num = String(acc.emailOrNumber).trim();
+                  const num = normalizePhoneOrEmail(String(acc.emailOrNumber).trim()) || String(acc.emailOrNumber).trim();
+                  const deletedSet = getDeletedUsersSet();
+                  if (deletedSet.has(num.toLowerCase()) || deletedSet.has(String(acc.emailOrNumber).trim().toLowerCase())) {
+                    continue;
+                  }
                   if (typeof Student !== 'undefined' && mongoose.connection.readyState === 1) {
                     const exists = await Student.findOne({ emailOrNumber: num });
                     if (!exists) {
@@ -5126,7 +5257,7 @@ async function syncCloudAccountsToMongo() {
                           createdAt: new Date().toISOString()
                         });
                         fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
-      triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
+                        triggerGitPushDebounced('Auto push cloud student: ' + (acc.name || 'student'));
                         console.log(`[Cloud Sync] নতুন অ্যাকাউন্ট students.json-এ যুক্ত হয়েছে: ${acc.name} (${num})`);
                       }
                     }
