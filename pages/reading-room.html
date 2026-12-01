@@ -12,7 +12,7 @@
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- Global Style -->
-    <link rel="stylesheet" href="../assets/css/style.css?v=9.0">
+    <link rel="stylesheet" href="../assets/css/=11.0">
     <style>
         :root {
             --rr-green: #15803D;
@@ -167,28 +167,28 @@
             cursor: pointer;
         }
 
-        /* Hero Banner (Green Card) */
+        /* Hero Banner (Green Card - Compact Height) */
         .rr-hero-banner {
-            margin: 20px 24px;
+            margin: 12px 20px;
             background: linear-gradient(135deg, #15803D 0%, #16A34A 100%);
-            border-radius: 20px;
-            padding: 24px;
+            border-radius: 18px;
+            padding: 14px 18px;
             color: #FFFFFF;
             position: relative;
-            box-shadow: 0 10px 25px -5px rgba(21, 128, 61, 0.35);
+            box-shadow: 0 8px 20px -5px rgba(21, 128, 61, 0.32);
         }
 
         .rr-hero-top {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            margin-bottom: 12px;
+            margin-bottom: 6px;
         }
 
         .rr-hero-subtag {
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             font-weight: 600;
-            opacity: 0.9;
+            opacity: 0.92;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -197,9 +197,9 @@
         .rr-target-pill {
             background: rgba(255, 255, 255, 0.2);
             backdrop-filter: blur(4px);
-            padding: 4px 12px;
+            padding: 3px 11px;
             border-radius: 9999px;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 700;
             display: flex;
             align-items: center;
@@ -207,11 +207,11 @@
         }
 
         .rr-timer-big {
-            font-size: 3.5rem;
+            font-size: 2.35rem;
             font-weight: 800;
             line-height: 1.05;
             letter-spacing: -1px;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
             font-family: 'Inter', sans-serif;
             display: flex;
             align-items: baseline;
@@ -219,20 +219,20 @@
         }
 
         .rr-timer-unit {
-            font-size: 1.4rem;
+            font-size: 1.08rem;
             font-weight: 600;
-            opacity: 0.85;
+            opacity: 0.88;
             font-family: 'Hind Siliguri', sans-serif;
         }
 
         .rr-hero-desc {
-            font-size: 0.95rem;
-            opacity: 0.9;
-            margin-bottom: 16px;
+            font-size: 0.85rem;
+            opacity: 0.92;
+            margin-bottom: 10px;
         }
 
         .rr-timer-action-row {
-            margin-bottom: 18px;
+            margin-bottom: 10px;
         }
 
         .rr-btn-timer {
@@ -240,12 +240,12 @@
             color: #15803D;
             border: none;
             border-radius: 9999px;
-            padding: 10px 22px;
-            font-size: 0.95rem;
+            padding: 7px 18px;
+            font-size: 0.88rem;
             font-weight: 800;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             cursor: pointer;
             box-shadow: 0 4px 12px rgba(0,0,0,0.15);
             transition: all 0.2s;
@@ -259,11 +259,11 @@
         .rr-timeline-bar {
             display: flex;
             gap: 4px;
-            height: 6px;
+            height: 5px;
             border-radius: 3px;
             background: rgba(255, 255, 255, 0.2);
             overflow: hidden;
-            margin-bottom: 8px;
+            margin-bottom: 5px;
         }
 
         .rr-timeline-segment {
@@ -280,8 +280,8 @@
         .rr-timeline-labels {
             display: flex;
             justify-content: space-between;
-            font-size: 0.75rem;
-            opacity: 0.8;
+            font-size: 0.72rem;
+            opacity: 0.82;
             font-weight: 600;
         }
 
@@ -290,7 +290,7 @@
             display: flex;
             justify-content: center;
             gap: 6px;
-            margin-bottom: 20px;
+            margin-bottom: 12px;
         }
 
         .rr-dot {
@@ -699,34 +699,33 @@
             gap: 5px;
         }
 
-        /* Student Hero Card (ছবির মতো পরিচ্ছন্ন ও মার্জিত ডিজাইন) */
+        /* Student Hero Card (ছবির মতো ৩-সারি পরিচ্ছন্ন ও মার্জিত ডিজাইন) */
         .rr-detail-user-card {
             background: #FFFFFF;
             border: 1.5px solid #E2E8F0;
-            border-radius: 20px;
-            padding: 18px 22px;
+            border-radius: 22px;
+            padding: 16px;
             color: #1E293B;
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            margin-bottom: 20px;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 18px;
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
         }
 
-        .rr-detail-user-card-left {
+        .rr-detail-top-row {
             display: flex;
             align-items: center;
-            gap: 16px;
-            min-width: 0;
-            flex: 1;
+            justify-content: space-between;
+            gap: 10px;
+            width: 100%;
         }
 
         .rr-detail-avatar-wrap {
             position: relative;
-            width: 74px;
-            height: 74px;
-            min-width: 74px;
+            width: 68px;
+            height: 68px;
+            min-width: 68px;
             border-radius: 50%;
             padding: 3px;
             background: linear-gradient(135deg, #22C55E, #10B981);
@@ -742,39 +741,63 @@
             display: block;
         }
 
-        .rr-detail-info {
-            flex: 1;
-            min-width: 0;
+        .rr-detail-batch-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #ECFDF5;
+            border: 1px solid #D1FAE5;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: #15803D;
+            white-space: nowrap;
         }
 
-        .rr-detail-info h2 {
-            font-size: 1.35rem;
+        .rr-detail-info-bar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            background: #ECFDF5;
+            border: 1px solid #D1FAE5;
+            border-radius: 14px;
+            padding: 8px 14px;
+            box-sizing: border-box;
+        }
+
+        .rr-detail-bar-icon {
+            color: #16A34A;
+            font-size: 1.05rem;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 22px;
+        }
+
+        .rr-detail-full-name {
+            font-size: 1.2rem;
             font-weight: 800;
-            margin: 0 0 6px 0;
+            margin: 0;
             color: #1E293B;
+            line-height: 1.3;
+            word-break: break-word;
+            flex: 1;
+        }
+
+        .rr-detail-college-text {
+            font-size: 0.94rem;
+            font-weight: 700;
+            color: #15803D;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-        }
-
-        .rr-detail-badges {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .rr-detail-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            background: #F0FDF4;
-            border: 1px solid #BBF7D0;
-            padding: 3px 10px;
-            border-radius: 8px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: #15803D;
+            flex: 1;
+            min-width: 0;
+            display: block;
         }
 
         .rr-follow-btn {
@@ -782,8 +805,8 @@
             color: #16A34A;
             border: 1.5px solid #16A34A;
             border-radius: 9999px;
-            padding: 6px 18px;
-            font-size: 0.92rem;
+            padding: 6px 16px;
+            font-size: 0.9rem;
             font-weight: 700;
             cursor: pointer;
             display: inline-flex;
@@ -801,21 +824,28 @@
         }
 
         @media (max-width: 640px) {
+            .rr-hero-banner {
+                margin: 10px 12px;
+                padding: 12px 14px;
+            }
             .rr-detail-user-card {
-                padding: 16px;
-                gap: 12px;
+                padding: 14px;
+                gap: 8px;
             }
             .rr-detail-avatar-wrap {
-                width: 64px;
-                height: 64px;
-                min-width: 64px;
+                width: 60px;
+                height: 60px;
+                min-width: 60px;
             }
-            .rr-detail-info h2 {
-                font-size: 1.2rem;
+            .rr-detail-batch-pill {
+                font-size: 0.82rem;
+                padding: 5px 11px;
             }
-            .rr-detail-pill {
-                font-size: 0.76rem;
-                padding: 2px 8px;
+            .rr-detail-full-name {
+                font-size: 1.08rem;
+            }
+            .rr-detail-college-text {
+                font-size: 0.86rem;
             }
             .rr-follow-btn {
                 padding: 5px 12px;
@@ -1346,8 +1376,28 @@
         }
 
         body.dark-mode #detailUserName,
-        [data-theme="dark"] #detailUserName {
+        [data-theme="dark"] #detailUserName,
+        body.dark-mode .rr-detail-full-name,
+        [data-theme="dark"] .rr-detail-full-name {
             color: #F8FAFC !important;
+        }
+
+        body.dark-mode .rr-detail-info-bar,
+        [data-theme="dark"] .rr-detail-info-bar {
+            background: #0F172A !important;
+            border-color: #334155 !important;
+        }
+
+        body.dark-mode .rr-detail-college-text,
+        [data-theme="dark"] .rr-detail-college-text {
+            color: #4ADE80 !important;
+        }
+
+        body.dark-mode .rr-detail-batch-pill,
+        [data-theme="dark"] .rr-detail-batch-pill {
+            background: #0F172A !important;
+            border-color: #334155 !important;
+            color: #4ADE80 !important;
         }
 
         body.dark-mode .rr-detail-avatar,
@@ -1498,7 +1548,7 @@
                     <h1 class="rr-title">রিডিং রুম</h1>
                     <div class="rr-live-pill">
                         <span class="rr-live-dot"></span>
-                        <span id="headerLiveCount">১২৮</span>
+                        <span id="headerLiveCount">০</span>
                     </div>
                 </div>
 
@@ -1520,17 +1570,17 @@
             <section class="rr-hero-banner">
                 <div class="rr-hero-top">
                     <div class="rr-hero-subtag">
-                        <span style="font-size: 1.2rem; line-height: 1;">●</span> আজ পড়েছ
+                        <span style="font-size: 1.1rem; line-height: 1;">●</span> আজ পড়েছ
                     </div>
                     <div class="rr-target-pill">
-                        <i class="fa-solid fa-bullseye" style="color: #F87171;"></i> 
-                        <span id="targetText">০% · ৮ ঘণ্টা ৩০ মিনিট</span>
+                        <i class="fa-regular fa-clock" style="color: #FDE68A;"></i>
+                        <span id="targetText">আজ: ০ মিনিট</span>
                     </div>
                 </div>
 
                 <div class="rr-timer-big">
                     <span id="displayStudyTime">০</span>
-                    <span class="rr-timer-unit">মিনিট</span>
+                    <span class="rr-timer-unit">সেকেন্ড</span>
                 </div>
 
                 <div class="rr-hero-desc" id="studySessionStatus">
@@ -1545,9 +1595,9 @@
                 </div>
 
                 <!-- Segmented Timeline Bar -->
-                <div class="rr-timeline-bar">
-                    <div class="rr-timeline-segment active"></div>
-                    <div class="rr-timeline-segment active"></div>
+                <div class="rr-timeline-bar" id="rrTimelineBar">
+                    <div class="rr-timeline-segment"></div>
+                    <div class="rr-timeline-segment"></div>
                     <div class="rr-timeline-segment"></div>
                     <div class="rr-timeline-segment"></div>
                     <div class="rr-timeline-segment"></div>
@@ -1589,10 +1639,10 @@
 
             <!-- Time Filter Tabs (আজ, এই সপ্তাহ, এই মাস, সর্বমোট) -->
             <div class="rr-filters-row">
-                <button type="button" class="rr-filter-tab active" onclick="switchTimeFilter(this, 'today')">আজ</button>
-                <button type="button" class="rr-filter-tab" onclick="switchTimeFilter(this, 'week')">এই সপ্তাহ</button>
-                <button type="button" class="rr-filter-tab" onclick="switchTimeFilter(this, 'month')">এই মাস</button>
-                <button type="button" class="rr-filter-tab" onclick="switchTimeFilter(this, 'all')">সর্বমোট</button>
+                <button type="button" class="rr-filter-tab active" data-filter="today" onclick="switchTimeFilter(this, 'today')">আজ</button>
+                <button type="button" class="rr-filter-tab" data-filter="week" onclick="switchTimeFilter(this, 'week')">এই সপ্তাহ</button>
+                <button type="button" class="rr-filter-tab" data-filter="month" onclick="switchTimeFilter(this, 'month')">এই মাস</button>
+                <button type="button" class="rr-filter-tab" data-filter="all" onclick="switchTimeFilter(this, 'all')">সর্বমোট</button>
             </div>
 
             <!-- Subheaders (সবাই / ফলো করা | তোমার অবস্থান) -->
@@ -1601,7 +1651,7 @@
                     <button type="button" class="rr-subtab-btn active" onclick="switchSubTab(this, 'all')">সবাই</button>
                     <button type="button" class="rr-subtab-btn" onclick="switchSubTab(this, 'following')">ফলো করা</button>
                 </div>
-                <span class="rr-position-text">তোমার অবস্থান ১৪৩/১৯১</span>
+                <span class="rr-position-text">তোমার অবস্থান ১/১</span>
             </div>
 
             <!-- Leaderboard List sorted strictly by Study Time (Highest to Lowest) -->
@@ -1625,23 +1675,25 @@
                 </span>
             </div>
 
-            <!-- Student Hero Card (ছবির মতো পরিচ্ছন্ন ও মার্জিত ডিজাইন) -->
+            <!-- Student Hero Card (ছবির মতো ৩-সারি প্রোফাইল কার্ড ডিজাইন) -->
             <div class="rr-detail-user-card">
-                <div class="rr-detail-user-card-left">
+                <div class="rr-detail-top-row">
                     <div class="rr-detail-avatar-wrap">
                         <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Avatar" class="rr-detail-avatar" id="detailUserAvatar">
                     </div>
-                    <div class="rr-detail-info">
-                        <h2 id="detailUserName">Niloy</h2>
-                        <div class="rr-detail-badges">
-                            <span class="rr-detail-pill" id="detailUserBatch"><i class="fa-solid fa-graduation-cap"></i> HSC 2027</span>
-                            <span class="rr-detail-pill" id="detailUserCollege"><i class="fa-solid fa-building-columns"></i> নটর ডেম কলেজ, ঢাকা</span>
-                        </div>
-                    </div>
+                    <span class="rr-detail-batch-pill" id="detailUserBatch"><i class="fa-solid fa-graduation-cap"></i> HSC 2026</span>
+                    <button type="button" class="rr-follow-btn" id="detailFollowBtn" onclick="toggleFollowUser(this)">
+                        <i class="fa-solid fa-user-plus"></i> ফলো
+                    </button>
                 </div>
-                <button type="button" class="rr-follow-btn" id="detailFollowBtn" onclick="toggleFollowUser(this)">
-                    <i class="fa-solid fa-user-plus"></i> ফলো
-                </button>
+                <div class="rr-detail-info-bar rr-detail-name-bar">
+                    <span class="rr-detail-bar-icon"><i class="fa-solid fa-user"></i></span>
+                    <h2 class="rr-detail-full-name" id="detailUserName">শিক্ষার্থী</h2>
+                </div>
+                <div class="rr-detail-info-bar rr-detail-college-bar">
+                    <span class="rr-detail-bar-icon"><i class="fa-solid fa-building-columns"></i></span>
+                    <span class="rr-detail-college-text" id="detailUserCollege">এইচএসসি পরীক্ষার্থী</span>
+                </div>
             </div>
 
             <!-- ৪টি স্টাডি স্ট্যাটাস: আজ, গতকাল, এই সপ্তাহ, সর্বমোট (ছবির মতো উল্লম্ব লিস্ট) -->
@@ -1652,9 +1704,9 @@
                         <span class="rr-stat-row-label">আজ</span>
                     </div>
                     <div class="rr-stat-row-right">
-                        <strong class="rr-stat-row-val" id="detailStatToday">৩ ঘণ্টা ৪০ মিনিট</strong>
+                        <strong class="rr-stat-row-val" id="detailStatToday">০ মিনিট</strong>
                         <span class="rr-stat-sep">•</span>
-                        <span class="rr-stat-row-sub" id="detailStatTodaySessions">৫টি সেশন</span>
+                        <span class="rr-stat-row-sub" id="detailStatTodaySessions">০ সেশন</span>
                     </div>
                 </div>
                 <div class="rr-stat-row">
@@ -1663,9 +1715,9 @@
                         <span class="rr-stat-row-label">গতকাল</span>
                     </div>
                     <div class="rr-stat-row-right">
-                        <strong class="rr-stat-row-val" id="detailStatYesterday">৯ ঘণ্টা</strong>
+                        <strong class="rr-stat-row-val" id="detailStatYesterday">০ মিনিট</strong>
                         <span class="rr-stat-sep">•</span>
-                        <span class="rr-stat-row-sub" id="detailStatYesterdaySessions">১৮ সেশন</span>
+                        <span class="rr-stat-row-sub" id="detailStatYesterdaySessions">০ সেশন</span>
                     </div>
                 </div>
                 <div class="rr-stat-row">
@@ -1674,9 +1726,9 @@
                         <span class="rr-stat-row-label">এই সপ্তাহ</span>
                     </div>
                     <div class="rr-stat-row-right">
-                        <strong class="rr-stat-row-val" id="detailStatWeek">১৬ ঘণ্টা</strong>
+                        <strong class="rr-stat-row-val" id="detailStatWeek">০ মিনিট</strong>
                         <span class="rr-stat-sep">•</span>
-                        <span class="rr-stat-row-sub" id="detailStatWeekSessions">৩২ সেশন</span>
+                        <span class="rr-stat-row-sub" id="detailStatWeekSessions">০ সেশন</span>
                     </div>
                 </div>
                 <div class="rr-stat-row">
@@ -1685,9 +1737,9 @@
                         <span class="rr-stat-row-label">সর্বমোট</span>
                     </div>
                     <div class="rr-stat-row-right">
-                        <strong class="rr-stat-row-val" id="detailStatTotal">১৯৯ ঘণ্টা</strong>
+                        <strong class="rr-stat-row-val" id="detailStatTotal">০ মিনিট</strong>
                         <span class="rr-stat-sep">•</span>
-                        <span class="rr-stat-row-sub" id="detailStatTotalSessions">৩৯৮ সেশন</span>
+                        <span class="rr-stat-row-sub" id="detailStatTotalSessions">০ সেশন</span>
                     </div>
                 </div>
             </div>
@@ -1699,7 +1751,7 @@
                         <i class="fa-solid fa-stopwatch" style="color: #4F46E5; margin-right: 6px;"></i>
                         <span>অংশগ্রহণকৃত সকল মডেল টেস্ট ও পরীক্ষার ফলাফল</span>
                     </div>
-                    <span class="badge badge-primary" id="detailExamTotalBadge" style="font-size: 0.78rem; background: #EEF2FF; color: #4F46E5; padding: 4px 10px; border-radius: 9999px; font-weight: 700;">৬টি সম্পন্ন</span>
+                    <span class="badge badge-primary" id="detailExamTotalBadge" style="font-size: 0.78rem; background: #EEF2FF; color: #4F46E5; padding: 4px 10px; border-radius: 9999px; font-weight: 700;">০টি সম্পন্ন</span>
                 </div>
 
                 <!-- Full list of exams (Natural page scroll, NO inner scroll box) -->
@@ -1709,9 +1761,9 @@
             </div>
 
             <!-- Joined Date Notice -->
-            <div style="text-align: center; color: #64748B; font-size: 0.88rem; font-weight: 600; margin-bottom: 24px;">
+            <div id="detailJoinedNotice" style="text-align: center; color: #64748B; font-size: 0.88rem; font-weight: 600; margin-bottom: 24px;">
                 <i class="fa-regular fa-calendar-check" style="margin-right: 6px; color: #16A34A;"></i>
-                ICT Easy Learning এ যোগ দিয়েছে: ৫ নভেম্বর ২০২৬
+                <span id="detailJoinedText">ICT Easy Learning শিক্ষার্থী</span>
             </div>
 
             <!-- Bottom Return Button -->
@@ -1777,12 +1829,11 @@
     </nav>
 
     <!-- Global App Scripts -->
-    <script src="../assets/js/api.js?v=10.0"></script>
-    <script src="../assets/js/main.js?v=10.0"></script>
+    <script src="../assets/js/=11.0"></script>
+    <script src="../assets/js/=11.0"></script>
 
     <!-- Reading Room Interactive Logic -->
     <script>
-        // Bangla Digits Helper
         function toBnDigits(num) {
             const bn = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
             return String(num).replace(/[0-9]/g, d => bn[d]);
@@ -1792,45 +1843,272 @@
             return n < 10 ? '0' + n : String(n);
         }
 
-        // Mock Database of Participated Model Tests for Each Student
-        const MOCK_EXAM_RECORDS = {};
+        const FOLLOWING_STORAGE_KEY = 'ict_rr_following_v1';
+        let currentTimeFilter = 'today'; // 'today' | 'week' | 'month' | 'all'
+        let currentSubTab = 'all';       // 'all' | 'following'
+        let allReadingRoomStudents = [];
+        let currentDetailUserKey = '';
+        let lastSortedOrderSig = '';
 
-        const DEFAULT_EXAMS = [];
-
-        // SHOW FULL PAGE STUDENT DETAIL VIEW (ছবির মতো উল্লম্ব লিস্ট)
-        function showUserDetailView(name, batch, college, todayTime, todaySessions, yestTime, yestSessions, weekTime, weekSessions, totalTime, totalSessions, userKey, avatarUrl) {
-            // Guard: Realign arguments if called with 11 arguments or if totalTime received userKey
-            if (typeof totalTime === 'string' && (totalTime.startsWith('http') || (!totalTime.includes('ঘণ্টা') && !totalTime.includes('মিনিট') && !/[০-৯0-9]/.test(totalTime)))) {
-                avatarUrl = totalSessions;
-                userKey = totalTime;
-                totalSessions = weekSessions || '১০২টি সেশন';
-                totalTime = weekTime || '৮২ ঘণ্টা ১০ মিনিট';
-                weekTime = yestSessions || '৪০ ঘণ্টা ৩০ মিনিট';
-                weekSessions = '৫২টি সেশন';
-                yestSessions = '১৪টি সেশন';
+        function getTodayStrLocal() {
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.getLocalDateStr === 'function') {
+                return window.IctStudyTracker.getLocalDateStr();
             }
-            const avatarEl = document.getElementById('detailUserAvatar');
-            if (avatarUrl) {
-                avatarEl.src = avatarUrl;
-            } else if (name === 'Niloy') {
-                avatarEl.src = 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80';
-            } else if (name.includes('Psycho')) {
-                avatarEl.src = 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80';
-            } else if (name.includes('Spider-man')) {
-                avatarEl.src = 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80';
-            } else if (name === 'Mow') {
-                avatarEl.src = 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80';
-            } else if (name === 'Orna😓') {
-                avatarEl.src = 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80';
-            } else if (name === 'OMOR') {
-                avatarEl.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80';
+            const d = new Date();
+            return `${d.getFullYear()}-${padZero(d.getMonth() + 1)}-${padZero(d.getDate())}`;
+        }
+
+        function getYestStrLocal() {
+            const d = new Date();
+            const prev = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
+            return `${prev.getFullYear()}-${padZero(prev.getMonth() + 1)}-${padZero(prev.getDate())}`;
+        }
+
+        function getWeekKeyLocal() {
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.getLocalWeekKey === 'function') {
+                return window.IctStudyTracker.getLocalWeekKey();
+            }
+            const d = new Date();
+            const diffToSat = (d.getDay() + 1) % 7;
+            const sat = new Date(d.getFullYear(), d.getMonth(), d.getDate() - diffToSat);
+            return `${sat.getFullYear()}-${padZero(sat.getMonth() + 1)}-${padZero(sat.getDate())}`;
+        }
+
+        function getMonthKeyLocal() {
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.getLocalMonthKey === 'function') {
+                return window.IctStudyTracker.getLocalMonthKey();
+            }
+            const d = new Date();
+            return `${d.getFullYear()}-${padZero(d.getMonth() + 1)}`;
+        }
+
+        function getFollowedSet() {
+            try {
+                const raw = localStorage.getItem(FOLLOWING_STORAGE_KEY);
+                const arr = raw ? JSON.parse(raw) : [];
+                return new Set(Array.isArray(arr) ? arr.map(String) : []);
+            } catch (e) {
+                return new Set();
+            }
+        }
+
+        function saveFollowedSet(setObj) {
+            try {
+                localStorage.setItem(FOLLOWING_STORAGE_KEY, JSON.stringify(Array.from(setObj)));
+            } catch (e) {}
+        }
+
+        function getMyStudyStats() {
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.getStats === 'function') {
+                return window.IctStudyTracker.getStats();
+            }
+            return {
+                todayDate: getTodayStrLocal(),
+                todaySeconds: 0,
+                todaySessions: 0,
+                yesterdayDate: getYestStrLocal(),
+                yesterdaySeconds: 0,
+                yesterdaySessions: 0,
+                weekKey: getWeekKeyLocal(),
+                weekSeconds: 0,
+                weekSessions: 0,
+                monthKey: getMonthKeyLocal(),
+                monthSeconds: 0,
+                monthSessions: 0,
+                totalSeconds: 0,
+                totalSessions: 0,
+                isRunning: false
+            };
+        }
+
+        function normalizeStudyStats(raw) {
+            const s = (raw && typeof raw === 'object') ? raw : {};
+            const todayStr = getTodayStrLocal();
+            const yestStr = getYestStrLocal();
+            const weekKey = getWeekKeyLocal();
+            const monthKey = getMonthKeyLocal();
+
+            const sameToday = s.todayDate === todayStr;
+            const todaySeconds = sameToday ? Math.max(0, Number(s.todaySeconds) || 0) : 0;
+            const todaySessions = sameToday ? Math.max(0, Number(s.todaySessions) || 0) : 0;
+
+            let yesterdaySeconds = 0;
+            let yesterdaySessions = 0;
+            if (s.yesterdayDate === yestStr) {
+                yesterdaySeconds = Math.max(0, Number(s.yesterdaySeconds) || 0);
+                yesterdaySessions = Math.max(0, Number(s.yesterdaySessions) || 0);
+            } else if (s.todayDate === yestStr) {
+                yesterdaySeconds = Math.max(0, Number(s.todaySeconds) || 0);
+                yesterdaySessions = Math.max(0, Number(s.todaySessions) || 0);
+            }
+
+            const sameWeek = s.weekKey === weekKey;
+            const weekSeconds = sameWeek ? Math.max(todaySeconds, Number(s.weekSeconds) || 0) : todaySeconds;
+            const weekSessions = sameWeek ? Math.max(todaySessions, Number(s.weekSessions) || 0) : todaySessions;
+
+            const sameMonth = s.monthKey === monthKey;
+            const monthSeconds = sameMonth ? Math.max(todaySeconds, Number(s.monthSeconds) || 0) : todaySeconds;
+            const monthSessions = sameMonth ? Math.max(todaySessions, Number(s.monthSessions) || 0) : todaySessions;
+
+            const totalSeconds = Math.max(weekSeconds, monthSeconds, Number(s.totalSeconds) || 0);
+            const totalSessions = Math.max(weekSessions, monthSessions, Number(s.totalSessions) || 0);
+
+            return {
+                todaySeconds,
+                todaySessions,
+                yesterdaySeconds,
+                yesterdaySessions,
+                weekSeconds,
+                weekSessions,
+                monthSeconds,
+                monthSessions,
+                totalSeconds,
+                totalSessions
+            };
+        }
+
+        function formatStudyDurationBn(seconds) {
+            const totalSecs = Math.max(0, Math.floor(Number(seconds) || 0));
+            if (totalSecs <= 0) return '০ মিনিট';
+            if (totalSecs < 60) return `${toBnDigits(totalSecs)} সেকেন্ড`;
+            if (totalSecs < 3600) {
+                const mins = Math.floor(totalSecs / 60);
+                const secs = totalSecs % 60;
+                return secs > 0
+                    ? `${toBnDigits(mins)} মিনিট ${toBnDigits(secs)} সেকেন্ড`
+                    : `${toBnDigits(mins)} মিনিট`;
+            }
+            const hrs = Math.floor(totalSecs / 3600);
+            const remMins = Math.floor((totalSecs % 3600) / 60);
+            return remMins > 0
+                ? `${toBnDigits(hrs)} ঘণ্টা ${toBnDigits(remMins)} মিনিট`
+                : `${toBnDigits(hrs)} ঘণ্টা`;
+        }
+
+        function formatStudyShort(seconds) {
+            const totalSecs = Math.max(0, Math.floor(Number(seconds) || 0));
+            if (totalSecs <= 0) {
+                return { val: '০০:০০', unit: 'মিনিট' };
+            }
+            if (totalSecs < 3600) {
+                const mins = Math.floor(totalSecs / 60);
+                const secs = totalSecs % 60;
+                return {
+                    val: `${toBnDigits(mins)}:${toBnDigits(padZero(secs))}`,
+                    unit: 'মিনিট'
+                };
+            }
+            const hrs = Math.floor(totalSecs / 3600);
+            const remMins = Math.floor((totalSecs % 3600) / 60);
+            return {
+                val: `${toBnDigits(hrs)}:${toBnDigits(padZero(remMins))}`,
+                unit: 'ঘণ্টা'
+            };
+        }
+
+        function getSecondsForFilter(stats, filterType) {
+            if (!stats) return 0;
+            if (filterType === 'week') return stats.weekSeconds || 0;
+            if (filterType === 'month') return stats.monthSeconds || 0;
+            if (filterType === 'all') return stats.totalSeconds || 0;
+            return stats.todaySeconds || 0;
+        }
+
+        function getSessionsForFilter(stats, filterType) {
+            if (!stats) return 0;
+            if (filterType === 'week') return stats.weekSessions || 0;
+            if (filterType === 'month') return stats.monthSessions || 0;
+            if (filterType === 'all') return stats.totalSessions || 0;
+            return stats.todaySessions || 0;
+        }
+
+        function applyFollowButtonState(btn, userKey) {
+            if (!btn) return;
+            const followed = getFollowedSet().has(String(userKey));
+            if (followed) {
+                btn.classList.add('followed');
+                btn.innerHTML = '<i class="fa-solid fa-check"></i> ফলো করা হয়েছে';
+                btn.style.background = '#16A34A';
+                btn.style.color = '#FFFFFF';
             } else {
-                avatarEl.src = 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80';
+                btn.classList.remove('followed');
+                btn.innerHTML = '<i class="fa-solid fa-user-plus"></i> ফলো';
+                btn.style.background = '#FFFFFF';
+                btn.style.color = '#16A34A';
+            }
+        }
+
+        function toggleFollowUser(btn) {
+            if (!btn || !currentDetailUserKey) return;
+            const followed = getFollowedSet();
+            const keyStr = String(currentDetailUserKey);
+            if (followed.has(keyStr)) {
+                followed.delete(keyStr);
+            } else {
+                followed.add(keyStr);
+            }
+            saveFollowedSet(followed);
+            applyFollowButtonState(btn, keyStr);
+            if (currentSubTab === 'following') {
+                renderLeaderboard();
+            }
+        }
+
+        function openStudentDetail(student) {
+            if (!student) return;
+            const stats = student.isMe ? normalizeStudyStats(getMyStudyStats()) : normalizeStudyStats(student.studyStats);
+
+            showUserDetailView(
+                student.name,
+                student.batch,
+                student.college,
+                formatStudyDurationBn(stats.todaySeconds),
+                `${toBnDigits(stats.todaySessions)} সেশন`,
+                formatStudyDurationBn(stats.yesterdaySeconds),
+                `${toBnDigits(stats.yesterdaySessions)} সেশন`,
+                formatStudyDurationBn(stats.weekSeconds),
+                `${toBnDigits(stats.weekSessions)} সেশন`,
+                formatStudyDurationBn(stats.totalSeconds),
+                `${toBnDigits(stats.totalSessions)} সেশন`,
+                student.userKey,
+                student.avatar,
+                student.createdAt
+            );
+        }
+
+        // SHOW FULL PAGE STUDENT DETAIL VIEW
+        function showUserDetailView(name, batch, college, todayTime, todaySessions, yestTime, yestSessions, weekTime, weekSessions, totalTime, totalSessions, userKey, avatarUrl, createdAt) {
+            currentDetailUserKey = String(userKey || 'me');
+
+            const avatarEl = document.getElementById('detailUserAvatar');
+            if (avatarEl) {
+                avatarEl.src = avatarUrl || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80';
             }
 
-            document.getElementById('detailUserName').innerText = name || 'শিক্ষার্থী';
-            document.getElementById('detailUserBatch').innerHTML = '<i class="fa-solid fa-graduation-cap"></i> ' + (batch || 'HSC 2026');
-            document.getElementById('detailUserCollege').innerHTML = '<i class="fa-solid fa-building-columns"></i> ' + (college || 'ঢাকা কলেজ, ঢাকা');
+            const nameEl = document.getElementById('detailUserName');
+            if (nameEl) nameEl.innerText = name || 'শিক্ষার্থী';
+
+            const batchEl = document.getElementById('detailUserBatch');
+            if (batchEl) batchEl.innerHTML = '<i class="fa-solid fa-graduation-cap"></i> ' + (batch || 'HSC 2026');
+
+            const collegeEl = document.getElementById('detailUserCollege');
+            if (collegeEl) collegeEl.innerText = college || 'এইচএসসি পরীক্ষার্থী';
+
+            const followBtn = document.getElementById('detailFollowBtn');
+            applyFollowButtonState(followBtn, currentDetailUserKey);
+
+            const joinedTextEl = document.getElementById('detailJoinedText');
+            if (joinedTextEl) {
+                if (createdAt) {
+                    try {
+                        joinedTextEl.innerText = 'ICT Easy Learning এ যোগ দিয়েছে: ' + new Date(createdAt).toLocaleDateString('bn-BD', { year: 'numeric', month: 'long', day: 'numeric' });
+                    } catch (e) {
+                        joinedTextEl.innerText = 'ICT Easy Learning শিক্ষার্থী';
+                    }
+                } else {
+                    joinedTextEl.innerText = 'ICT Easy Learning শিক্ষার্থী';
+                }
+            }
 
             // ৪টি স্টাডি স্ট্যাটাস মান সেট (আজ, গতকাল, এই সপ্তাহ, সর্বমোট)
             document.getElementById('detailStatToday').innerText = todayTime || '০ মিনিট';
@@ -1843,29 +2121,17 @@
 
             const elWeek = document.getElementById('detailStatWeek');
             const elWeekSub = document.getElementById('detailStatWeekSessions');
-            if (elWeek) elWeek.innerText = weekTime || todayTime || '০ মিনিট';
-            if (elWeekSub) elWeekSub.innerText = weekSessions || todaySessions || '০ সেশন';
+            if (elWeek) elWeek.innerText = weekTime || '০ মিনিট';
+            if (elWeekSub) elWeekSub.innerText = weekSessions || '০ সেশন';
 
             const elTotal = document.getElementById('detailStatTotal');
             const elTotalSub = document.getElementById('detailStatTotalSessions');
-            if (elTotal) {
-                let cleanTotal = (typeof totalTime === 'string' && !totalTime.startsWith('http') && (totalTime.includes('ঘণ্টা') || totalTime.includes('মিনিট'))) ? totalTime : '৮২ ঘণ্টা ১০ মিনিট';
-                elTotal.innerText = cleanTotal;
-            }
-            if (elTotalSub) {
-                let cleanSub = (typeof totalSessions === 'string' && !totalSessions.startsWith('http') && totalSessions.includes('সেশন')) ? totalSessions : '১০২টি সেশন';
-                elTotalSub.innerText = cleanSub;
-            }
+            if (elTotal) elTotal.innerText = totalTime || '০ মিনিট';
+            if (elTotalSub) elTotalSub.innerText = totalSessions || '০ সেশন';
 
             // মডেল টেস্ট তালিকা লোড
             let exams = [];
-            const keyLower = String(userKey || '').toLowerCase();
-
-            // যদি নির্দিষ্ট ডেমো বট হয়
-            if (MOCK_EXAM_RECORDS[keyLower]) {
-                exams = [...MOCK_EXAM_RECORDS[keyLower]];
-            } else if (!userKey || userKey === 'me' || userKey.startsWith('me')) {
-                // কারেন্ট ইউজারের ক্ষেত্রে লোকাল স্টোরেজ থেকে প্রকৃত সাবমিশন লোড করি
+            if (!userKey || userKey === 'me' || String(userKey).startsWith('me')) {
                 try {
                     const subLive = JSON.parse(localStorage.getItem('ict_submitted_live_exams') || '{}');
                     Object.values(subLive).forEach(e => {
@@ -1881,7 +2147,7 @@
                             });
                         }
                     });
-                } catch(e) {}
+                } catch (e) {}
 
                 try {
                     const hist = JSON.parse(localStorage.getItem('ict_model_test_history') || '[]');
@@ -1897,7 +2163,7 @@
                             }
                         });
                     }
-                } catch(e) {}
+                } catch (e) {}
             }
 
             const listEl = document.getElementById('detailExamFullList');
@@ -1926,7 +2192,7 @@
                 `).join('');
             }
 
-            // যেকোনো ইউজারের ক্ষেত্রে ব্যাকএন্ড এপিআই বা database/exam_results.json থেকে তাজা ফলাফল চেক করি
+            // ব্যাকএন্ড এপিআই বা database/exam_results.json থেকে তাজা ফলাফল চেক করি
             if (userKey && typeof fetch === 'function') {
                 const tryLoadFreshExams = async () => {
                     let userExams = [];
@@ -1938,7 +2204,7 @@
                                 userExams = data.data;
                             }
                         }
-                    } catch(e) {}
+                    } catch (e) {}
 
                     if (userExams.length === 0) {
                         try {
@@ -1949,10 +2215,9 @@
                                     userExams = data2.data;
                                 }
                             }
-                        } catch(e) {}
+                        } catch (e) {}
                     }
 
-                    // Fallback to static ../database/exam_results.json
                     if (userExams.length === 0) {
                         try {
                             const staticRes = await fetch('../database/exam_results.json?t=' + Date.now());
@@ -1960,10 +2225,10 @@
                                 const allExams = await staticRes.json();
                                 userExams = allExams.filter(e =>
                                     String(e.studentId) === String(userKey) ||
-                                    (e.studentName && e.studentName.toLowerCase() === name.toLowerCase())
+                                    (e.studentName && e.studentName.toLowerCase() === String(name || '').toLowerCase())
                                 );
                             }
-                        } catch(e) {}
+                        } catch (e) {}
                     }
 
                     if (userExams.length > 0) {
@@ -1991,7 +2256,6 @@
                 tryLoadFreshExams();
             }
 
-            // ভিউ ট্রানজিশন
             document.getElementById('reading-room-main-view').style.display = 'none';
             document.getElementById('reading-room-user-detail-view').style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2004,70 +2268,136 @@
         }
 
         function openUserProfileModal(name, batch, college, todayTime, todaySessions, yestTime, yestSessions, userKey) {
-            showUserDetailView(name, batch, college, todayTime, todaySessions, yestTime || '৯ ঘণ্টা', yestSessions || '১৮ সেশন', '১৬ ঘণ্টা', '৩২ সেশন', '১৯৯ ঘণ্টা', '৩৯৮ সেশন', userKey);
+            showUserDetailView(name, batch, college, todayTime || '০ মিনিট', todaySessions || '০ সেশন', yestTime || '০ মিনিট', yestSessions || '০ সেশন', '০ মিনিট', '০ সেশন', '০ মিনিট', '০ সেশন', userKey);
         }
 
         function closeUserProfileModal() {
             hideUserDetailView();
         }
 
-        function toggleFollowUser(btn) {
-            if (!btn) return;
-            if (btn.classList.contains('followed')) {
-                btn.classList.remove('followed');
-                btn.innerHTML = '<i class="fa-solid fa-user-plus"></i> ফলো';
-                btn.style.background = '#FFFFFF';
-                btn.style.color = '#16A34A';
-            } else {
-                btn.classList.add('followed');
-                btn.innerHTML = '<i class="fa-solid fa-check"></i> ফলো করা হয়েছে';
-                btn.style.background = '#16A34A';
-                btn.style.color = '#FFFFFF';
-            }
-        }
-
         // ==========================================
-        // PERSISTENT STUDY STOPWATCH TIMER LOGIC
+        // LEADERBOARD RENDERING & FILTERING
         // ==========================================
-        let studyTimerInterval = null;
-        let isStudying = false;
+        function renderLeaderboard() {
+            const rankingContainer = document.getElementById('rankingListContainer');
+            if (!rankingContainer) return;
 
-        function getTodayDateStr() {
-            const now = new Date();
-            return now.toISOString().split('T')[0];
-        }
-
-        function getCurrentStudySeconds() {
-            const todayStr = getTodayDateStr();
-            const savedDate = localStorage.getItem('ict_study_date');
-
-            if (savedDate && savedDate !== todayStr) {
-                // দিন পরিবর্তন হলে আগের দিনের স্টাডি টাইম গতকালের জন্য সংরক্ষণ
-                const prevAcc = parseInt(localStorage.getItem('ict_study_accumulated') || '0', 10);
-                if (prevAcc > 0) {
-                    localStorage.setItem('ict_study_yesterday', String(prevAcc));
+            // কারেন্ট ইউজারের লাইভ স্ট্যাটস আপডেট
+            const liveStats = normalizeStudyStats(getMyStudyStats());
+            allReadingRoomStudents.forEach(st => {
+                if (st.isMe) {
+                    st.studyStats = liveStats;
                 }
-                localStorage.setItem('ict_study_accumulated', '0');
-                localStorage.setItem('ict_study_date', todayStr);
-                localStorage.setItem('ict_study_sessions', '0');
-            } else if (!savedDate) {
-                localStorage.setItem('ict_study_date', todayStr);
+            });
+
+            const followedSet = getFollowedSet();
+            let filtered = allReadingRoomStudents.filter(st => {
+                if (currentSubTab === 'following') {
+                    return followedSet.has(String(st.userKey));
+                }
+                return true;
+            });
+
+            // সিলেক্টেড ফিল্টার অনুযায়ী স্টাডি টাইম বেশি থেকে কম সাজানো
+            const sorted = [...filtered].sort((a, b) => {
+                const secA = getSecondsForFilter(a.studyStats, currentTimeFilter);
+                const secB = getSecondsForFilter(b.studyStats, currentTimeFilter);
+                if (secB !== secA) return secB - secA;
+                if (a.isMe !== b.isMe) return a.isMe ? -1 : 1;
+                return (a.origIndex || 0) - (b.origIndex || 0);
+            });
+
+            lastSortedOrderSig = sorted.map(s => s.userKey).join(',');
+
+            rankingContainer.innerHTML = '';
+
+            if (sorted.length === 0) {
+                rankingContainer.innerHTML = `
+                    <div style="text-align: center; padding: 36px 16px; color: #64748B; background: #F8FAFC; border-radius: 16px; border: 1px dashed #CBD5E1;">
+                        <i class="fa-solid fa-user-group" style="font-size: 2rem; color: #94A3B8; margin-bottom: 10px;"></i>
+                        <h4 style="font-size: 1rem; font-weight: 700; color: #334155; margin: 0 0 6px 0;">ফলো করা কোনো শিক্ষার্থী পাওয়া যায়নি</h4>
+                        <p style="font-size: 0.85rem; color: #64748B; margin: 0;">যেকোনো শিক্ষার্থীর প্রোফাইলে গিয়ে "ফলো" বাটনে ক্লিক করলে এখানে দেখাবে।</p>
+                    </div>
+                `;
+            } else {
+                sorted.forEach((st, idx) => {
+                    const secs = getSecondsForFilter(st.studyStats, currentTimeFilter);
+                    const formatted = formatStudyShort(secs);
+
+                    const card = document.createElement('div');
+                    card.className = st.isMe ? 'rr-rank-card rr-my-rank-card' : 'rr-rank-card';
+                    if (st.isMe) card.id = 'myRankingCard';
+                    card.onclick = () => openStudentDetail(st);
+
+                    card.innerHTML = `
+                        <div class="rr-rank-left">
+                            <div class="rr-rank-medal-wrap">
+                                <span class="rr-rank-number" style="font-weight: ${st.isMe ? '800' : '700'}; color: ${st.isMe ? '#15803D' : '#64748B'};">${toBnDigits(idx + 1)}</span>
+                            </div>
+                            <div class="rr-user-avatar-wrap ${st.isMe ? 'ring-green' : 'ring-blue'}">
+                                <img src="${st.avatar}" alt="${st.name}" class="rr-user-avatar">
+                                <span class="live-indicator" style="${st.isMe ? 'background: #22C55E;' : ''}"></span>
+                            </div>
+                            <div class="rr-user-info">
+                                <div class="rr-name-row">
+                                    <span class="rr-name-dot ${st.isMe ? 'green' : ''}"></span> ${st.name}
+                                    ${st.isMe ? '<span style="font-size:0.72rem; background:#DCFCE7; color:#15803D; font-weight:700; padding:1px 6px; border-radius:9999px; margin-left:4px;">তুমি</span>' : ''}
+                                </div>
+                                <div class="rr-tags-row">
+                                    <span class="rr-tag-pill">${st.batch}</span>
+                                    <span class="rr-tag-pill college-pill">🏛️ ${st.college}</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rr-rank-time">
+                            <span class="rr-time-val" ${st.isMe ? 'id="myRankTimeVal"' : ''}>${formatted.val}</span>
+                            <span class="rr-time-unit">${formatted.unit}</span>
+                        </div>
+                    `;
+                    rankingContainer.appendChild(card);
+                });
             }
 
-            const accumulated = parseInt(localStorage.getItem('ict_study_accumulated') || '0', 10);
-            const isRunning = localStorage.getItem('ict_study_running') === 'true';
-            const startTs = parseInt(localStorage.getItem('ict_study_start_ts') || '0', 10);
+            // অবস্থান ও মোট শিক্ষার্থী সংখ্যা আপডেট
+            const totalAll = Math.max(1, allReadingRoomStudents.length);
+            const myIndexInAll = [...allReadingRoomStudents]
+                .sort((a, b) => {
+                    const secA = getSecondsForFilter(a.studyStats, currentTimeFilter);
+                    const secB = getSecondsForFilter(b.studyStats, currentTimeFilter);
+                    if (secB !== secA) return secB - secA;
+                    if (a.isMe !== b.isMe) return a.isMe ? -1 : 1;
+                    return (a.origIndex || 0) - (b.origIndex || 0);
+                })
+                .findIndex(s => s.isMe);
 
-            if (isRunning && startTs > 0) {
-                const elapsed = Math.max(0, Math.floor((Date.now() - startTs) / 1000));
-                return accumulated + elapsed;
+            const posEl = document.querySelector('.rr-position-text');
+            if (posEl) {
+                if (currentSubTab === 'following') {
+                    posEl.innerText = `ফলো করা: ${toBnDigits(sorted.length)} জন`;
+                } else if (myIndexInAll >= 0) {
+                    posEl.innerText = `তোমার অবস্থান ${toBnDigits(myIndexInAll + 1)}/${toBnDigits(totalAll)}`;
+                } else {
+                    posEl.innerText = `মোট শিক্ষার্থী ${toBnDigits(totalAll)} জন`;
+                }
             }
-            return accumulated;
+
+            const activeCountEl = document.getElementById('rrActiveCountText');
+            if (activeCountEl) {
+                activeCountEl.innerText = `এখন পড়ছে ${toBnDigits(totalAll)} জন`;
+            }
+            const headerLiveEl = document.getElementById('headerLiveCount');
+            if (headerLiveEl) {
+                headerLiveEl.innerText = toBnDigits(totalAll);
+            }
         }
 
+        // ==========================================
+        // PERSISTENT STUDY STOPWATCH DISPLAY LOGIC
+        // ==========================================
         function updateStudyTimerDisplay() {
-            const totalSecs = getCurrentStudySeconds();
-            const isRunning = localStorage.getItem('ict_study_running') === 'true';
+            const stats = getMyStudyStats();
+            const totalSecs = stats.todaySeconds || 0;
+            const isRunning = Boolean(stats.isRunning);
 
             const displayEl = document.getElementById('displayStudyTime');
             const unitEl = document.querySelector('.rr-timer-unit');
@@ -2092,7 +2422,7 @@
                     if (unitEl) unitEl.innerText = secs > 0 ? 'মিনিট ' + toBnDigits(secs) + ' সে.' : 'মিনিট';
                 } else {
                     const remMins = Math.floor((totalSecs % 3600) / 60);
-                    displayEl.innerText = toBnDigits(hrs) + ':' + (remMins < 10 ? '০' : '') + toBnDigits(remMins);
+                    displayEl.innerText = toBnDigits(hrs) + ':' + toBnDigits(padZero(remMins));
                     if (unitEl) unitEl.innerText = 'ঘণ্টা';
                 }
             }
@@ -2110,113 +2440,95 @@
                     }
                 } else {
                     if (totalSecs > 0) {
-                        if (totalSecs < 60) {
-                            statusEl.innerHTML = `সেশন সম্পন্ন! আজ মোট ${toBnDigits(totalSecs)} সেকেন্ড পড়েছেন।`;
-                        } else {
-                            statusEl.innerHTML = `সেশন সম্পন্ন! আজ মোট ${toBnDigits(mins)} মিনিট পড়েছেন।`;
-                        }
+                        statusEl.innerHTML = `সেশন পজ করা আছে • আজ মোট ${formatStudyDurationBn(totalSecs)} পড়েছেন।`;
                     } else {
                         statusEl.innerText = 'আজ এখনো কোনো সেশন শেষ হয়নি';
                     }
                 }
             }
 
-            // ৩. আজকের টার্গেট প্রগ্রেস পার্সেন্টেজ আপডেট
+            // ৩. উপরের পিল-এ আজকের প্রকৃত পড়ার সময় প্রদর্শন (ফিক্সড ০% ৮ ঘণ্টা ৩০ মিনিট নয়)
             if (targetEl) {
-                const targetMinutes = 510; // ৮ ঘণ্টা ৩০ মিনিট = ৫১০ মিনিট
-                const pct = Math.min(100, Math.round((mins / targetMinutes) * 100));
-                targetEl.innerHTML = `${toBnDigits(pct)}% · ৮ ঘণ্টা ৩০ মিনিট`;
+                targetEl.innerText = `আজ: ${formatStudyDurationBn(totalSecs)}`;
             }
 
-            // ৪. হিরো বাটন ও ফ্লোটিং বটম বাটন স্টেট সিঙ্ক
+            // ৪. টাইমলাইন বারের ১২টি সেগমেন্ট আপডেট (প্রতি ৩০ মিনিটে ১টি সেগমেন্ট)
+            const bar = document.getElementById('rrTimelineBar');
+            if (bar) {
+                const segs = bar.querySelectorAll('.rr-timeline-segment');
+                const activeCount = totalSecs > 0 ? Math.min(segs.length, Math.max(1, Math.ceil(totalSecs / 1800))) : 0;
+                segs.forEach((seg, i) => {
+                    if (i < activeCount) seg.classList.add('active');
+                    else seg.classList.remove('active');
+                });
+            }
+
+            // ৫. হিরো বাটন ও ফ্লোটিং বটম বাটন স্টেট সিঙ্ক
             if (isRunning) {
                 if (btnHero) {
                     btnHero.innerHTML = '<i class="fa-solid fa-pause"></i> পজ করুন';
                     btnHero.style.background = '#FEE2E2';
                     btnHero.style.color = '#DC2626';
                 }
-                if (btnBottom) {
-                    btnBottom.classList.add('is-running');
-                }
-                if (bottomText) {
-                    bottomText.innerText = 'পড়া চলছে • পজ করুন';
-                }
-                if (bottomIcon) {
-                    bottomIcon.innerHTML = '<i class="fa-solid fa-pause"></i>';
-                }
+                if (btnBottom) btnBottom.classList.add('is-running');
+                if (bottomText) bottomText.innerText = 'পড়া চলছে • পজ করুন';
+                if (bottomIcon) bottomIcon.innerHTML = '<i class="fa-solid fa-pause"></i>';
             } else {
                 if (btnHero) {
-                    btnHero.innerHTML = totalSecs > 0 ? '<i class="fa-solid fa-play"></i> পুনরায় শুরু করুন' : '<i class="fa-solid fa-play"></i> স্টাডি শুরু করুন';
+                    btnHero.innerHTML = totalSecs > 0
+                        ? '<i class="fa-solid fa-play"></i> পুনরায় শুরু করুন'
+                        : '<i class="fa-solid fa-play"></i> স্টাডি শুরু করুন';
                     btnHero.style.background = '#FFFFFF';
                     btnHero.style.color = '#15803D';
                 }
-                if (btnBottom) {
-                    btnBottom.classList.remove('is-running');
-                }
+                if (btnBottom) btnBottom.classList.remove('is-running');
                 if (bottomText) {
-                    bottomText.innerText = totalSecs > 0 ? 'পড়া চালিয়ে যান • ৩০ মিনিট' : 'পড়া শুরু • ৩০ মিনিট';
+                    bottomText.innerText = totalSecs > 0 ? 'পড়া চালিয়ে যান' : 'পড়া শুরু করুন';
                 }
-                if (bottomIcon) {
-                    bottomIcon.innerHTML = '<i class="fa-solid fa-play"></i>';
-                }
+                if (bottomIcon) bottomIcon.innerHTML = '<i class="fa-solid fa-play"></i>';
             }
 
-            // ৫. লিডারবোর্ডে নিজের কার্ডের টাইম আপডেট
+            // ৬. লিডারবোর্ডে নিজের কার্ডের টাইম ও র‍্যাংক আপডেট
+            const filterSecs = getSecondsForFilter(normalizeStudyStats(stats), currentTimeFilter);
+            const myShort = formatStudyShort(filterSecs);
             const myRankTimeEl = document.getElementById('myRankTimeVal');
             if (myRankTimeEl) {
-                if (totalSecs < 60) {
-                    myRankTimeEl.innerText = '০:' + (totalSecs < 10 ? '০' : '') + toBnDigits(totalSecs);
-                } else if (totalSecs < 3600) {
-                    myRankTimeEl.innerText = toBnDigits(mins) + ':' + (secs < 10 ? '০' : '') + toBnDigits(secs);
-                } else {
-                    const remMins = Math.floor((totalSecs % 3600) / 60);
-                    myRankTimeEl.innerText = toBnDigits(hrs) + ':' + (remMins < 10 ? '০' : '') + toBnDigits(remMins);
+                myRankTimeEl.innerText = myShort.val;
+                const unitSibling = myRankTimeEl.nextElementSibling;
+                if (unitSibling) unitSibling.innerText = myShort.unit;
+            }
+
+            // র‍্যাংক ক্রম পরিবর্তন হলে সাথে সাথে রি-রেন্ডার
+            if (allReadingRoomStudents.length > 0) {
+                const meObj = allReadingRoomStudents.find(s => s.isMe);
+                if (meObj) meObj.studyStats = normalizeStudyStats(stats);
+                const followedSet = getFollowedSet();
+                const currentOrder = allReadingRoomStudents
+                    .filter(st => currentSubTab !== 'following' || followedSet.has(String(st.userKey)))
+                    .sort((a, b) => {
+                        const secA = getSecondsForFilter(a.studyStats, currentTimeFilter);
+                        const secB = getSecondsForFilter(b.studyStats, currentTimeFilter);
+                        if (secB !== secA) return secB - secA;
+                        if (a.isMe !== b.isMe) return a.isMe ? -1 : 1;
+                        return (a.origIndex || 0) - (b.origIndex || 0);
+                    })
+                    .map(s => s.userKey)
+                    .join(',');
+                if (currentOrder !== lastSortedOrderSig) {
+                    renderLeaderboard();
                 }
             }
         }
 
         function toggleStudySession() {
-            const isRunning = localStorage.getItem('ict_study_running') === 'true';
-
-            if (!isRunning) {
-                // স্টাডি শুরু
-                localStorage.setItem('ict_study_running', 'true');
-                localStorage.setItem('ict_study_start_ts', String(Date.now()));
-                if (!localStorage.getItem('ict_study_date')) {
-                    localStorage.setItem('ict_study_date', getTodayDateStr());
-                }
-
-                if (!studyTimerInterval) {
-                    studyTimerInterval = setInterval(updateStudyTimerDisplay, 1000);
-                }
-            } else {
-                // স্টাডি পজ
-                const startTs = parseInt(localStorage.getItem('ict_study_start_ts') || '0', 10);
-                const prevAcc = parseInt(localStorage.getItem('ict_study_accumulated') || '0', 10);
-                const elapsed = startTs > 0 ? Math.max(0, Math.floor((Date.now() - startTs) / 1000)) : 0;
-                const newAcc = prevAcc + elapsed;
-
-                localStorage.setItem('ict_study_accumulated', String(newAcc));
-                localStorage.setItem('ict_study_running', 'false');
-                localStorage.removeItem('ict_study_start_ts');
-
-                // সেশন কাউন্ট বৃদ্ধি (যদি কমপক্ষে ১০ সেকেন্ড পড়া হয়)
-                if (elapsed >= 10) {
-                    const sessions = parseInt(localStorage.getItem('ict_study_sessions') || '0', 10) + 1;
-                    localStorage.setItem('ict_study_sessions', String(sessions));
-                }
-
-                if (studyTimerInterval) {
-                    clearInterval(studyTimerInterval);
-                    studyTimerInterval = null;
-                }
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.toggle === 'function') {
+                window.IctStudyTracker.toggle();
             }
-
             updateStudyTimerDisplay();
         }
 
         // ==========================================
-        // SYNC LOGGED-IN STUDENT INTO READING ROOM
+        // SYNC LOGGED-IN STUDENT & ALL STUDENTS
         // ==========================================
         function getLoggedInUser() {
             try {
@@ -2224,34 +2536,46 @@
                 if (raw1) return JSON.parse(raw1);
                 const raw2 = localStorage.getItem('ict_student_user');
                 if (raw2) return JSON.parse(raw2);
-            } catch(e) {}
+            } catch (e) {}
             return null;
         }
 
         function syncLoggedInStudent() {
             const user = getLoggedInUser();
-            if (!user) return;
-
-            const name = user.name || 'শিক্ষার্থী';
-            const college = user.college || 'এইচএসসি পরীক্ষার্থী';
-            const batch = user.hscYear || 'HSC 2026';
-            const avatar = user.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&q=80';
+            const name = (user && user.name) ? user.name : 'শিক্ষার্থী';
+            const college = (user && user.college) ? user.college : 'এইচএসসি পরীক্ষার্থী';
+            const batch = (user && (user.hscYear || user.hsc_batch)) ? (user.hscYear || user.hsc_batch) : 'HSC 2026';
+            const avatar = (user && user.avatar) ? user.avatar : 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&q=80';
+            const myId = (user && (user._id || user.id)) ? String(user._id || user.id) : 'me';
 
             // ১. হেডার নাম ও অবতার আপডেট
             const nameEl = document.getElementById('siteHeaderUserName');
-            if (nameEl) nameEl.innerText = name;
+            if (nameEl && user && user.name) nameEl.innerText = name;
             const a1 = document.getElementById('siteHeaderAvatar');
             const a2 = document.getElementById('myHeaderAvatar');
-            if (a1) a1.src = avatar;
-            if (a2) a2.src = avatar;
+            if (a1 && avatar) a1.src = avatar;
+            if (a2 && avatar) a2.src = avatar;
 
-            // ২. একটিভ ইউজার বাবল রো-তে কারেন্ট ইউজার যুক্ত করা (প্রথম বাবল হিসেবে)
             const activeRow = document.getElementById('activeUsersRow');
-            if (activeRow && !document.getElementById('activeBubbleMe')) {
+            const myStudentObj = {
+                userKey: myId,
+                name: name,
+                college: college,
+                batch: batch,
+                avatar: avatar,
+                isMe: true,
+                origIndex: 0,
+                createdAt: user && user.createdAt ? user.createdAt : '',
+                studyStats: normalizeStudyStats(getMyStudyStats())
+            };
+
+            allReadingRoomStudents = user ? [myStudentObj] : [];
+
+            if (activeRow && user && !document.getElementById('activeBubbleMe')) {
                 const myBubble = document.createElement('div');
                 myBubble.className = 'rr-user-bubble rr-bubble-me';
                 myBubble.id = 'activeBubbleMe';
-                myBubble.onclick = showMyUserProfile;
+                myBubble.onclick = () => openStudentDetail(myStudentObj);
                 myBubble.innerHTML = `
                     <div class="rr-bubble-ring" style="border: 2.5px solid #22C55E; box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.4);">
                         <img src="${avatar}" alt="${name}" class="rr-bubble-img">
@@ -2261,49 +2585,9 @@
                 activeRow.prepend(myBubble);
             }
 
-            // ৩. র‍্যাংকিং তালিকায় কারেন্ট ইউজারের কার্ড যোগ করা
-            const rankingContainer = document.getElementById('rankingListContainer');
-            if (rankingContainer && !document.getElementById('myRankingCard')) {
-                const myCard = document.createElement('div');
-                myCard.className = 'rr-rank-card rr-my-rank-card';
-                myCard.id = 'myRankingCard';
-                myCard.onclick = showMyUserProfile;
-                myCard.innerHTML = `
-                    <div class="rr-rank-left">
-                        <div class="rr-rank-medal-wrap">
-                            <span class="rr-rank-number" id="myRankNumber" style="font-weight: 800; color: #15803D;">#</span>
-                        </div>
-                        <div class="rr-user-avatar-wrap ring-green">
-                            <img src="${avatar}" alt="${name}" class="rr-user-avatar">
-                            <span class="live-indicator" style="background: #22C55E;"></span>
-                        </div>
-                        <div class="rr-user-info">
-                            <div class="rr-name-row">
-                                <span class="rr-name-dot green"></span> ${name}
-                                <span style="font-size:0.72rem; background:#DCFCE7; color:#15803D; font-weight:700; padding:1px 6px; border-radius:9999px; margin-left:4px;">তুমি</span>
-                            </div>
-                            <div class="rr-tags-row">
-                                <span class="rr-tag-pill">${batch}</span>
-                                <span class="rr-tag-pill college-pill">🏛️ ${college}</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="rr-rank-time">
-                        <span class="rr-time-val" id="myRankTimeVal">০:০০</span>
-                        <span class="rr-time-unit">মিনিট</span>
-                    </div>
-                `;
-                // তালিকার শুরুতে বা ৪ নম্বরে ইনসার্ট
-                rankingContainer.prepend(myCard);
-            }
+            renderLeaderboard();
 
-            // ৪. 'তোমার অবস্থান' টেক্সট আপডেট
-            const posEl = document.querySelector('.rr-position-text');
-            if (posEl) {
-                posEl.innerText = 'তোমার অবস্থান ১/১৯২';
-            }
-
-            // ৫. শুধুমাত্র ব্যাকএন্ড / database/students.json থেকে সক্রিয় শিক্ষার্থীদের রিডিং রুমে যুক্ত করা
+            // ২. ব্যাকএন্ড / database/students.json থেকে সব শিক্ষার্থী লোড
             (async function loadReadingRoomStudents() {
                 let backendStudents = [];
                 try {
@@ -2313,7 +2597,7 @@
                             backendStudents = apiRes.data;
                         }
                     }
-                } catch(e) {}
+                } catch (e) {}
 
                 if (!backendStudents || backendStudents.length === 0) {
                     try {
@@ -2321,7 +2605,7 @@
                         if (r.ok) {
                             backendStudents = await r.json();
                         }
-                    } catch(e) {}
+                    } catch (e) {}
                 }
 
                 if (!Array.isArray(backendStudents)) backendStudents = [];
@@ -2329,13 +2613,13 @@
                 const myNameLower = String(name || '').trim().toLowerCase();
                 const myPhone = user && user.emailOrNumber ? String(user.emailOrNumber).trim() : '';
 
-                let totalCount = document.getElementById('myRankingCard') ? 1 : 0;
                 backendStudents.forEach((st, idx) => {
                     const stName = st.name || 'শিক্ষার্থী';
                     const stPhone = st.emailOrNumber ? String(st.emailOrNumber).trim() : '';
-                    const isMe = (myPhone && stPhone && stPhone === myPhone) || (myNameLower && stName.trim().toLowerCase() === myNameLower);
+                    const isMe = Boolean(user && ((myPhone && stPhone && stPhone === myPhone) || (myNameLower && stName.trim().toLowerCase() === myNameLower)));
                     if (isMe) {
-                        return; // কারেন্ট ইউজার ইতিমধ্যে উপরে যুক্ত আছে
+                        if (st.createdAt && !myStudentObj.createdAt) myStudentObj.createdAt = st.createdAt;
+                        return;
                     }
 
                     const stCollege = st.college || 'এইচএসসি পরীক্ষার্থী';
@@ -2344,13 +2628,25 @@
                     const stId = String(st._id || stName);
                     const safeKey = stId.replace(/[^a-zA-Z0-9_-]/g, '_');
                     const bubbleId = 'activeBubble_' + safeKey;
-                    const cardId = 'rankCard_' + safeKey;
+
+                    const stObj = {
+                        userKey: stId,
+                        name: stName,
+                        college: stCollege,
+                        batch: stBatch,
+                        avatar: stAvatar,
+                        isMe: false,
+                        origIndex: idx + 1,
+                        createdAt: st.createdAt || '',
+                        studyStats: normalizeStudyStats(st.studyStats)
+                    };
+                    allReadingRoomStudents.push(stObj);
 
                     if (activeRow && !document.getElementById(bubbleId)) {
                         const bubble = document.createElement('div');
                         bubble.className = 'rr-user-bubble';
                         bubble.id = bubbleId;
-                        bubble.onclick = () => showUserDetailView(stName, stBatch, stCollege, '২ ঘণ্টা ১৫ মিনিট', '৩ সেশন', '৩ ঘণ্টা', '৫ সেশন', '১২ ঘণ্টা', '১৮ সেশন', '৫৮ ঘণ্টা', '৯৮ সেশন', stId, stAvatar);
+                        bubble.onclick = () => openStudentDetail(stObj);
                         bubble.innerHTML = `
                             <div class="rr-bubble-ring">
                                 <img src="${stAvatar}" alt="${stName}" class="rr-bubble-img">
@@ -2359,111 +2655,50 @@
                         `;
                         activeRow.appendChild(bubble);
                     }
-
-                    if (rankingContainer && !document.getElementById(cardId)) {
-                        const card = document.createElement('div');
-                        card.className = 'rr-rank-card';
-                        card.id = cardId;
-                        card.onclick = () => showUserDetailView(stName, stBatch, stCollege, '২ ঘণ্টা ১৫ মিনিট', '৩ সেশন', '৩ ঘণ্টা', '৫ সেশন', '১২ ঘণ্টা', '১৮ সেশন', '৫৮ ঘণ্টা', '৯৮ সেশন', stId, stAvatar);
-                        card.innerHTML = `
-                            <div class="rr-rank-left">
-                                <div class="rr-rank-medal-wrap">
-                                    <span class="rr-rank-number" style="font-weight: 700; color: #64748B;">${toBnDigits(totalCount + 1)}</span>
-                                </div>
-                                <div class="rr-user-avatar-wrap ring-blue">
-                                    <img src="${stAvatar}" alt="${stName}" class="rr-user-avatar">
-                                    <span class="live-indicator"></span>
-                                </div>
-                                <div class="rr-user-info">
-                                    <div class="rr-name-row">
-                                        <span class="rr-name-dot"></span> ${stName}
-                                    </div>
-                                    <div class="rr-tags-row">
-                                        <span class="rr-tag-pill">${stBatch}</span>
-                                        <span class="rr-tag-pill college-pill">🏛️ ${stCollege}</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="rr-rank-time">
-                                <span class="rr-time-val">${toBnDigits(st.testsCompleted || 0)}</span>
-                                <span class="rr-time-unit">টেস্ট</span>
-                            </div>
-                        `;
-                        rankingContainer.appendChild(card);
-                    }
-                    totalCount++;
                 });
 
-                const activeCountEl = document.getElementById('rrActiveCountText');
-                if (activeCountEl) {
-                    activeCountEl.innerText = 'এখন পড়ছে ' + toBnDigits(Math.max(1, totalCount)) + ' জন';
-                }
-                const posEl2 = document.querySelector('.rr-position-text');
-                if (posEl2) {
-                    posEl2.innerText = 'তোমার অবস্থান ১/' + toBnDigits(Math.max(1, totalCount));
-                }
+                renderLeaderboard();
             })();
         }
 
-        // নিজের প্রোফাইল কার্ড দেখানো (ছবির মতো ৪টি উল্লম্ব সারি সহ)
         function showMyUserProfile() {
-            const user = getLoggedInUser();
-            const name = user ? user.name : 'আমার প্রোফাইল';
-            const college = user ? user.college : 'এইচএসসি পরীক্ষার্থী';
-            const batch = user ? user.hscYear : 'HSC 2026';
-            const avatar = user ? user.avatar : '';
-
-            const totalSecs = getCurrentStudySeconds();
-            const mins = Math.floor(totalSecs / 60);
-            const hrs = Math.floor(totalSecs / 3600);
-            const sessions = parseInt(localStorage.getItem('ict_study_sessions') || '1', 10);
-            const yestSecs = parseInt(localStorage.getItem('ict_study_yesterday') || '0', 10);
-            const yestMins = Math.floor(yestSecs / 60);
-
-            let todayTimeStr = '';
-            if (totalSecs < 60) {
-                todayTimeStr = toBnDigits(totalSecs) + ' সেকেন্ড';
-            } else if (totalSecs < 3600) {
-                todayTimeStr = toBnDigits(mins) + ' মিনিট';
-            } else {
-                const remMins = Math.floor((totalSecs % 3600) / 60);
-                todayTimeStr = toBnDigits(hrs) + ' ঘণ্টা ' + toBnDigits(remMins) + ' মিনিট';
+            const meObj = allReadingRoomStudents.find(s => s.isMe);
+            if (meObj) {
+                openStudentDetail(meObj);
+                return;
             }
-
-            const yestTimeStr = yestMins > 0 ? (yestMins >= 60 ? toBnDigits(Math.floor(yestMins / 60)) + ' ঘণ্টা ' + toBnDigits(yestMins % 60) + ' মিনিট' : toBnDigits(yestMins) + ' মিনিট') : '০ মিনিট';
-            const yestSessionsStr = yestMins > 0 ? toBnDigits(Math.max(1, Math.round(yestMins / 30))) + ' সেশন' : '০ সেশন';
-
-            const weekHours = Math.max(0, Math.floor((totalSecs + yestSecs) / 3600));
-            const weekMins = Math.floor(((totalSecs + yestSecs) % 3600) / 60);
-            const weekTimeStr = weekHours > 0 ? `${toBnDigits(weekHours)} ঘণ্টা ${toBnDigits(weekMins)} মিনিট` : (weekMins > 0 ? `${toBnDigits(weekMins)} মিনিট` : todayTimeStr);
-            const weekSessionsStr = toBnDigits(sessions + (yestMins > 0 ? Math.max(1, Math.round(yestMins / 30)) : 0)) + ' সেশন';
-
+            const user = getLoggedInUser();
+            const stats = normalizeStudyStats(getMyStudyStats());
             showUserDetailView(
-                name,
-                batch,
-                college,
-                todayTimeStr,
-                toBnDigits(sessions) + 'টি সেশন',
-                yestTimeStr,
-                yestSessionsStr,
-                weekTimeStr,
-                weekSessionsStr,
-                weekTimeStr,
-                weekSessionsStr,
+                user ? user.name : 'আমার প্রোফাইল',
+                user ? (user.hscYear || 'HSC 2026') : 'HSC 2026',
+                user ? (user.college || 'এইচএসসি পরীক্ষার্থী') : 'এইচএসসি পরীক্ষার্থী',
+                formatStudyDurationBn(stats.todaySeconds),
+                `${toBnDigits(stats.todaySessions)} সেশন`,
+                formatStudyDurationBn(stats.yesterdaySeconds),
+                `${toBnDigits(stats.yesterdaySessions)} সেশন`,
+                formatStudyDurationBn(stats.weekSeconds),
+                `${toBnDigits(stats.weekSessions)} সেশন`,
+                formatStudyDurationBn(stats.totalSeconds),
+                `${toBnDigits(stats.totalSessions)} সেশন`,
                 'me',
-                avatar
+                user ? user.avatar : ''
             );
         }
 
-        // Time Filter Tabs Switcher
+        // Time Filter Tabs Switcher (আজ, এই সপ্তাহ, এই মাস, সর্বমোট)
         function switchTimeFilter(btn, type) {
             document.querySelectorAll('.rr-filter-tab').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            if (btn) btn.classList.add('active');
+            currentTimeFilter = type || 'today';
+            renderLeaderboard();
         }
 
         function switchSubTab(btn, type) {
             document.querySelectorAll('.rr-subtab-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            if (btn) btn.classList.add('active');
+            currentSubTab = type || 'all';
+            renderLeaderboard();
         }
 
         function openChatNotice() {
@@ -2474,10 +2709,10 @@
         document.addEventListener('DOMContentLoaded', () => {
             syncLoggedInStudent();
             updateStudyTimerDisplay();
-
-            const isRunning = localStorage.getItem('ict_study_running') === 'true';
-            if (isRunning) {
-                studyTimerInterval = setInterval(updateStudyTimerDisplay, 1000);
+            if (window.IctStudyTracker && typeof window.IctStudyTracker.subscribe === 'function') {
+                window.IctStudyTracker.subscribe(() => {
+                    updateStudyTimerDisplay();
+                });
             }
         });
     </script>

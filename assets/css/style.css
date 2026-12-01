@@ -4897,3 +4897,11 @@ body.dark-mode .cq-card table th,
     border-color: #334155 !important;
     color: #F8FAFC !important;
 }
+
+/* Model Test Exam Mode: Hide 'ব্যাখ্যা দেখুন' and 'পড়া হয়েছে' until submitted */
+.modern-exp-btn.exam-hidden,
+.mcq-read-toggle-box.exam-hidden,
+.modern-quiz-card.exam-mode:not(.exam-submitted) .modern-exp-btn,
+.modern-quiz-card.exam-mode .mcq-read-toggle-box {
+    display: none !important;
+}

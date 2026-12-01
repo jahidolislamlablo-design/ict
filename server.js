@@ -597,6 +597,23 @@ const StudentSchema = new mongoose.Schema({
   isCurrentUser: {
     type: Boolean,
     default: false
+  },
+  studyStats: {
+    todayDate: { type: String, default: '' },
+    todaySeconds: { type: Number, default: 0 },
+    todaySessions: { type: Number, default: 0 },
+    yesterdayDate: { type: String, default: '' },
+    yesterdaySeconds: { type: Number, default: 0 },
+    yesterdaySessions: { type: Number, default: 0 },
+    weekKey: { type: String, default: '' },
+    weekSeconds: { type: Number, default: 0 },
+    weekSessions: { type: Number, default: 0 },
+    monthKey: { type: String, default: '' },
+    monthSeconds: { type: Number, default: 0 },
+    monthSessions: { type: Number, default: 0 },
+    totalSeconds: { type: Number, default: 0 },
+    totalSessions: { type: Number, default: 0 },
+    lastActiveAt: { type: String, default: '' }
   }
 }, { timestamps: true });
 
@@ -4445,6 +4462,9 @@ app.post('/api/auth/sync-profile', async (req, res) => {
       }
 
       if (!student) {
+        const initialStats = (req.body && req.body.studyStats && typeof req.body.studyStats === 'object')
+          ? mergeStudyStats({}, req.body.studyStats)
+          : undefined;
         student = new Student({
           name: cleanName,
           emailOrNumber: normEmailOrNumber || ('student_' + Date.now()),
@@ -4454,7 +4474,8 @@ app.post('/api/auth/sync-profile', async (req, res) => {
           avatar: cleanAvatar,
           points: numPoints,
           testsCompleted: numTests,
-          isCurrentUser: false
+          isCurrentUser: false,
+          ...(initialStats ? { studyStats: initialStats } : {})
         });
         await student.save();
       } else {
@@ -4463,6 +4484,9 @@ app.post('/api/auth/sync-profile', async (req, res) => {
         if (cleanAvatar && !cleanAvatar.includes('placeholder')) student.avatar = cleanAvatar;
         if (numPoints > (student.points || 0)) student.points = numPoints;
         if (numTests > (student.testsCompleted || 0)) student.testsCompleted = numTests;
+        if (req.body && req.body.studyStats && typeof req.body.studyStats === 'object') {
+          student.studyStats = mergeStudyStats(student.studyStats, req.body.studyStats);
+        }
         await student.save();
       }
       await syncDatabaseJson('students');
@@ -4498,6 +4522,9 @@ app.post('/api/auth/sync-profile', async (req, res) => {
         if (cleanAvatar) s.avatar = cleanAvatar;
         if (numPoints > (s.points || 0)) s.points = numPoints;
         if (numTests > (s.testsCompleted || 0)) s.testsCompleted = numTests;
+        if (req.body && req.body.studyStats && typeof req.body.studyStats === 'object') {
+          s.studyStats = mergeStudyStats(s.studyStats, req.body.studyStats);
+        }
       }
       fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
       triggerGitPushDebounced('Auto push updated student profile: ' + (student ? student.name : 'student'));
@@ -4510,6 +4537,91 @@ app.post('/api/auth/sync-profile', async (req, res) => {
       user: sanitizeUser(student)
     });
   } catch(err) {
+    return res.status(500).json({ success: false, message: err.message });
+  }
+});
+
+function mergeStudyStats(existing = {}, incoming = {}) {
+  const prev = existing && typeof existing === 'object' ? existing : {};
+  const next = incoming && typeof incoming === 'object' ? incoming : {};
+  const todayDate = String(next.todayDate || prev.todayDate || '');
+  const sameToday = todayDate && prev.todayDate === todayDate;
+  const weekKey = String(next.weekKey || prev.weekKey || '');
+  const sameWeek = weekKey && prev.weekKey === weekKey;
+  const monthKey = String(next.monthKey || prev.monthKey || '');
+  const sameMonth = monthKey && prev.monthKey === monthKey;
+
+  return {
+    todayDate,
+    todaySeconds: sameToday ? Math.max(Number(prev.todaySeconds) || 0, Number(next.todaySeconds) || 0) : (Number(next.todaySeconds) || 0),
+    todaySessions: sameToday ? Math.max(Number(prev.todaySessions) || 0, Number(next.todaySessions) || 0) : (Number(next.todaySessions) || 0),
+    yesterdayDate: String(next.yesterdayDate || prev.yesterdayDate || ''),
+    yesterdaySeconds: Math.max(Number(next.yesterdaySeconds) || 0, (!sameToday && prev.todayDate === next.yesterdayDate ? (Number(prev.todaySeconds) || 0) : 0)),
+    yesterdaySessions: Math.max(Number(next.yesterdaySessions) || 0, (!sameToday && prev.todayDate === next.yesterdayDate ? (Number(prev.todaySessions) || 0) : 0)),
+    weekKey,
+    weekSeconds: sameWeek ? Math.max(Number(prev.weekSeconds) || 0, Number(next.weekSeconds) || 0) : (Number(next.weekSeconds) || 0),
+    weekSessions: sameWeek ? Math.max(Number(prev.weekSessions) || 0, Number(next.weekSessions) || 0) : (Number(next.weekSessions) || 0),
+    monthKey,
+    monthSeconds: sameMonth ? Math.max(Number(prev.monthSeconds) || 0, Number(next.monthSeconds) || 0) : (Number(next.monthSeconds) || 0),
+    monthSessions: sameMonth ? Math.max(Number(prev.monthSessions) || 0, Number(next.monthSessions) || 0) : (Number(next.monthSessions) || 0),
+    totalSeconds: Math.max(Number(prev.totalSeconds) || 0, Number(next.totalSeconds) || 0),
+    totalSessions: Math.max(Number(prev.totalSessions) || 0, Number(next.totalSessions) || 0),
+    lastActiveAt: String(next.lastActiveAt || new Date().toISOString())
+  };
+}
+
+// ৫.২ শিক্ষার্থীর স্টাডি টাইম সংরক্ষণ (Reading Room & App Auto Study Timer)
+app.post('/api/students/study-time', async (req, res) => {
+  try {
+    const { studentId, emailOrNumber, name, studyStats } = req.body || {};
+    if (!studyStats || typeof studyStats !== 'object') {
+      return res.status(400).json({ success: false, message: 'studyStats missing' });
+    }
+
+    const cleanInput = String(emailOrNumber || '').trim();
+    const normContact = cleanInput ? normalizePhoneOrEmail(cleanInput) : '';
+    const cleanName = String(name || '').trim();
+    let mergedStats = mergeStudyStats({}, studyStats);
+
+    if (mongoose.connection.readyState === 1) {
+      let student = null;
+      if (studentId && mongoose.Types.ObjectId.isValid(studentId)) {
+        student = await Student.findById(studentId);
+      }
+      if (!student && (cleanInput || normContact)) {
+        student = await Student.findOne({
+          $or: [{ emailOrNumber: cleanInput }, { emailOrNumber: normContact }]
+        });
+      }
+      if (!student && cleanName) {
+        student = await Student.findOne({ name: cleanName });
+      }
+      if (student) {
+        mergedStats = mergeStudyStats(student.studyStats, studyStats);
+        student.studyStats = mergedStats;
+        await student.save();
+        await syncDatabaseJson('students');
+      }
+    }
+
+    const fallbackPath = path.join(__dirname, 'database', 'students.json');
+    if (fs.existsSync(fallbackPath)) {
+      let list = [];
+      try { list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8')); } catch (e) {}
+      const idx = list.findIndex(item =>
+        (studentId && String(item._id) === String(studentId)) ||
+        (normContact && (item.emailOrNumber === cleanInput || item.emailOrNumber === normContact)) ||
+        (cleanName && item.name && item.name.trim().toLowerCase() === cleanName.toLowerCase())
+      );
+      if (idx >= 0) {
+        list[idx].studyStats = mergeStudyStats(list[idx].studyStats, mergedStats);
+        list[idx].updatedAt = new Date().toISOString();
+        fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
+      }
+    }
+
+    return res.json({ success: true, studyStats: mergedStats });
+  } catch (err) {
     return res.status(500).json({ success: false, message: err.message });
   }
 });

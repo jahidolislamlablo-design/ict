@@ -2553,7 +2553,7 @@ function renderModernMCQCardHTML(q, index, options = {}) {
 
     const expBtnAndBox = `
         <div class="modern-card-actions" style="display: flex; align-items: center; justify-content: flex-start; width: 100%; margin-top: 12px; gap: 10px; flex-wrap: wrap;">
-            <button type="button" class="modern-exp-btn" onclick="toggleModernExp(this)" style="${isModelTest ? 'display: none;' : ''}">
+            <button type="button" class="modern-exp-btn${isModelTest ? ' exam-hidden' : ''}" onclick="toggleModernExp(this)" style="${isModelTest ? 'display: none;' : ''}">
                 <i class="fa-solid fa-lightbulb"></i> ব্যাখ্যা দেখুন
             </button>
             ${favButtonHtml}
@@ -2566,7 +2566,7 @@ function renderModernMCQCardHTML(q, index, options = {}) {
     `;
 
     return `
-        <div class="modern-quiz-card ${isRead ? 'is-read-question' : ''}" id="${cardId}" data-q-index="${index}" data-correct-index="${correctIndex}" data-q-id="${qId}">
+        <div class="modern-quiz-card ${isRead ? 'is-read-question' : ''}${isModelTest ? ' exam-mode' : ''}" id="${cardId}" data-q-index="${index}" data-correct-index="${correctIndex}" data-q-id="${qId}">
             ${contextHtml}
             <div class="modern-quiz-header">
                 <h3 class="modern-q-title">${qNum}. ${formatModernMCQContent(qText)}</h3>
@@ -3097,7 +3097,7 @@ function submitCurrentModelTest(isAuto = false) {
 
         const card = document.getElementById(`model-mcq-card-${idx}`) || document.getElementById(`modern-mcq-card-${idx}`);
         if (card) {
-            card.classList.add('locked');
+            card.classList.add('locked', 'exam-submitted');
             const options = card.querySelectorAll('.modern-option-pill');
             options.forEach(opt => {
                 opt.classList.add('locked');
@@ -3131,8 +3131,13 @@ function submitCurrentModelTest(isAuto = false) {
                 }
             }
 
+            const expBtn = card.querySelector('.modern-exp-btn');
+            if (expBtn) {
+                expBtn.classList.remove('exam-hidden');
+                expBtn.style.display = 'inline-flex';
+            }
             const expBox = card.querySelector('.modern-exp-box');
-            if (expBox) expBox.style.display = 'block';
+            if (expBox) expBox.style.display = 'none';
         }
     });
 

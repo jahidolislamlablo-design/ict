@@ -900,7 +900,7 @@ function submitExam() {
         const card = document.getElementById(`modern-mcq-card-${idx}`) || document.getElementById(`model-mcq-card-${idx}`) || document.getElementById(`question-card-${idx}`);
         if (!card) return;
 
-        card.classList.add('locked', 'answered');
+        card.classList.add('locked', 'answered', 'exam-submitted');
         const options = card.querySelectorAll('.modern-option-pill, .option-item');
         options.forEach(opt => {
             opt.classList.add('locked');
@@ -942,6 +942,7 @@ function submitExam() {
         // প্রতিটি প্রশ্নে ব্যাখ্যা দেখুন বাটন উন্মুক্ত করা
         const expBtn = card.querySelector('.modern-exp-btn');
         if (expBtn) {
+            expBtn.classList.remove('exam-hidden');
             expBtn.style.display = 'inline-flex';
         }
     });
@@ -1408,7 +1409,7 @@ async function showAnswerSheetFromMarksheet(examKey, title) {
             const card = document.getElementById(`modern-mcq-card-${idx}`) || document.getElementById(`model-mcq-card-${idx}`) || document.getElementById(`question-card-${idx}`);
             if (!card) return;
 
-            card.classList.add('locked', 'answered');
+            card.classList.add('locked', 'answered', 'exam-submitted');
             const options = card.querySelectorAll('.modern-option-pill, .option-item');
             options.forEach(opt => {
                 opt.classList.add('locked');
@@ -1447,7 +1448,10 @@ async function showAnswerSheetFromMarksheet(examKey, title) {
 
             // ব্যাখ্যা উন্মুক্ত করা
             const expBtn = card.querySelector('.modern-exp-btn');
-            if (expBtn) expBtn.style.display = 'inline-flex';
+            if (expBtn) {
+                expBtn.classList.remove('exam-hidden');
+                expBtn.style.display = 'inline-flex';
+            }
         });
 
         window.scrollTo({ top: 0, behavior: 'smooth' });

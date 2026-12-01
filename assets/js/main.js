@@ -14,6 +14,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     updateHeaderActualHeight();
     checkFileProtocolWarning();
+    if (window.IctStudyTracker) {
+        window.IctStudyTracker.init();
+    }
 });
 
 function updateHeaderActualHeight() {
@@ -429,9 +432,346 @@ async function autoSyncStudentProfileToBackend() {
                 hscYear: user.hscYear || user.hsc_batch || 'HSC 2026',
                 avatar: user.avatar || '',
                 points: user.points || 25,
-                testsCompleted: user.testsCompleted || 0
+                testsCompleted: user.testsCompleted || 0,
+                studyStats: window.IctStudyTracker ? window.IctStudyTracker.getStats() : undefined
             })
         }).catch(() => {});
     } catch (e) {}
 }
 window.autoSyncStudentProfileToBackend = autoSyncStudentProfileToBackend;
+
+/**
+ * গ্লোবাল অ্যাপ-ব্যাপী অটো স্টাডি টাইম ট্র্যাকার
+ * অ্যাপে ঢোকার সাথে সাথেই সময় গণনা শুরু হয় এবং লোকাল + ব্যাকএন্ডে সিঙ্ক হয়
+ */
+(function () {
+    const HISTORY_KEY = 'ict_study_history_v1';
+    const MANUAL_PAUSE_KEY = 'ict_study_manual_pause';
+    const SESSION_COUNTED_KEY = 'ict_study_session_counted_date';
+    const SESSION_ACTIVE_SECS_KEY = 'ict_study_run_secs';
+
+    let tickInterval = null;
+    let lastSyncedSeconds = -1;
+    let lastSyncTs = 0;
+    const listeners = new Set();
+
+    function getLocalDateStr(d = new Date()) {
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+    }
+
+    function getLocalMonthKey(d = new Date()) {
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        return `${y}-${m}`;
+    }
+
+    function getLocalWeekKey(d = new Date()) {
+        const day = d.getDay(); // 0=Sun .. 6=Sat
+        const diffToSat = (day + 1) % 7; // শনিবার থেকে সপ্তাহ শুরু
+        const sat = new Date(d.getFullYear(), d.getMonth(), d.getDate() - diffToSat);
+        return getLocalDateStr(sat);
+    }
+
+    function getYesterdayDateStr(d = new Date()) {
+        const prev = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
+        return getLocalDateStr(prev);
+    }
+
+    function parseLocalDate(str) {
+        const parts = String(str || '').split('-');
+        if (parts.length !== 3) return null;
+        const y = parseInt(parts[0], 10);
+        const m = parseInt(parts[1], 10) - 1;
+        const day = parseInt(parts[2], 10);
+        if (isNaN(y) || isNaN(m) || isNaN(day)) return null;
+        return new Date(y, m, day);
+    }
+
+    function loadHistory() {
+        let hist = {};
+        try {
+            const raw = localStorage.getItem(HISTORY_KEY);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object') hist = parsed;
+            }
+        } catch (e) {}
+
+        // পুরনো লোকাল স্টোরেজ কী থেকে ডেটা মাইগ্রেশন (যদি থাকে)
+        const todayStr = getLocalDateStr();
+        if (Object.keys(hist).length === 0) {
+            const oldDate = localStorage.getItem('ict_study_date');
+            const oldAcc = parseInt(localStorage.getItem('ict_study_accumulated') || '0', 10) || 0;
+            const oldSessions = parseInt(localStorage.getItem('ict_study_sessions') || '0', 10) || 0;
+            if (oldDate === todayStr && oldAcc > 0) {
+                hist[todayStr] = { seconds: oldAcc, sessions: Math.max(oldSessions, 1) };
+            }
+            const yestAcc = parseInt(localStorage.getItem('ict_study_yesterday') || '0', 10) || 0;
+            if (yestAcc > 0) {
+                const yStr = getYesterdayDateStr();
+                hist[yStr] = { seconds: yestAcc, sessions: Math.max(1, Math.round(yestAcc / 1800)) };
+            }
+            if (Object.keys(hist).length > 0) {
+                saveHistory(hist);
+            }
+        }
+        return hist;
+    }
+
+    function saveHistory(hist) {
+        try {
+            localStorage.setItem(HISTORY_KEY, JSON.stringify(hist));
+            const todayStr = getLocalDateStr();
+            const todayEntry = hist[todayStr] || { seconds: 0, sessions: 0 };
+            const yStr = getYesterdayDateStr();
+            const yEntry = hist[yStr] || { seconds: 0, sessions: 0 };
+            localStorage.setItem('ict_study_date', todayStr);
+            localStorage.setItem('ict_study_accumulated', String(todayEntry.seconds || 0));
+            localStorage.setItem('ict_study_sessions', String(todayEntry.sessions || 0));
+            localStorage.setItem('ict_study_yesterday', String(yEntry.seconds || 0));
+        } catch (e) {}
+    }
+
+    function isUserAuthenticated() {
+        try {
+            if (window.location.pathname.toLowerCase().includes('login.html')) return false;
+            const isLoggedIn = localStorage.getItem('ict_is_logged_in') === 'true';
+            const profileRaw = localStorage.getItem('ict_student_profile');
+            if (!isLoggedIn || !profileRaw) return false;
+            const profile = JSON.parse(profileRaw);
+            return Boolean(profile && profile.name && !profile.isGuest);
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function isRunning() {
+        return tickInterval !== null;
+    }
+
+    function getStats() {
+        const now = new Date();
+        const todayStr = getLocalDateStr(now);
+        const yestStr = getYesterdayDateStr(now);
+        const weekKey = getLocalWeekKey(now);
+        const monthKey = getLocalMonthKey(now);
+        const hist = loadHistory();
+
+        let todaySeconds = 0;
+        let todaySessions = 0;
+        let yesterdaySeconds = 0;
+        let yesterdaySessions = 0;
+        let weekSeconds = 0;
+        let weekSessions = 0;
+        let monthSeconds = 0;
+        let monthSessions = 0;
+        let totalSeconds = 0;
+        let totalSessions = 0;
+
+        Object.keys(hist).forEach(dateKey => {
+            const item = hist[dateKey];
+            if (!item) return;
+            const secs = Math.max(0, parseInt(item.seconds || 0, 10) || 0);
+            const sess = Math.max(0, parseInt(item.sessions || 0, 10) || 0);
+
+            totalSeconds += secs;
+            totalSessions += sess;
+
+            if (dateKey === todayStr) {
+                todaySeconds = secs;
+                todaySessions = sess;
+            }
+            if (dateKey === yestStr) {
+                yesterdaySeconds = secs;
+                yesterdaySessions = sess;
+            }
+            if (dateKey.startsWith(monthKey)) {
+                monthSeconds += secs;
+                monthSessions += sess;
+            }
+            const dObj = parseLocalDate(dateKey);
+            if (dObj && getLocalWeekKey(dObj) === weekKey) {
+                weekSeconds += secs;
+                weekSessions += sess;
+            }
+        });
+
+        return {
+            todayDate: todayStr,
+            todaySeconds,
+            todaySessions,
+            yesterdayDate: yestStr,
+            yesterdaySeconds,
+            yesterdaySessions,
+            weekKey,
+            weekSeconds,
+            weekSessions,
+            monthKey,
+            monthSeconds,
+            monthSessions,
+            totalSeconds,
+            totalSessions,
+            isRunning: isRunning(),
+            lastActiveAt: new Date().toISOString()
+        };
+    }
+
+    function notifyListeners() {
+        const stats = getStats();
+        listeners.forEach(fn => {
+            try { fn(stats); } catch (e) {}
+        });
+    }
+
+    function resolveBackendBaseUrl() {
+        if (typeof getApiBaseUrl === 'function') return getApiBaseUrl();
+        if (typeof getAuthApiBaseUrl === 'function') return getAuthApiBaseUrl();
+        if (window.location.protocol.startsWith('http') && !window.location.host.includes('github.io') && window.location.hostname !== 'localhost') {
+            return window.location.origin;
+        }
+        if (window.location.host.includes('github.io')) {
+            return 'https://hscict.onrender.com';
+        }
+        return 'http://localhost:5000';
+    }
+
+    function syncNow(force = false) {
+        if (!isUserAuthenticated()) return;
+        let user = null;
+        try {
+            user = JSON.parse(localStorage.getItem('ict_student_profile') || 'null');
+        } catch (e) {}
+        if (!user || !user.name) return;
+
+        const stats = getStats();
+        const now = Date.now();
+        if (!force && stats.totalSeconds === lastSyncedSeconds && (now - lastSyncTs) < 15000) {
+            return;
+        }
+        if (!force && (now - lastSyncTs) < 10000) return;
+
+        lastSyncedSeconds = stats.totalSeconds;
+        lastSyncTs = now;
+
+        const baseUrl = resolveBackendBaseUrl();
+        const payload = JSON.stringify({
+            studentId: user._id || user.id || '',
+            emailOrNumber: user.emailOrNumber || user.email || '',
+            name: user.name,
+            studyStats: stats
+        });
+
+        try {
+            fetch(`${baseUrl}/api/students/study-time`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: payload,
+                keepalive: true
+            }).catch(() => {});
+        } catch (e) {}
+    }
+
+    function tick() {
+        if (!isUserAuthenticated()) return;
+        if (document.visibilityState === 'hidden') return;
+
+        const todayStr = getLocalDateStr();
+        const hist = loadHistory();
+        if (!hist[todayStr]) {
+            hist[todayStr] = { seconds: 0, sessions: 0 };
+        }
+        hist[todayStr].seconds = (parseInt(hist[todayStr].seconds || 0, 10) || 0) + 1;
+
+        // এই রানে অন্তত ১০ সেকেন্ড পড়লে ১টি সেশন যোগ করা
+        let runSecs = parseInt(sessionStorage.getItem(SESSION_ACTIVE_SECS_KEY) || '0', 10) || 0;
+        runSecs += 1;
+        sessionStorage.setItem(SESSION_ACTIVE_SECS_KEY, String(runSecs));
+
+        const countedDate = sessionStorage.getItem(SESSION_COUNTED_KEY);
+        if (runSecs >= 10 && countedDate !== todayStr) {
+            hist[todayStr].sessions = (parseInt(hist[todayStr].sessions || 0, 10) || 0) + 1;
+            sessionStorage.setItem(SESSION_COUNTED_KEY, todayStr);
+        }
+
+        saveHistory(hist);
+        notifyListeners();
+
+        // প্রতি ২০ সেকেন্ডে ব্যাকএন্ডে সিঙ্ক করা
+        if (Date.now() - lastSyncTs >= 20000) {
+            syncNow(false);
+        }
+    }
+
+    function start() {
+        if (!isUserAuthenticated()) return;
+        sessionStorage.removeItem(MANUAL_PAUSE_KEY);
+        localStorage.setItem('ict_study_running', 'true');
+        if (!tickInterval) {
+            tickInterval = setInterval(tick, 1000);
+        }
+        notifyListeners();
+    }
+
+    function pause() {
+        sessionStorage.setItem(MANUAL_PAUSE_KEY, 'true');
+        sessionStorage.setItem(SESSION_ACTIVE_SECS_KEY, '0');
+        sessionStorage.removeItem(SESSION_COUNTED_KEY);
+        localStorage.setItem('ict_study_running', 'false');
+        if (tickInterval) {
+            clearInterval(tickInterval);
+            tickInterval = null;
+        }
+        notifyListeners();
+        syncNow(true);
+    }
+
+    function toggle() {
+        if (isRunning()) {
+            pause();
+        } else {
+            start();
+        }
+        return isRunning();
+    }
+
+    function subscribe(fn) {
+        if (typeof fn === 'function') listeners.add(fn);
+        return () => listeners.delete(fn);
+    }
+
+    function init() {
+        if (!isUserAuthenticated()) return;
+        const manuallyPaused = sessionStorage.getItem(MANUAL_PAUSE_KEY) === 'true';
+        if (!manuallyPaused) {
+            start();
+        } else {
+            localStorage.setItem('ict_study_running', 'false');
+            notifyListeners();
+        }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'hidden') {
+                syncNow(true);
+            }
+        });
+        window.addEventListener('pagehide', () => syncNow(true));
+    }
+
+    window.IctStudyTracker = {
+        init,
+        start,
+        resume: start,
+        pause,
+        toggle,
+        isRunning,
+        getStats,
+        syncNow,
+        subscribe,
+        getLocalDateStr,
+        getLocalWeekKey,
+        getLocalMonthKey
+    };
+})();
