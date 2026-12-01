@@ -3,7 +3,7 @@
  * Handles app-shell precaching, offline fallback, and smart runtime caching.
  */
 
-const CACHE_VERSION = 'ict-pwa-v1.1.4';
+const CACHE_VERSION = 'ict-pwa-v1.1.5';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 

@@ -558,10 +558,9 @@
         .rr-user-info {
             display: flex;
             flex-direction: column;
-            gap: 3px;
+            gap: 4px;
             min-width: 0;
             flex: 1;
-            overflow: hidden;
         }
 
         .rr-name-row {
@@ -571,9 +570,7 @@
             display: flex;
             align-items: center;
             gap: 6px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+            flex-wrap: wrap;
         }
 
         .rr-name-dot {
@@ -593,9 +590,7 @@
             display: flex;
             align-items: center;
             gap: 5px;
-            flex-wrap: nowrap;
-            overflow: hidden;
-            white-space: nowrap;
+            flex-wrap: wrap;
         }
 
         .rr-tag-pill {
@@ -604,7 +599,7 @@
             color: #475569;
             background: #F1F5F9;
             border: 1px solid #E2E8F0;
-            padding: 1.5px 7px;
+            padding: 2px 7px;
             border-radius: 6px;
             white-space: nowrap;
             flex-shrink: 0;
@@ -614,10 +609,10 @@
         }
 
         .rr-tag-pill.college-pill {
-            max-width: 135px;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            white-space: nowrap;
+            max-width: 100%;
+            white-space: normal;
+            word-break: break-word;
+            line-height: 1.25;
             flex-shrink: 1;
         }
 
@@ -627,25 +622,41 @@
             align-items: flex-end;
             justify-content: center;
             flex-shrink: 0;
-            min-width: 48px;
             text-align: right;
+            white-space: nowrap;
+        }
+
+        .rr-time-inline {
+            display: inline-flex;
+            align-items: baseline;
+            justify-content: flex-end;
+            gap: 4px;
+            white-space: nowrap;
         }
 
         .rr-time-val {
-            font-size: 1.15rem;
+            font-size: 1.05rem;
             font-weight: 800;
             color: #15803D;
             font-family: 'Inter', sans-serif;
             line-height: 1.1;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.4px;
         }
 
         .rr-time-unit {
-            font-size: 0.72rem;
-            color: #64748B;
-            font-weight: 600;
+            font-size: 0.74rem;
+            color: #15803D;
+            font-weight: 700;
             line-height: 1.1;
-            margin-top: 2px;
+        }
+
+        .rr-tests-count {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #4F46E5;
+            margin-top: 3px;
+            white-space: nowrap;
+            line-height: 1.15;
         }
 
         /* =========================================================================
@@ -1173,22 +1184,27 @@
 
             .rr-tag-pill {
                 font-size: 0.68rem;
-                padding: 1px 6px;
+                padding: 2px 6px;
             }
 
             .rr-tag-pill.college-pill {
-                max-width: 105px;
+                max-width: 100%;
+                white-space: normal;
             }
 
             .rr-rank-time {
-                min-width: 44px;
+                min-width: 72px;
             }
 
             .rr-time-val {
-                font-size: 1.05rem;
+                font-size: 0.98rem;
             }
 
             .rr-time-unit {
+                font-size: 0.7rem;
+            }
+
+            .rr-tests-count {
                 font-size: 0.68rem;
             }
 
@@ -1398,6 +1414,18 @@
             background: #0F172A !important;
             border-color: #334155 !important;
             color: #4ADE80 !important;
+        }
+
+        body.dark-mode .rr-time-val,
+        [data-theme="dark"] .rr-time-val,
+        body.dark-mode .rr-time-unit,
+        [data-theme="dark"] .rr-time-unit {
+            color: #4ADE80 !important;
+        }
+
+        body.dark-mode .rr-tests-count,
+        [data-theme="dark"] .rr-tests-count {
+            color: #818CF8 !important;
         }
 
         body.dark-mode .rr-detail-avatar,
@@ -2350,8 +2378,11 @@
                             </div>
                         </div>
                         <div class="rr-rank-time">
-                            <span class="rr-time-val" ${st.isMe ? 'id="myRankTimeVal"' : ''}>${formatted.val}</span>
-                            <span class="rr-time-unit">${formatted.unit}</span>
+                            <div class="rr-time-inline">
+                                <span class="rr-time-val" ${st.isMe ? 'id="myRankTimeVal"' : ''}>${formatted.val}</span>
+                                <span class="rr-time-unit">${formatted.unit}</span>
+                            </div>
+                            <span class="rr-tests-count">${toBnDigits(st.testsCompleted || 0)}টি মডেল টেস্ট</span>
                         </div>
                     `;
                     rankingContainer.appendChild(card);
@@ -2556,6 +2587,12 @@
             if (a1 && avatar) a1.src = avatar;
             if (a2 && avatar) a2.src = avatar;
 
+            let myTestsCount = Number(user && user.testsCompleted) || 0;
+            try {
+                const subLive = JSON.parse(localStorage.getItem('ict_submitted_live_exams') || '{}');
+                myTestsCount = Math.max(myTestsCount, Object.keys(subLive).length);
+            } catch (e) {}
+
             const activeRow = document.getElementById('activeUsersRow');
             const myStudentObj = {
                 userKey: myId,
@@ -2565,6 +2602,7 @@
                 avatar: avatar,
                 isMe: true,
                 origIndex: 0,
+                testsCompleted: myTestsCount,
                 createdAt: user && user.createdAt ? user.createdAt : '',
                 studyStats: normalizeStudyStats(getMyStudyStats())
             };
@@ -2619,6 +2657,9 @@
                     const isMe = Boolean(user && ((myPhone && stPhone && stPhone === myPhone) || (myNameLower && stName.trim().toLowerCase() === myNameLower)));
                     if (isMe) {
                         if (st.createdAt && !myStudentObj.createdAt) myStudentObj.createdAt = st.createdAt;
+                        if (typeof st.testsCompleted === 'number' && st.testsCompleted > myStudentObj.testsCompleted) {
+                            myStudentObj.testsCompleted = st.testsCompleted;
+                        }
                         return;
                     }
 
@@ -2637,6 +2678,7 @@
                         avatar: stAvatar,
                         isMe: false,
                         origIndex: idx + 1,
+                        testsCompleted: Number(st.testsCompleted) || 0,
                         createdAt: st.createdAt || '',
                         studyStats: normalizeStudyStats(st.studyStats)
                     };
