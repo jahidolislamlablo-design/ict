@@ -232,7 +232,9 @@ async function loadMobileChapterMCQs() {
 
         let html = '';
         questions.forEach((q, idx) => {
-            html += renderModernMCQCardHTML(q, idx, { mode: 'study' });
+            const prevQ = idx > 0 ? questions[idx - 1] : null;
+            const hideDupCtx = Boolean(prevQ && q.uddipokGroup && prevQ.uddipokGroup === q.uddipokGroup);
+            html += renderModernMCQCardHTML(q, idx, { mode: 'study', hideDuplicateContext: hideDupCtx });
         });
         let readCount = 0;
         questions.forEach((q, idx) => {

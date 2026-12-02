@@ -75,7 +75,10 @@ function recordLiveExamSubmission(examKey, score, total, details = {}) {
             correct_index: (q.correct !== undefined ? q.correct : q.correct_index),
             explanation: q.explanation || '',
             image: q.image || '',
-            context_stem: q.context_stem || ''
+            uddipokGroup: q.uddipokGroup || '',
+            uddipokOrder: q.uddipokOrder || 0,
+            context_stem: q.context_stem || '',
+            context_image: q.context_image || ''
         }));
     }
 
@@ -576,10 +579,15 @@ async function startExam(testTitle, durationMins = 25, examNo = '', forceRestart
             dbQuestions = await ApiService.getModelTestMCQ(testTitle, examKey);
         }
         if (dbQuestions && dbQuestions.length > 0) {
-            // মডেল টেস্টের নির্ধারিত প্রশ্ন সংখ্যা (ডিফল্ট ২৫) অনুযায়ী কাটছাঁট
+            // মডেল টেস্টের নির্ধারিত প্রশ্ন সংখ্যা (ডিফল্ট ২৫) অনুযায়ী কাটছাঁট (উদ্দীপক গ্রুপ অক্ষুণ্ণ রেখে)
             const limit = (examItem && examItem.totalQuestions) ? Number(examItem.totalQuestions) : 25;
+            if (typeof ensureUddipokGroupsAdjacent === 'function') {
+                dbQuestions = ensureUddipokGroupsAdjacent(dbQuestions);
+            }
             if (dbQuestions.length > limit) {
-                dbQuestions = dbQuestions.slice(0, limit);
+                dbQuestions = (typeof safeSliceWithoutSplittingGroups === 'function')
+                    ? safeSliceWithoutSplittingGroups(dbQuestions, limit)
+                    : dbQuestions.slice(0, limit);
             }
             activeExamQuestions = dbQuestions.map((q, idx) => {
                 let opts = q.options;
@@ -595,7 +603,10 @@ async function startExam(testTitle, durationMins = 25, examNo = '', forceRestart
                     correct_index: parseInt(q.correct_index !== undefined ? q.correct_index : q.correct, 10) || 0,
                     explanation: q.explanation || '',
                     image: q.image || '',
-                    context_stem: q.context_stem || ''
+                    uddipokGroup: q.uddipokGroup || '',
+                    uddipokOrder: q.uddipokOrder || 0,
+                    context_stem: q.context_stem || '',
+                    context_image: q.context_image || ''
                 };
             });
         } else {
@@ -663,11 +674,14 @@ function renderAllQuestions() {
     let html = '';
     activeExamQuestions.forEach((q, qIdx) => {
         if (typeof renderModernMCQCardHTML === 'function') {
+            const prevQ = qIdx > 0 ? activeExamQuestions[qIdx - 1] : null;
+            const hideDupCtx = Boolean(prevQ && q.uddipokGroup && prevQ.uddipokGroup === q.uddipokGroup);
             html += renderModernMCQCardHTML(q, qIdx, {
                 mode: 'exam',
                 category: 'model_test',
                 source_title: currentExamTitle,
-                hideExplanation: true
+                hideExplanation: true,
+                hideDuplicateContext: hideDupCtx
             });
         }
     });
@@ -1364,7 +1378,9 @@ async function showAnswerSheetFromMarksheet(examKey, title) {
     }
 
     if (questions && questions.length > 25) {
-        questions = questions.slice(0, 25);
+        questions = (typeof safeSliceWithoutSplittingGroups === 'function')
+            ? safeSliceWithoutSplittingGroups(questions, 25)
+            : questions.slice(0, 25);
     }
 
     activeExamQuestions = questions.map((q, idx) => {
@@ -1381,7 +1397,10 @@ async function showAnswerSheetFromMarksheet(examKey, title) {
             correct_index: (q.correct !== undefined ? q.correct : q.correct_index),
             explanation: q.explanation || '',
             image: q.image || '',
-            context_stem: q.context_stem || ''
+            uddipokGroup: q.uddipokGroup || '',
+            uddipokOrder: q.uddipokOrder || 0,
+            context_stem: q.context_stem || '',
+            context_image: q.context_image || ''
         };
     });
 

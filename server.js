@@ -233,6 +233,7 @@ mongoose.connection.on('connected', async () => {
   isConnected = true;
   console.log('----------------------------------------------------');
   await seedInitialMcqsIfEmpty();
+  await syncUddipokGroupsToDb();
   await seedInitialCqsIfEmpty();
   await seedInitialModelTestsIfEmpty();
   await seedInitialStudentsIfEmpty();
@@ -346,6 +347,25 @@ const McqSchema = new mongoose.Schema({
   serialNo: {
     type: Number,
     default: 0
+  },
+  uddipokGroup: {
+    type: String,
+    default: '',
+    trim: true
+  },
+  uddipokOrder: {
+    type: Number,
+    default: 0
+  },
+  context_stem: {
+    type: String,
+    default: '',
+    trim: true
+  },
+  context_image: {
+    type: String,
+    default: '',
+    trim: true
   },
   image: {
     type: String,
@@ -1055,7 +1075,7 @@ function filterItemsList(items, query, type = 'mcq') {
     });
   }
 
-  return result.sort((a, b) => {
+  const sorted = result.sort((a, b) => {
     const sa = (a.serialNo !== undefined && a.serialNo !== null && a.serialNo > 0) ? a.serialNo : 999999;
     const sb = (b.serialNo !== undefined && b.serialNo !== null && b.serialNo > 0) ? b.serialNo : 999999;
     if (sa !== sb) return sa - sb;
@@ -1064,6 +1084,123 @@ function filterItemsList(items, query, type = 'mcq') {
     }
     return (new Date(a.createdAt || 0)) - (new Date(b.createdAt || 0));
   });
+  return type === 'mcq' ? ensureUddipokGroupsAdjacent(sorted) : sorted;
+}
+
+function ensureUddipokGroupsAdjacent(items) {
+  if (!Array.isArray(items) || items.length === 0) return [];
+  const groupMap = new Map();
+  for (const item of items) {
+    const gid = item && item.uddipokGroup ? String(item.uddipokGroup).trim() : '';
+    if (!gid) continue;
+    if (!groupMap.has(gid)) groupMap.set(gid, []);
+    groupMap.get(gid).push(item);
+  }
+  for (const arr of groupMap.values()) {
+    arr.sort((a, b) => {
+      const oa = Number(a.uddipokOrder) || 0;
+      const ob = Number(b.uddipokOrder) || 0;
+      if (oa !== ob) return oa - ob;
+      const sa = (Number(a.serialNo) > 0) ? Number(a.serialNo) : 999999;
+      const sb = (Number(b.serialNo) > 0) ? Number(b.serialNo) : 999999;
+      return sa - sb;
+    });
+  }
+  const seenGroups = new Set();
+  const seenIds = new Set();
+  const out = [];
+  for (const item of items) {
+    if (!item) continue;
+    const idStr = item._id ? String(item._id) : '';
+    if (idStr && seenIds.has(idStr)) continue;
+    const gid = item.uddipokGroup ? String(item.uddipokGroup).trim() : '';
+    if (gid && groupMap.has(gid)) {
+      if (seenGroups.has(gid)) continue;
+      seenGroups.add(gid);
+      for (const member of groupMap.get(gid)) {
+        const mId = member._id ? String(member._id) : '';
+        if (!mId || !seenIds.has(mId)) {
+          out.push(member);
+          if (mId) seenIds.add(mId);
+        }
+      }
+    } else {
+      out.push(item);
+      if (idStr) seenIds.add(idStr);
+    }
+  }
+  return out;
+}
+
+function expandWithMissingGroupMembers(filteredItems, fullPool) {
+  if (!Array.isArray(filteredItems) || filteredItems.length === 0) return [];
+  if (!Array.isArray(fullPool) || fullPool.length === 0) return ensureUddipokGroupsAdjacent(filteredItems);
+  const existingIds = new Set(filteredItems.map(m => String(m._id)));
+  const groupIds = new Set(filteredItems.map(m => (m.uddipokGroup || '').trim()).filter(Boolean));
+  if (groupIds.size === 0) return filteredItems;
+
+  const combined = [...filteredItems];
+  for (const candidate of fullPool) {
+    const gid = (candidate.uddipokGroup || '').trim();
+    if (gid && groupIds.has(gid) && !existingIds.has(String(candidate._id))) {
+      combined.push(candidate);
+      existingIds.add(String(candidate._id));
+    }
+  }
+  return ensureUddipokGroupsAdjacent(combined);
+}
+
+function pickGroupedQuestions(candidates, targetCount = 25, alreadyAssigned = [], fullPool = null) {
+  const pool = Array.isArray(fullPool) && fullPool.length > 0 ? fullPool : candidates;
+  const completedExisting = expandWithMissingGroupMembers(alreadyAssigned, pool);
+  const existingIds = new Set(completedExisting.map(m => String(m._id)));
+  const existingGroups = new Set(completedExisting.map(m => (m.uddipokGroup || '').trim()).filter(Boolean));
+
+  const needed = Math.max(0, targetCount - completedExisting.length);
+  if (needed === 0) return ensureUddipokGroupsAdjacent(completedExisting);
+
+  // Build lookup of full groups from pool so a group is never split across chapters/categories
+  const groupMembersMap = new Map();
+  for (const m of pool) {
+    const gid = (m.uddipokGroup || '').trim();
+    if (!gid) continue;
+    if (!groupMembersMap.has(gid)) groupMembersMap.set(gid, []);
+    groupMembersMap.get(gid).push(m);
+  }
+  for (const arr of groupMembersMap.values()) {
+    arr.sort((a, b) => (Number(a.uddipokOrder) || 0) - (Number(b.uddipokOrder) || 0) || (Number(a.serialNo) || 0) - (Number(b.serialNo) || 0));
+  }
+
+  const units = [];
+  const addedUnitGroups = new Set();
+  for (const m of candidates) {
+    if (existingIds.has(String(m._id))) continue;
+    const gid = (m.uddipokGroup || '').trim();
+    if (gid) {
+      if (existingGroups.has(gid) || addedUnitGroups.has(gid)) continue;
+      addedUnitGroups.add(gid);
+      const members = (groupMembersMap.get(gid) || [m]).filter(x => !existingIds.has(String(x._id)));
+      if (members.length > 0) units.push(members);
+    } else {
+      units.push([m]);
+    }
+  }
+
+  // Fisher-Yates shuffle on units
+  for (let i = units.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [units[i], units[j]] = [units[j], units[i]];
+  }
+
+  const picked = [];
+  for (const unit of units) {
+    if (picked.length >= needed) break;
+    if (picked.length + unit.length <= needed) {
+      picked.push(...unit);
+    }
+  }
+
+  return ensureUddipokGroupsAdjacent([...completedExisting, ...picked]);
 }
 
 function getJsonDistinctChapters(filename) {
@@ -1492,6 +1629,44 @@ async function seedInitialMcqsIfEmpty() {
   }
 }
 
+async function syncUddipokGroupsToDb() {
+  try {
+    if (!isConnected) return;
+    const alreadyGrouped = await Mcq.countDocuments({ uddipokGroup: { $exists: true, $ne: '' } });
+    if (alreadyGrouped > 0) return;
+
+    const jsonPath = path.join(__dirname, 'database', 'mcqs.json');
+    if (!fs.existsSync(jsonPath)) return;
+    const list = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    if (!Array.isArray(list)) return;
+
+    const ops = [];
+    for (const item of list) {
+      if (item && item._id && mongoose.Types.ObjectId.isValid(item._id) && (item.uddipokGroup || item.context_stem || item.context_image)) {
+        ops.push({
+          updateOne: {
+            filter: { _id: new mongoose.Types.ObjectId(item._id) },
+            update: {
+              $set: {
+                uddipokGroup: item.uddipokGroup || '',
+                uddipokOrder: item.uddipokOrder || 0,
+                context_stem: item.context_stem || '',
+                context_image: item.context_image || ''
+              }
+            }
+          }
+        });
+      }
+    }
+    if (ops.length > 0) {
+      await Mcq.bulkWrite(ops, { ordered: false });
+      console.log(`✅ [Uddipok Sync] ${ops.length}টি প্রশ্নের উদ্দীপক গ্রুপ MongoDB-তে সিঙ্ক হয়েছে!`);
+    }
+  } catch (err) {
+    console.warn('syncUddipokGroupsToDb warning:', err.message);
+  }
+}
+
 // প্রাথমিক CQ সিডিং (যদি ডাটাবেজে CQ না থাকে)
 async function seedInitialCqsIfEmpty() {
   try {
@@ -1871,12 +2046,29 @@ app.get('/api/mcqs', async (req, res) => {
     if (isConnected) {
       try {
         const mcqs = await Mcq.find(filter);
-        sortedMcqs = mcqs.sort((a, b) => {
+        let merged = mcqs;
+        const hasFilter = Object.keys(filter).length > 0;
+        if (hasFilter && mcqs.length > 0) {
+          const groupIds = [...new Set(mcqs.map(m => (m.uddipokGroup || '').trim()).filter(Boolean))];
+          if (groupIds.length > 0) {
+            const partners = await Mcq.find({ uddipokGroup: { $in: groupIds } });
+            const existingIds = new Set(mcqs.map(m => String(m._id)));
+            merged = [...mcqs];
+            for (const p of partners) {
+              if (!existingIds.has(String(p._id))) {
+                merged.push(p);
+                existingIds.add(String(p._id));
+              }
+            }
+          }
+        }
+        const sorted = merged.sort((a, b) => {
           const sa = (a.serialNo !== undefined && a.serialNo !== null && a.serialNo > 0) ? a.serialNo : 999999;
           const sb = (b.serialNo !== undefined && b.serialNo !== null && b.serialNo > 0) ? b.serialNo : 999999;
           if (sa !== sb) return sa - sb;
           return (new Date(a.createdAt || 0)) - (new Date(b.createdAt || 0));
         });
+        sortedMcqs = ensureUddipokGroupsAdjacent(sorted);
       } catch (e) {
         sortedMcqs = null;
       }
@@ -1884,7 +2076,9 @@ app.get('/api/mcqs', async (req, res) => {
 
     if (!sortedMcqs) {
       const allMcqsJson = readJsonDatabase('mcqs.json');
-      sortedMcqs = filterItemsList(allMcqsJson, req.query, 'mcq');
+      const filteredJson = filterItemsList(allMcqsJson, req.query, 'mcq');
+      const hasQueryFilter = Object.keys(req.query || {}).some(k => req.query[k] && String(req.query[k]).trim() !== '');
+      sortedMcqs = hasQueryFilter ? expandWithMissingGroupMembers(filteredJson, allMcqsJson) : ensureUddipokGroupsAdjacent(filteredJson);
     }
 
     res.status(200).json({
@@ -1979,7 +2173,11 @@ app.post('/api/mcqs', requireAdmin, async (req, res) => {
       question,
       options,
       correctAnswer,
-      explanation
+      explanation,
+      uddipokGroup,
+      uddipokOrder,
+      context_stem,
+      context_image
     } = req.body;
 
     const finalChapters = Array.isArray(chapters) && chapters.length > 0 ? chapters.map(c => String(c).trim()) : (chapter ? [String(chapter).trim()] : []);
@@ -2021,6 +2219,10 @@ app.post('/api/mcqs', requireAdmin, async (req, res) => {
       liveExamNos: finalLiveExams,
       liveExamNo: finalLiveExams.join(', ') || (liveExamNo ? liveExamNo.trim() : ''),
       serialNo: (serialNo !== undefined && serialNo !== '') ? (parseInt(serialNo, 10) || 0) : 0,
+      uddipokGroup: uddipokGroup ? String(uddipokGroup).trim() : '',
+      uddipokOrder: (uddipokOrder !== undefined && uddipokOrder !== '') ? (parseInt(uddipokOrder, 10) || 0) : 0,
+      context_stem: context_stem ? String(context_stem).trim() : '',
+      context_image: context_image ? String(context_image).trim() : '',
       image: image ? image.trim() : '',
       question: question.trim(),
       options: Array.isArray(options) ? options.map(o => String(o).trim()) : [],
@@ -2086,7 +2288,11 @@ app.put('/api/mcqs/:id', requireAdmin, async (req, res) => {
       question,
       options,
       correctAnswer,
-      explanation
+      explanation,
+      uddipokGroup,
+      uddipokOrder,
+      context_stem,
+      context_image
     } = req.body;
 
     let updateData = {};
@@ -2141,6 +2347,10 @@ app.put('/api/mcqs/:id', requireAdmin, async (req, res) => {
     if (options && Array.isArray(options)) updateData.options = options.map(o => String(o).trim());
     if (correctAnswer) updateData.correctAnswer = String(correctAnswer).trim();
     if (explanation !== undefined) updateData.explanation = String(explanation).trim();
+    if (req.body.uddipokGroup !== undefined) updateData.uddipokGroup = String(req.body.uddipokGroup).trim();
+    if (req.body.uddipokOrder !== undefined && req.body.uddipokOrder !== '') updateData.uddipokOrder = parseInt(req.body.uddipokOrder, 10) || 0;
+    if (req.body.context_stem !== undefined) updateData.context_stem = String(req.body.context_stem).trim();
+    if (req.body.context_image !== undefined) updateData.context_image = String(req.body.context_image).trim();
 
     let updatedMcq = null;
     if (isConnected && mongoose.Types.ObjectId.isValid(req.params.id)) {
@@ -3323,19 +3533,14 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
     let candidates = mcqs.filter(m => matchChapter(m, selectedChapters));
     if (candidates.length === 0) candidates = mcqs;
 
-    // Preserve already assigned questions for this test
+    // Preserve already assigned questions for this test (keeping uddipok groups intact)
     const alreadyAssigned = candidates.filter(m => 
       (m.modelTestNo && String(m.modelTestNo).includes(paddedNum)) ||
       (m.liveExamNo && String(m.liveExamNo).includes(paddedNum)) ||
       (Array.isArray(m.modelTestNos) && m.modelTestNos.some(t => String(t).includes(paddedNum)))
     );
 
-    const needed = Math.max(0, targetCount - alreadyAssigned.length);
-    const unassigned = candidates.filter(m => !alreadyAssigned.includes(m));
-    const shuffled = unassigned.sort(() => 0.5 - Math.random());
-    const pickedNew = shuffled.slice(0, needed);
-
-    const finalSelected = [...alreadyAssigned, ...pickedNew].slice(0, targetCount);
+    const finalSelected = pickGroupedQuestions(candidates, targetCount, alreadyAssigned, mcqs);
     const selectedIds = new Set(finalSelected.map(m => String(m._id)));
 
     let updatedCount = 0;

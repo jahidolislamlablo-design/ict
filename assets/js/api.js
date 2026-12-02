@@ -271,6 +271,10 @@ function mapBackendMcqToFrontend(item) {
         correct: correctIndex,
         explanation: item.explanation || '',
         image: item.image || '',
+        uddipokGroup: item.uddipokGroup || '',
+        uddipokOrder: item.uddipokOrder || 0,
+        context_stem: item.context_stem || '',
+        context_image: item.context_image || '',
         serialNo: item.serialNo || 0,
         chapter: item.chapter || '',
         chapter_id: item.chapter ? (item.chapter.match(/\d+/) ? parseInt(item.chapter.match(/\d+/)[0]) : 1) : 1,
@@ -288,6 +292,154 @@ function mapBackendMcqToFrontend(item) {
         categoryType: item.categoryType || item.category_type || 'Chapter Practice'
     };
 }
+
+function ensureUddipokGroupsAdjacent(items) {
+    if (!Array.isArray(items) || items.length === 0) return [];
+    const groupMap = new Map();
+    for (const item of items) {
+        const gid = item && item.uddipokGroup ? String(item.uddipokGroup).trim() : '';
+        if (!gid) continue;
+        if (!groupMap.has(gid)) groupMap.set(gid, []);
+        groupMap.get(gid).push(item);
+    }
+    for (const arr of groupMap.values()) {
+        arr.sort((a, b) => {
+            const oa = Number(a.uddipokOrder) || 0;
+            const ob = Number(b.uddipokOrder) || 0;
+            if (oa !== ob) return oa - ob;
+            const sa = (Number(a.serialNo) > 0) ? Number(a.serialNo) : 999999;
+            const sb = (Number(b.serialNo) > 0) ? Number(b.serialNo) : 999999;
+            return sa - sb;
+        });
+    }
+    const seenGroups = new Set();
+    const seenIds = new Set();
+    const out = [];
+    for (const item of items) {
+        if (!item) continue;
+        const idStr = item._id || item.id ? String(item._id || item.id) : '';
+        if (idStr && seenIds.has(idStr)) continue;
+        const gid = item.uddipokGroup ? String(item.uddipokGroup).trim() : '';
+        if (gid && groupMap.has(gid)) {
+            if (seenGroups.has(gid)) continue;
+            seenGroups.add(gid);
+            for (const member of groupMap.get(gid)) {
+                const mId = member._id || member.id ? String(member._id || member.id) : '';
+                if (!mId || !seenIds.has(mId)) {
+                    out.push(member);
+                    if (mId) seenIds.add(mId);
+                }
+            }
+        } else {
+            out.push(item);
+            if (idStr) seenIds.add(idStr);
+        }
+    }
+    return out;
+}
+
+function expandWithMissingGroupMembers(filteredItems, fullPool) {
+    if (!Array.isArray(filteredItems) || filteredItems.length === 0) return [];
+    if (!Array.isArray(fullPool) || fullPool.length === 0) return ensureUddipokGroupsAdjacent(filteredItems);
+    const getId = (m) => String(m._id || m.id || '');
+    const existingIds = new Set(filteredItems.map(getId).filter(Boolean));
+    const groupIds = new Set(filteredItems.map(m => (m.uddipokGroup || '').trim()).filter(Boolean));
+    if (groupIds.size === 0) return filteredItems;
+
+    const combined = [...filteredItems];
+    for (const candidate of fullPool) {
+        const gid = (candidate.uddipokGroup || '').trim();
+        const cid = getId(candidate);
+        if (gid && groupIds.has(gid) && (!cid || !existingIds.has(cid))) {
+            combined.push(candidate);
+            if (cid) existingIds.add(cid);
+        }
+    }
+    return ensureUddipokGroupsAdjacent(combined);
+}
+
+function safeSliceWithoutSplittingGroups(items, limit = 25) {
+    const adjacent = ensureUddipokGroupsAdjacent(items);
+    if (adjacent.length <= limit) return adjacent;
+
+    // Build contiguous units (each uddipokGroup is 1 unit)
+    const units = [];
+    let i = 0;
+    while (i < adjacent.length) {
+        const gid = (adjacent[i].uddipokGroup || '').trim();
+        if (gid) {
+            const unit = [adjacent[i]];
+            let j = i + 1;
+            while (j < adjacent.length && (adjacent[j].uddipokGroup || '').trim() === gid) {
+                unit.push(adjacent[j]);
+                j++;
+            }
+            units.push(unit);
+            i = j;
+        } else {
+            units.push([adjacent[i]]);
+            i++;
+        }
+    }
+
+    const out = [];
+    for (const unit of units) {
+        if (out.length >= limit) break;
+        if (out.length + unit.length <= limit) {
+            out.push(...unit);
+        }
+    }
+    return out;
+}
+
+function pickGroupedModelTestQuestions(allQuestions, targetCount = 25) {
+    const adjacent = ensureUddipokGroupsAdjacent(allQuestions);
+    if (adjacent.length === 0) return [];
+
+    // Group into indivisible units
+    const units = [];
+    let i = 0;
+    while (i < adjacent.length) {
+        const gid = (adjacent[i].uddipokGroup || '').trim();
+        if (gid) {
+            const unit = [adjacent[i]];
+            let j = i + 1;
+            while (j < adjacent.length && (adjacent[j].uddipokGroup || '').trim() === gid) {
+                unit.push(adjacent[j]);
+                j++;
+            }
+            units.push(unit);
+            i = j;
+        } else {
+            units.push([adjacent[i]]);
+            i++;
+        }
+    }
+
+    // Fisher-Yates shuffle on units
+    for (let k = units.length - 1; k > 0; k--) {
+        const r = Math.floor(Math.random() * (k + 1));
+        [units[k], units[r]] = [units[r], units[k]];
+    }
+
+    const picked = [];
+    for (const unit of units) {
+        if (picked.length >= targetCount) break;
+        if (picked.length + unit.length <= targetCount) {
+            picked.push(...unit);
+        }
+    }
+
+    // Fallback: if all remaining units exceeded targetCount and picked is empty, take first unit
+    if (picked.length === 0 && units.length > 0) {
+        return units[0];
+    }
+    return picked;
+}
+
+window.ensureUddipokGroupsAdjacent = ensureUddipokGroupsAdjacent;
+window.safeSliceWithoutSplittingGroups = safeSliceWithoutSplittingGroups;
+window.pickGroupedModelTestQuestions = pickGroupedModelTestQuestions;
 
 // MongoDB CQ ডকুমেন্টকে ফ্রন্টএন্ড সৃজনশীল কার্ডের উপযোগী ফরম্যাটে রূপান্তর
 function mapBackendCqToFrontend(item) {
@@ -1691,7 +1843,8 @@ const ApiService = {
 
             const res = await fetchFromBackend(endpoint);
             if (res && res.success && Array.isArray(res.data) && res.data.length > 0) {
-                return res.data.slice(0, 25).map(mapBackendMcqToFrontend);
+                const mapped = ensureUddipokGroupsAdjacent(res.data.map(mapBackendMcqToFrontend));
+                return safeSliceWithoutSplittingGroups(mapped, 25);
             }
         } catch (e) {}
 
@@ -1707,12 +1860,19 @@ const ApiService = {
 
             let finalSet = [];
             if (year) {
-                const yearMatches = boardOnly.filter(item => String(item.examYear) === String(year));
-                const otherYears = boardOnly.filter(item => String(item.examYear) !== String(year));
+                const yearMatches = expandWithMissingGroupMembers(
+                    boardOnly.filter(item => String(item.examYear) === String(year)),
+                    allMcqs
+                );
+                const yearMatchIds = new Set(yearMatches.map(m => String(m._id || m.id || '')));
+                const otherYears = expandWithMissingGroupMembers(
+                    boardOnly.filter(item => !yearMatchIds.has(String(item._id || item.id || ''))),
+                    allMcqs
+                );
                 // নির্বাচিত সালের প্রশ্ন প্রথমে থাকবে, ২৫ পূর্ণ না হলে একই বোর্ডের অন্যান্য প্রশ্ন যুক্ত হবে
-                finalSet = [...yearMatches, ...otherYears].slice(0, 25);
+                finalSet = safeSliceWithoutSplittingGroups([...yearMatches, ...otherYears], 25);
             } else {
-                finalSet = boardOnly.slice(0, 25);
+                finalSet = safeSliceWithoutSplittingGroups(expandWithMissingGroupMembers(boardOnly, allMcqs), 25);
             }
 
             if (finalSet.length > 0) return finalSet.map(mapBackendMcqToFrontend);
@@ -1811,7 +1971,11 @@ const ApiService = {
                 });
 
                 if (matched.length > 0) {
-                    return matched.sort((a, b) => (a.serialNo || 0) - (b.serialNo || 0)).map(mapBackendMcqToFrontend);
+                    const expanded = expandWithMissingGroupMembers(
+                        matched.sort((a, b) => (a.serialNo || 0) - (b.serialNo || 0)),
+                        allMcqs
+                    );
+                    return expanded.map(mapBackendMcqToFrontend);
                 }
             }
         } catch (e) {
@@ -1877,7 +2041,10 @@ const ApiService = {
                     if (!hasCategory(item, 'Chapter Practice')) return false;
                     return matchesChapter(item.chapter, chapterId);
                 });
-                if (filtered.length > 0) result = filtered.map(mapBackendMcqToFrontend);
+                if (filtered.length > 0) {
+                    const expanded = expandWithMissingGroupMembers(filtered, allMcqs);
+                    result = expanded.map(mapBackendMcqToFrontend);
+                }
             }
         }
 
@@ -1885,12 +2052,13 @@ const ApiService = {
             result = MOCK_DATA.questions.filter(q => q.chapter_id == chapterId);
         }
 
-        return result.sort((a, b) => {
+        const sorted = result.sort((a, b) => {
             const sa = (a.serialNo !== undefined && a.serialNo !== null && Number(a.serialNo) > 0) ? Number(a.serialNo) : 999999;
             const sb = (b.serialNo !== undefined && b.serialNo !== null && Number(b.serialNo) > 0) ? Number(b.serialNo) : 999999;
             if (sa !== sb) return sa - sb;
             return (new Date(a.createdAt || 0)) - (new Date(b.createdAt || 0));
         });
+        return ensureUddipokGroupsAdjacent(sorted);
     },
 
     // ৬. অধ্যায়ভিত্তিক CQ
@@ -1957,7 +2125,8 @@ const ApiService = {
 
             const res = await fetchFromBackend(endpoint);
             if (res && res.success && Array.isArray(res.data) && res.data.length > 0) {
-                return res.data.slice(0, 25).map(mapBackendMcqToFrontend);
+                const mapped = ensureUddipokGroupsAdjacent(res.data.map(mapBackendMcqToFrontend));
+                return safeSliceWithoutSplittingGroups(mapped, 25);
             }
         } catch (e) {}
 
@@ -1970,7 +2139,10 @@ const ApiService = {
                 }
                 return true;
             });
-            if (filtered.length > 0) return filtered.slice(0, 25).map(mapBackendMcqToFrontend);
+            if (filtered.length > 0) {
+                const expanded = expandWithMissingGroupMembers(filtered, allMcqs);
+                return safeSliceWithoutSplittingGroups(expanded, 25).map(mapBackendMcqToFrontend);
+            }
         }
         return [];
     },
@@ -2504,7 +2676,8 @@ function renderModernMCQCardHTML(q, index, options = {}) {
         correct_index: correctIndex,
         explanation: explanation,
         context_stem: q.context_stem || '',
-        image: q.image || ''
+        context_image: q.context_image || '',
+        image: q.image || q.context_image || ''
     };
     const favDataEncoded = encodeURIComponent(JSON.stringify(favDataObj)).replace(/'/g, "%27");
     
@@ -2515,7 +2688,15 @@ function renderModernMCQCardHTML(q, index, options = {}) {
             </div>
         </div>
     ` : '';
-    const contextHtml = q.context_stem ? `<div class="question-stem" style="background:#F1F5F9; padding:12px 16px; border-radius:12px; margin-bottom:14px; font-size:0.95rem; border-left:4px solid var(--primary); line-height: 1.6;">${formatModernMCQContent(q.context_stem)}</div>` : '';
+    const showContextBox = !options.hideDuplicateContext && (q.context_stem || (!q.image && q.context_image));
+    const contextImgHtml = (!q.image && q.context_image) ? `
+        <div class="question-image-box" style="margin: 8px 0 0 0; text-align: center;">
+            <div class="question-img-frame">
+                <img src="${resolveMediaUrl(q.context_image)}" alt="উদ্দীপক চিত্র" class="question-diagram-img" style="max-width: 100%; max-height: 280px; object-fit: contain;">
+            </div>
+        </div>
+    ` : '';
+    const contextHtml = showContextBox ? `<div class="question-stem" style="background:#F1F5F9; padding:12px 16px; border-radius:12px; margin-bottom:14px; font-size:0.95rem; border-left:4px solid var(--primary); line-height: 1.6;">${q.context_stem ? formatModernMCQContent(q.context_stem) : ''}${contextImgHtml}</div>` : '';
 
     let optionsHtml = '';
     opts.forEach((optText, oIdx) => {
@@ -2875,8 +3056,7 @@ function startInteractiveModelTest(allQuestions, containerId, onRetakeCallback) 
         return;
     }
 
-    const shuffled = [...allQuestions].sort(() => 0.5 - Math.random());
-    const examQuestions = shuffled.slice(0, 25);
+    const examQuestions = pickGroupedModelTestQuestions(allQuestions, 25);
     const totalCount = examQuestions.length;
     let timeRemaining = Math.min(25 * 60, totalCount * 60);
 
@@ -2896,7 +3076,9 @@ function startInteractiveModelTest(allQuestions, containerId, onRetakeCallback) 
 
     let cardsHtml = '';
     examQuestions.forEach((q, idx) => {
-        cardsHtml += renderModernMCQCardHTML(q, idx, { mode: 'exam' });
+        const prevQ = idx > 0 ? examQuestions[idx - 1] : null;
+        const hideDupCtx = Boolean(prevQ && q.uddipokGroup && prevQ.uddipokGroup === q.uddipokGroup);
+        cardsHtml += renderModernMCQCardHTML(q, idx, { mode: 'exam', hideDuplicateContext: hideDupCtx });
     });
 
     // 1. Locate or create top toolbar container above the segmented tabs

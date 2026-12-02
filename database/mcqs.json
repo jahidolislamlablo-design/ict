@@ -215,7 +215,9 @@
     "correctAnswer": "স্টার",
     "explanation": "",
     "createdAt": "2026-11-03T05:41:45.783Z",
-    "liveExamNo": "Live Exam 04"
+    "liveExamNo": "Live Exam 04",
+    "uddipokGroup": "grp_ch2_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9751",
@@ -332,7 +334,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc18",
@@ -425,7 +429,9 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-03T05:41:45.791Z",
-    "liveExamNo": "Live Exam 06"
+    "liveExamNo": "Live Exam 06",
+    "uddipokGroup": "grp_ch2_001",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9752",
@@ -484,7 +490,9 @@
     "correctAnswer": "ফরেন কি",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.450Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2f57",
@@ -537,7 +545,10 @@
     "correctAnswer": "(গ)",
     "explanation": "উপরের সার্কিটের সমীকরণ F = ((A+B)̅ · (B+C)̅)̅ = (A+B) + (B+C) = A + B + C, যা ৩-ইনপুট বিশিষ্ট OR গেট (গ) নির্দেশ করে।",
     "createdAt": "2026-11-07T17:41:47.489Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ৩.   উদ্দীপকের লজিক গেইট আউটপুটে ১ পেতে হলে ইনপুট দিতে হবে—\nর. অ = ০, ই = ০, ঈ = ০\nরর. অ = ০, ই = ১, ঈ = ১\nররর. অ = ১, ই = ০, ঈ = ১"
   },
   {
     "_id": "6aef4900541019a0004afc19",
@@ -693,7 +704,10 @@
     "modelTestNos": [
       "Model Test 44",
       "Live Exam 44"
-    ]
+    ],
+    "uddipokGroup": "grp_ch6_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৫ ও ১৬ নং প্রশ্নের উত্তর দাও:\n| ID | Name | City |\n| --- | --- | --- |\n| S01 | Mim | Dhaka |\n| S02 | Arif | Khulna |\n| S03 | Tinni | Sylhet |\nTable: Student              Table: Result\n| ID | Sub | Marks |\n| --- | --- | --- |\n| S01 | ICT | ৮৫ |\n| S02 | ICT | ৭৮ |\n| S03 | Math | ৯৫ |"
   },
   {
     "_id": "6af015f629f22f72f1eb2f58",
@@ -2902,7 +2916,9 @@
     "modelTestNos": [
       "Model Test 41",
       "Live Exam 41"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cbf7",
@@ -3070,7 +3086,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.341Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি: রাজিবের নিকট এমন একটি মানুষের ন্যায় যন্ত্র রয়েছে যার সিদ্ধান্ত নেওয়ার ক্ষমতা, হাঁটা-চলা এবং স্পর্শানুভূতি রয়েছে। তিনি টিউমার অপারেশনে ক্রায়োজনিক এজেন্ট ব্যবহার করে চিকিৎসা গ্রহণ করেন।"
   },
   {
     "_id": "6af01cbf268cb6b55a18cbf8",
@@ -3422,7 +3441,9 @@
     ],
     "correctAnswer": "<a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.312Z"
+    "createdAt": "2026-11-04T13:27:53.312Z",
+    "uddipokGroup": "grp_ch4_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac727f",
@@ -3615,7 +3636,10 @@
     "correctAnswer": "target = \"_blank\"",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.317Z",
-    "liveExamNo": "Live Exam 49"
+    "liveExamNo": "Live Exam 49",
+    "uddipokGroup": "grp_ch4_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সিনথি HTML ব্যবহার করে ওয়েবপেইজ তৈরি করে এবং এক পেইজ থেকে অন্য পেইজ সংযুক্তির জন্য কাজ করে।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7280",
@@ -4795,7 +4819,9 @@
     "modelTestNos": [
       "Model Test 52",
       "Live Exam 52"
-    ]
+    ],
+    "uddipokGroup": "grp_ch4_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7286",
@@ -4993,7 +5019,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.368Z",
-    "liveExamNo": "Live Exam 09"
+    "liveExamNo": "Live Exam 09",
+    "uddipokGroup": "grp_ch4_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সুভাষ HTML কোড দিয়ে HSC.jpg নামের একটি ফাইলযুক্ত করে ওয়েবপেজ তৈরি করে। পরবর্তীতে ওয়েবপেজটি সবাইকে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করে।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7287",
@@ -5220,7 +5249,9 @@
     ],
     "correctAnswer": "মাইক্রোওয়েব",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:45.965Z"
+    "createdAt": "2026-11-03T05:41:45.965Z",
+    "uddipokGroup": "grp_ch2_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae976a",
@@ -5401,7 +5432,10 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:45.975Z"
+    "createdAt": "2026-11-03T05:41:45.975Z",
+    "uddipokGroup": "grp_ch2_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: [চ. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae976b",
@@ -6215,7 +6249,9 @@
     ],
     "correctAnswer": "জেনেটিক ইঞ্জিনিয়ারিং",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.396Z"
+    "createdAt": "2026-11-02T16:02:03.396Z",
+    "uddipokGroup": "grp_ch1_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc08",
@@ -6354,7 +6390,9 @@
     ],
     "correctAnswer": "ICT",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.418Z"
+    "createdAt": "2026-11-04T13:27:53.418Z",
+    "uddipokGroup": "grp_ch4_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac728e",
@@ -6380,7 +6418,9 @@
     ],
     "correctAnswer": "৪র্থ",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.010Z"
+    "createdAt": "2026-11-03T05:41:46.010Z",
+    "uddipokGroup": "grp_ch2_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9770",
@@ -6405,7 +6445,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.401Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কৃষিখাতে প্রযুক্তির ব্যাপক প্রয়োগের মাধ্যমে বাংলাদেশে সারা বছরই মৌসুমি ফল উৎপাদন করা সম্ভব হচ্ছে।\t[ব. বো. '২৫]"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc09",
@@ -6547,7 +6590,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.429Z"
+    "createdAt": "2026-11-04T13:27:53.429Z",
+    "uddipokGroup": "grp_ch4_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <font color = \"Red\" face = \"Arial\" > ICT </font>"
   },
   {
     "_id": "6ae9741b8dfcb51410ac728f",
@@ -6578,7 +6624,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সুমাইতা ভিডিও কনফারেন্সিং এর জন্য এক ধরনের মোবাইল ফোন ক্রয় করেছে যা LTE স্ট্যান্ডার্ডে কাজ করে থাকে।\t[সি. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9771",
@@ -6610,7 +6659,9 @@
     "modelTestNos": [
       "Model Test 41",
       "Live Exam 41"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9772",
@@ -6644,7 +6695,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.411Z",
     "liveExamNo": "",
-    "modelTestNos": []
+    "modelTestNos": [],
+    "uddipokGroup": "grp_ch1_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি.ফরিদ সাহেব একজন কৃষি বিজ্ঞানী।তিনি তার গবেষণায় উন্নত জাতের ধান উদ্ভাবন করেছেন যা প্রাকৃতিক বিপর্যয়ে নষ্ট হয় না।"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc0a",
@@ -6814,7 +6868,9 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc0b",
@@ -6980,7 +7036,10 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.036Z"
+    "createdAt": "2026-11-03T05:41:46.036Z",
+    "uddipokGroup": "grp_ch2_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'X' কলেজটি চারতলা ভবনবিশিষ্ট। কলেজ কর্তৃপক্ষ সিদ্ধান্ত নিয়েছেন বিভিন্ন তলায় অবস্থিত তাদের সকল কম্পিউটার একটি নির্দিষ্ট নেটওয়ার্কের আওতায় আনবেন।\t[য. বো. '২৫]\nX কলেজের নেটওয়ার্কটি যে ক্যাবলের মাধ্যমে গড়ে উঠতে পারে-\ni. টুইস্টেড পেয়ার\tii. কো-এক্সিয়াল\niii. অপটিক্যাল ফাইবার"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9773",
@@ -7145,7 +7204,9 @@
     ],
     "correctAnswer": "বাণিজ্যিক",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.441Z"
+    "createdAt": "2026-11-04T13:27:53.441Z",
+    "uddipokGroup": "grp_ch4_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7292",
@@ -7171,7 +7232,9 @@
     ],
     "correctAnswer": "WLAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.045Z"
+    "createdAt": "2026-11-03T05:41:46.045Z",
+    "uddipokGroup": "grp_ch2_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9774",
@@ -7334,7 +7397,10 @@
     ],
     "correctAnswer": "HTTP",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.446Z"
+    "createdAt": "2026-11-04T13:27:53.446Z",
+    "uddipokGroup": "grp_ch4_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কামাল একজন ওয়েব ডেভেলপার। সে ক্লায়েন্টের জন্য www.allNews.com ওয়েবসাইট তৈরি করেন। ওয়েব সাইটটি ব্যবহার করে দেশ-বিদেশের খবর জানা যায়।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7293",
@@ -7360,7 +7426,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.053Z"
+    "createdAt": "2026-11-03T05:41:46.053Z",
+    "uddipokGroup": "grp_ch2_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: MM কলেজের কম্পিউটারগুলো একটি নেটওয়ার্কের আওতায় আনার পরিকল্পনা গ্রহণ করা হয়।\t\t[দি. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9775",
@@ -7558,7 +7627,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.060Z"
+    "createdAt": "2026-11-03T05:41:46.060Z",
+    "uddipokGroup": "grp_ch2_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9776",
@@ -7740,7 +7811,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.072Z"
+    "createdAt": "2026-11-03T05:41:46.072Z",
+    "uddipokGroup": "grp_ch2_006",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ICT শিক্ষক ল্যাবের সকল কম্পিউটারকে প্যাঁচানো তার দিয়ে যুক্ত করে একটি নেটওয়ার্ক স্থাপন করেন। পরবর্তীতে তিনি বিশেষভাবে পরিশুদ্ধ কাচের তৈরি ক্যাবল ব্যবহারের সিদ্ধান্ত নেন। \t[ম. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9777",
@@ -7772,7 +7846,9 @@
     "modelTestNos": [
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9778",
@@ -7806,7 +7882,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.432Z",
     "liveExamNo": "",
-    "modelTestNos": []
+    "modelTestNos": [],
+    "uddipokGroup": "grp_ch1_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: [কু. বো. '২৫]\nবিজ্ঞানী সুমন ও ডাঃ শেফা যথাক্রমে আণবিক স্কেলের প্রযুক্তি এবং সিমুলেটেড সার্জারি নিয়ে পরীক্ষা-নিরীক্ষা করেন।"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc10",
@@ -9116,7 +9195,9 @@
     ],
     "correctAnswer": "রাউটার",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.126Z"
+    "createdAt": "2026-11-03T05:41:46.126Z",
+    "uddipokGroup": "grp_ch2_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae977e",
@@ -9278,7 +9359,9 @@
     ],
     "correctAnswer": "border = “0”",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.524Z"
+    "createdAt": "2026-11-04T13:27:53.524Z",
+    "uddipokGroup": "grp_ch4_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac729d",
@@ -9309,7 +9392,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মিঃ শাহীন বাসায় ব্যবহৃত ল্যাপটপ, ডেস্কটপ ও মোবাইল WiFi এর মাধ্যমে LAN নেটওয়ার্ক তৈরি করেন। তিনি উক্ত নেটওয়ার্কের সাথে WAN যুক্ত করতে একটি ডিভাইস ব্যবহার করেন।\t[ঢা. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae977f",
@@ -9476,7 +9562,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.535Z"
+    "createdAt": "2026-11-04T13:27:53.535Z",
+    "uddipokGroup": "grp_ch4_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রফিক ICT ল্যাব ক্লাসে একটি টেবিল তৈরির HTML কোড লিখে ওয়েবসাইট তৈরি করে। ব্রাউজারে প্রদর্শন করে দেখালো টেবিলের লাইন দেখাচ্ছে না। রফিক তার ওয়েবপেজটিকে পাবলিশ করার চিন্তা করলো।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac729e",
@@ -9862,7 +9951,9 @@
     ],
     "correctAnswer": "HSC Exam",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.544Z"
+    "createdAt": "2026-11-04T13:27:53.544Z",
+    "uddipokGroup": "grp_ch4_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72a0",
@@ -9888,7 +9979,9 @@
     ],
     "correctAnswer": "স্টার",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.152Z"
+    "createdAt": "2026-11-03T05:41:46.152Z",
+    "uddipokGroup": "grp_ch2_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9782",
@@ -10056,7 +10149,10 @@
     ],
     "correctAnswer": "<a href = “www.Pen.Com”> <img src = “Pen.Jpg”> </a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.552Z"
+    "createdAt": "2026-11-04T13:27:53.552Z",
+    "uddipokGroup": "grp_ch4_006",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <P><U><del> HSC Exam </del></U></P>"
   },
   {
     "_id": "6ae9741b8dfcb51410ac72a1",
@@ -10082,7 +10178,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.162Z"
+    "createdAt": "2026-11-03T05:41:46.162Z",
+    "uddipokGroup": "grp_ch2_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: জোড়ায় জোড়ায় পেঁচানো চার জোড়া তারের সমন্বয়ে গঠিত মাধ্যম দ্বারা সুইচের সাথে সরাসরি যুক্ত করে আইসিটি শিক্ষক ১৬টি কম্পিউটার নিয়ে একটি নেটওয়ার্ক তৈরি করেন।\t[কু. বো. '২৫]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9783",
@@ -10191,7 +10290,9 @@
     "correctAnswer": "NOR<img src=\"/uploads/images/mcq_ch3_p2_image14.png\" style=\"max-height: 48px; vertical-align: middle;\">",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc4a",
@@ -10382,7 +10483,9 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_002",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afc4b",
@@ -10663,7 +10766,9 @@
     ],
     "correctAnswer": "স্টার",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.182Z"
+    "createdAt": "2026-11-03T05:41:46.182Z",
+    "uddipokGroup": "grp_ch2_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9786",
@@ -10852,7 +10957,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.190Z"
+    "createdAt": "2026-11-03T05:41:46.190Z",
+    "uddipokGroup": "grp_ch2_009",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'ক' কলেজের কম্পিউটার ল্যাবে নেটওয়ার্কভুক্ত ৮টি কম্পিউটার আছে এবং প্রতিটি কম্পিউটার একটি ডিভাইসের অধীনে যুক্ত আছে।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9787",
@@ -11842,7 +11950,9 @@
     ],
     "correctAnswer": "ন্যানোটেকনোলজি",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.501Z"
+    "createdAt": "2026-11-02T16:02:03.501Z",
+    "uddipokGroup": "grp_ch1_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc25",
@@ -12042,7 +12152,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.505Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: বর্তমান সময়ে পণ্যের গুণগত মান বৃদ্ধি, রক্ষা ও সংরক্ষণের জন্য উৎপাদনকারী প্রতিষ্ঠান প্যাকেটজাত পণ্যে বিশেষ ধরনের মোড়ক ব্যবহার করে।"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc26",
@@ -12177,7 +12290,9 @@
     ],
     "correctAnswer": "< img src = “img.png” >",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.612Z"
+    "createdAt": "2026-11-04T13:27:53.612Z",
+    "uddipokGroup": "grp_ch4_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ac",
@@ -12203,7 +12318,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.232Z"
+    "createdAt": "2026-11-03T05:41:46.232Z",
+    "uddipokGroup": "grp_ch2_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae978e",
@@ -12364,7 +12481,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.623Z"
+    "createdAt": "2026-11-04T13:27:53.623Z",
+    "uddipokGroup": "grp_ch4_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: হাসি HTML ভাষা শিখেছে। বর্তমানে যে ওয়েব পেজে ছবি যুক্ত করা শিখছে।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ad",
@@ -12395,7 +12515,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_010",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একটি কলেজের আইসিটি শিক্ষক ল্যাবের সকল কম্পিউটারকে নেটওয়ার্কের আওতাভুক্ত করলেন। নেটওয়ার্ক স্থাপনে তিনি এক ধরনের প্যাঁচানো তার ব্যবহার করেছেন।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae978f",
@@ -13355,7 +13478,9 @@
     ],
     "correctAnswer": "ক্ল্যাডিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.275Z"
+    "createdAt": "2026-11-03T05:41:46.275Z",
+    "uddipokGroup": "grp_ch2_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9794",
@@ -13547,7 +13672,10 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.283Z"
+    "createdAt": "2026-11-03T05:41:46.283Z",
+    "uddipokGroup": "grp_ch2_011",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৪ ও ২৫ নং প্রশ্নের উত্তর দাও:\nচিত্র-১"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9795",
@@ -13580,7 +13708,9 @@
     "modelTestNos": [
       "Model Test 01",
       "Live Exam 01"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc2e",
@@ -13741,7 +13871,9 @@
     "modelTestNos": [
       "Model Test 49",
       "Live Exam 49"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9796",
@@ -13770,7 +13902,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.537Z",
     "__v": 1,
-    "liveExamNo": "Live Exam 08"
+    "liveExamNo": "Live Exam 08",
+    "uddipokGroup": "grp_ch1_006",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: [দি.বো. ২৪]\nডা. ডনহান মাছ-মাংসের উৎপাদন বৃদ্ধির জন্য প্রাণীর জিন পরিবর্তন নিয়ে গবেষণা করেন। তিনি এক প্রাণীর জিন অন্য প্রাণীর দেহে প্রতিস্থাপন করে সফলতা অর্জন করেন।"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc2f",
@@ -13938,7 +14073,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.299Z"
+    "createdAt": "2026-11-03T05:41:46.299Z",
+    "uddipokGroup": "grp_ch2_012",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একটি কক্ষে ১০টি কম্পিউটার চক্রাকারে পরস্পরের সাথে এমনভাবে যুক্ত আছে যাতে একটি কম্পিউটার নষ্ট হলে পুরো নেটওয়ার্ক অচল হয়ে পড়ে।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9797",
@@ -14301,7 +14439,9 @@
     "modelTestNos": [
       "Model Test 52",
       "Live Exam 52"
-    ]
+    ],
+    "uddipokGroup": "grp_ch4_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b7",
@@ -14488,7 +14628,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.690Z"
+    "createdAt": "2026-11-04T13:27:53.690Z",
+    "uddipokGroup": "grp_ch4_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রাসেল html ব্যবহারিক ক্লাসে লিখ <p> <img src = “Picture.jpg” width = “300” height = “200”> </p> কিন্তু আউটপুট তার ফলাফল আসেনি।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b8",
@@ -14672,7 +14815,9 @@
     ],
     "correctAnswer": "ওয়েব সাইট",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.695Z"
+    "createdAt": "2026-11-04T13:27:53.695Z",
+    "uddipokGroup": "grp_ch4_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b9",
@@ -14865,7 +15010,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.706Z"
+    "createdAt": "2026-11-04T13:27:53.706Z",
+    "uddipokGroup": "grp_ch4_009",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: দৃশ্যকল্প-১: রুমি কলেজে ভর্তিও আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প-২:\n< html >\n< body >\nCricket board\n< /body >\n</ html >"
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ba",
@@ -15081,7 +15229,9 @@
     ],
     "correctAnswer": "রিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.334Z"
+    "createdAt": "2026-11-03T05:41:46.334Z",
+    "uddipokGroup": "grp_ch2_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae979d",
@@ -15276,7 +15426,10 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.338Z"
+    "createdAt": "2026-11-03T05:41:46.338Z",
+    "uddipokGroup": "grp_ch2_013",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ‘X’ কলেজের আইসিটি শিক্ষক শুধু তার দিয়ে দশটি কম্পিউটার নিয়ে তার ল্যাবে একটি নেটওয়ার্ক তৈরি করলেন। কিছুদিন পর একটি কম্পিউটার নষ্ট হওয়ার সম্পূর্ণ নেটওয়ার্ক নষ্ট হয়ে গেল।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae979e",
@@ -16237,7 +16390,9 @@
     ],
     "correctAnswer": "ফিঙ্গারপ্রিন্ট",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.371Z"
+    "createdAt": "2026-11-03T05:41:46.371Z",
+    "uddipokGroup": "grp_ch2_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97a3",
@@ -16441,7 +16596,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.380Z"
+    "createdAt": "2026-11-03T05:41:46.380Z",
+    "uddipokGroup": "grp_ch2_014",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি. মাসুদ একজন চিকিৎসক। তাঁর স্পর্শ ছাড়া তাঁর মোবাইল ফোনটি চালু হয় না। তিনি রোগীদের চিকিৎসার ক্ষেত্রে অতি ক্ষুদ্র ক্ষুদ্র যন্ত্র ব্যবহার করেন।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97a4",
@@ -17010,7 +17168,9 @@
     ],
     "correctAnswer": "ভিডিও কনফারেন্সিং HD",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.400Z"
+    "createdAt": "2026-11-03T05:41:46.400Z",
+    "uddipokGroup": "grp_ch2_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97a7",
@@ -17067,7 +17227,9 @@
     "modelTestNos": [
       "Model Test 44",
       "Live Exam 44"
-    ]
+    ],
+    "uddipokGroup": "grp_ch6_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2fac",
@@ -17202,7 +17364,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.409Z"
+    "createdAt": "2026-11-03T05:41:46.409Z",
+    "uddipokGroup": "grp_ch2_015",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: জনাব রাজিন একটি মাল্টিন্যাশনাল কোম্পানিতে চাকুরি করেন। তার অফিসে ১৫ এমবিপিএস ব্রডব্যান্ড ইন্টারনেট সংযোগ ব্যবহার করা হয়।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97a8",
@@ -17258,7 +17423,10 @@
     "correctAnswer": "8",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.455Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ৮৩ ও ৮৪ নং প্রশ্নের উত্তর দাও:\n| Name | Designation | J-Date |\n| --- | --- | --- |\n| Mr. X | Manager | 10/18/2012 |\n| Mr. Y | S-Officer | 12/12/2014 |\n| Mr. Z | S-Officer | 12/15/2014 |\n| Mr. S | Manager | 05/25/2016 |\n| Mr. T | Manager | 05/25/2016 |\n| Mr. P | Manager | 11/20/2018 |"
   },
   {
     "_id": "6af015f629f22f72f1eb2fad",
@@ -17448,7 +17616,9 @@
     "correctAnswer": "কুয়েরি",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.455Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2fae",
@@ -17634,7 +17804,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.455Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | E-ID | NAME | ADDRESS | MOBILE NO. | SALARY(TK.) |\n| --- | --- | --- | --- | --- |\n| 1001 | BIR | SYLHET | 01712673 | 20,000 |\n| 1002 | RAJ | DHAKA | 0152390 | 30,000 |\n| 1003 | RICHI | SYLHET | 0182341 | 35,000 |\n| 1004 | ARJUN | SUNAMGANJ | 0192311 | 40,000 |"
   },
   {
     "_id": "6af015f629f22f72f1eb2faf",
@@ -17767,7 +17940,9 @@
     ],
     "correctAnswer": "ব্রডকাস্ট",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.431Z"
+    "createdAt": "2026-11-03T05:41:46.431Z",
+    "uddipokGroup": "grp_ch2_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97ab",
@@ -17960,7 +18135,9 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.441Z"
+    "createdAt": "2026-11-03T05:41:46.441Z",
+    "uddipokGroup": "grp_ch2_016",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97ac",
@@ -18209,7 +18386,9 @@
     "correctAnswer": "One to one",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2fb2",
@@ -18393,7 +18572,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | Em-ID | Salary |  | Em-ID | Address | DOB |\n| --- | --- | --- | --- | --- | --- |\n| E-101 | 40000 |  | E-101 | Ctg | 01/10/88 |\n| E-102 | 50000 |  | E-102 | Dha | 01/02/88 |\n| E-103 | 35000 |  | E-103 | Com | 02/03/89 |\n| E-104 | 30000 |  | E-104 | Raj | 05/10/87 |\n| Table-1 |  | Table-2 |  |  |  |"
   },
   {
     "_id": "6af015f629f22f72f1eb2fb3",
@@ -18593,7 +18775,9 @@
     "correctAnswer": "Roll",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2fb4",
@@ -18779,7 +18963,10 @@
     "correctAnswer": "টেক্সট",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ৯১ ও ৯২ নং প্রশ্নের উত্তর দাও:\n| Name | Roll | Section | GPA |\n| --- | --- | --- | --- |\n| Atik | 1001 | A | 5.00 |\n| Abir | 1002 | B | 4.83 |\n| Asif | 1003 | C | 4.50 |"
   },
   {
     "_id": "6af015f629f22f72f1eb2fb5",
@@ -18972,7 +19159,9 @@
     "correctAnswer": "টেবিলের সব ফিল্ডকে",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb2fb6",
@@ -19102,7 +19291,9 @@
     ],
     "correctAnswer": "ক্লাউড কম্পিউটিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.479Z"
+    "createdAt": "2026-11-03T05:41:46.479Z",
+    "uddipokGroup": "grp_ch2_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97b2",
@@ -19153,7 +19344,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_006",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: SELECT*\nFROM emp\nWHERE Job = ‘Clerk’"
   },
   {
     "_id": "6af015f629f22f72f1eb2fb7",
@@ -19288,7 +19482,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:46.489Z"
+    "createdAt": "2026-11-03T05:41:46.489Z",
+    "uddipokGroup": "grp_ch2_017",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এাহি তার ডিজিটাল ডিভাইসে নতুন সফটওয়্যার ব্যবহার করতে পারে না। বর্তমানে এক নতুন সার্ভিস গ্রহণ করায় অটো আপডেট, উচ্চ গতিসম্পন্ন ইন্টারনেট সুবিধা পায়।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae97b3",
@@ -19372,7 +19569,9 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c965",
@@ -19563,7 +19762,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main()\n{\nfloat n;\nscanf (“%f”,&n);\nprintf(“%f”,sqrt(n));\ngetch();\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c966",
@@ -19944,7 +20146,9 @@
     "correctAnswer": "অ্যাসাইনমেন্ট অপারেটর",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c968",
@@ -20138,7 +20342,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main()\n{int a = 5, b = 4;\na + = b;\nprintf(“%d”, sqrt(a));}"
   },
   {
     "_id": "6aef62db441e8a8634d0c969",
@@ -20320,7 +20527,9 @@
     "correctAnswer": "৩২",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c96a",
@@ -20346,7 +20555,9 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc7f",
@@ -20506,7 +20717,10 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nint main ()\n{\tfloat a, b, sum;\nscanf (“%f%f”, &a, &b);\nsum = a + b;\nprintf(“sum=%f”, sum);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96b",
@@ -20532,7 +20746,10 @@
     "correctAnswer": "A=1 ও B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_003",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image22.png"
   },
   {
     "_id": "6aef4900541019a0004afc80",
@@ -20694,7 +20911,9 @@
     "correctAnswer": "21",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c96c",
@@ -20720,7 +20939,9 @@
     "correctAnswer": "A̅+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc81",
@@ -20880,7 +21101,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nmain ( ){\nint i, s = 0\nfor (i=1; i<=6; i ++)\n{\ns=s+i;\n}\nPrintf(“%d”,S);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96d",
@@ -20906,7 +21130,10 @@
     "correctAnswer": "A=1,B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_004",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image23.png"
   },
   {
     "_id": "6aef4900541019a0004afc82",
@@ -21071,7 +21298,9 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c96e",
@@ -21252,7 +21481,10 @@
     "correctAnswer": "%f",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int main()\n{\nfloat x;\nprintf(“Enter the number.”);\nscanf(“%d”,&x);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96f",
@@ -21278,7 +21510,9 @@
     "correctAnswer": "A+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc84",
@@ -21436,7 +21670,9 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c970",
@@ -21462,7 +21698,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_005",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image24.png"
   },
   {
     "_id": "6aef4900541019a0004afc85",
@@ -21617,7 +21856,10 @@
     "correctAnswer": "1, 3, 7",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_006",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main( )\n{ int a = 1;\ndo {\nif (a = = 6 || a = =9)\ncontinue;\nprintf (“%f”, a);\na = a + 2;\n}while (a < – 10)}"
   },
   {
     "_id": "6aef62db441e8a8634d0c971",
@@ -21643,7 +21885,9 @@
     "correctAnswer": "(A ⨁ B)C",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc86",
@@ -21810,7 +22054,9 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c972",
@@ -21836,7 +22082,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_006",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image25.png"
   },
   {
     "_id": "6aef4900541019a0004afc87",
@@ -21998,7 +22247,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nvoid main ( )\n{\nint x, a = 18, b = 15;\nx = (a>b)? a : b;\nprintf “%d”, x);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c973",
@@ -22024,7 +22276,10 @@
     "correctAnswer": "XOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_006",
+    "uddipokOrder": 3,
+    "context_image": "/uploads/images/mcq_ch3_p2_image25.png"
   },
   {
     "_id": "6aef4900541019a0004afc88",
@@ -22179,7 +22434,9 @@
     "correctAnswer": "রেজিস্টার",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c974",
@@ -22379,7 +22636,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main( )\n{\nint n;\nscanf(“%d”, &n);\nprintf(“%d”, abs(n));\ngetch ( );\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c975",
@@ -22568,7 +22828,10 @@
     "correctAnswer": "5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_008",
+    "uddipokOrder": 3,
+    "context_stem": "উদ্দীপক: main( )\n{\nint n;\nscanf(“%d”, &n);\nprintf(“%d”, abs(n));\ngetch ( );\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c976",
@@ -22594,7 +22857,9 @@
     "correctAnswer": "(((ABC)̅) .(B⨁C)+A) ⨁ (A+(B⨁C))̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc8b",
@@ -22759,7 +23024,9 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c977",
@@ -22785,7 +23052,11 @@
     "correctAnswer": "XOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৮৩ ও ১৮৪ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image26.png"
   },
   {
     "_id": "6aef4900541019a0004afc8c",
@@ -22953,7 +23224,9 @@
     "correctAnswer": "10",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_009",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c978",
@@ -23133,7 +23406,9 @@
     "correctAnswer": "i = 2 ও j = 1",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c979",
@@ -23159,7 +23434,9 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc8e",
@@ -23315,7 +23592,10 @@
     "correctAnswer": "j = ++i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_010",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nint main0\n{\nint j;\nint i = 1;\nj=i++;\nprint(“i=%d”, i,j);\nreturn 0;}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97a",
@@ -23346,7 +23626,11 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সার্কিটের Output হবে-\ni. A̅  ii. ((AB)̅) (A̅+B)\niii. (1+B+B̅)A̅",
+    "context_image": "/uploads/images/mcq_ch3_p2_image27.png"
   },
   {
     "_id": "6aef4900541019a0004afc8f",
@@ -23501,7 +23785,9 @@
     "correctAnswer": "4",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c97b",
@@ -23692,7 +23978,10 @@
     "correctAnswer": "scanf (“%d”, &n)",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_011",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nmain ()\n{\nfloat n;\nprintf (“Give input”)\nscanf (“%d”, %n)\nprintf (“%f”, n);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97c",
@@ -23873,7 +24162,9 @@
     "correctAnswer": "চলক",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c97d",
@@ -24062,7 +24353,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_012",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main ( )\n{\nfloat a;\nprintf(“Enter three Integers”);\nscanf (“%d”, &a);"
   },
   {
     "_id": "6aef62db441e8a8634d0c97e",
@@ -24088,7 +24382,9 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc93",
@@ -24243,7 +24539,9 @@
     "correctAnswer": "5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c97f",
@@ -24274,7 +24572,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_009",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image29.png"
   },
   {
     "_id": "6aef4900541019a0004afc94",
@@ -24429,7 +24730,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_013",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\nmain ( ) {\nint i;\nfor (i = 1; i < = 6; i = i + 1)\n{\nif(i = = 4)\nContinue;\nprint f (“HTML”);\n}\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c980",
@@ -24646,7 +24950,9 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc96",
@@ -24830,7 +25136,10 @@
     "correctAnswer": "A=1, B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_010",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image30.png"
   },
   {
     "_id": "6aef4900541019a0004afc97",
@@ -25026,7 +25335,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc98",
@@ -25207,7 +25518,11 @@
     "correctAnswer": "iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_011",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সার্বজনীন গেইট এবং বিশেষ গেইট\nনিচের উদ্দীপকটি পড় এবং ৩০ ও ৩১ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image31.png"
   },
   {
     "_id": "6aef4900541019a0004afc99",
@@ -25388,7 +25703,9 @@
     "correctAnswer": "X̅Y",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc9a",
@@ -25568,7 +25885,11 @@
     "correctAnswer": "AND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_012",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ৩২ ও ৩৩ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image32.png"
   },
   {
     "_id": "6aef4900541019a0004afc9b",
@@ -25761,7 +26082,9 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc9c",
@@ -25945,7 +26268,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_013",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image33.png"
   },
   {
     "_id": "6aef4900541019a0004afc9d",
@@ -26322,7 +26648,9 @@
     "correctAnswer": "A+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc9f",
@@ -26506,7 +26834,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_014",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image34.png"
   },
   {
     "_id": "6aef4900541019a0004afca0",
@@ -26664,7 +26995,9 @@
     "correctAnswer": "9 11 15",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c98c",
@@ -26690,7 +27023,9 @@
     "correctAnswer": "১, ০, ১",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afca1",
@@ -26845,7 +27180,10 @@
     "correctAnswer": "11 11 13",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_014",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৩৩ ও ১৩৪ নং প্রশ্নের উত্তর দাও:\nfor ( i = 10; i < = 15; i + = 2)\n{\nif (i > 12)\nprint f (“%d”, i + 1);\nelse\nprint f (“%d”, i – 1);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c98d",
@@ -26871,7 +27209,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_015",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| x | y | z | <img src=\"/uploads/images/mcq_ch3_p2_image35.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | A |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | B |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | C |"
   },
   {
     "_id": "6aef4900541019a0004afca2",
@@ -27060,7 +27401,9 @@
     "correctAnswer": "X-NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afca3",
@@ -27244,7 +27587,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_016",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | Input | Output |  |\n| :---: | :---: | :---: |\n| A | B | X |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |"
   },
   {
     "_id": "6aef4900541019a0004afca4",
@@ -27399,7 +27745,9 @@
     "correctAnswer": "৬",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c990",
@@ -27425,7 +27773,9 @@
     "correctAnswer": "A̅BC̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afca5",
@@ -27586,7 +27936,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_015",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int I;\nfor (i = 3; i<=20; i = i + 3)\nPrintf(“ICT”);"
   },
   {
     "_id": "6aef62db441e8a8634d0c991",
@@ -27612,7 +27965,10 @@
     "correctAnswer": "A=0, B=1, C=0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_017",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image36.png"
   },
   {
     "_id": "6aef4900541019a0004afca6",
@@ -27804,7 +28160,9 @@
     "correctAnswer": "xy",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afca7",
@@ -27991,7 +28349,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_018",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image37.png"
   },
   {
     "_id": "6aef4900541019a0004afca8",
@@ -28538,7 +28899,9 @@
     "correctAnswer": "57",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c996",
@@ -28725,7 +29088,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_016",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: {\nS = 2;\nfor ( i = 1; i  10; i = i + 1)\ns = s + i;\nprintf (“%d”, s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c997",
@@ -28756,7 +29122,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afcac",
@@ -28943,7 +29311,11 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_019",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ৭ ও ৮ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6aef4900541019a0004afcad",
@@ -29655,7 +30027,9 @@
     "correctAnswer": "৫ম",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c99c",
@@ -29847,7 +30221,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_017",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: খুশির নতুন মোবাইলটি দ্রুতগতিতে ডেটা ট্রান্সফার করতে পারে।\nসে এর মাধ্যমে 4k সমর্থিত টিভি প্রোগ্রাম উপভোগ করে।\nখুশি যে প্রজন্মের মোবাইল ফোন ব্যবহার করে"
   },
   {
     "_id": "6aef62db441e8a8634d0c99d",
@@ -29873,7 +30250,9 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_020",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afcb2",
@@ -30067,7 +30446,11 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_020",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৪ ও ১৫ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image41.png"
   },
   {
     "_id": "6aef4900541019a0004afcb3",
@@ -30430,7 +30813,9 @@
     "correctAnswer": "31.20",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.075Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9a0",
@@ -30456,7 +30841,9 @@
     "correctAnswer": "AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_021",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afcb5",
@@ -30627,7 +31014,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_018",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\nmain ( )\n{ float A = 21.5;\nfloat B = 9.7;\nfloat sum = A + B;\nprint f (“summation %2f”, sum);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9a1",
@@ -30653,7 +31043,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_021",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image42.png"
   },
   {
     "_id": "6aef4900541019a0004afcb6",
@@ -31873,7 +32266,9 @@
     ],
     "correctAnswer": "ভার্চুয়াল রিয়েলিটি",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.836Z"
+    "createdAt": "2026-11-02T16:02:03.836Z",
+    "uddipokGroup": "grp_ch1_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc8f",
@@ -31951,7 +32346,9 @@
     "correctAnswer": "A⨁B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_022",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afcbd",
@@ -32059,7 +32456,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.840Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রাইয়ানা এমবিবিএস পাস করে মেডিকেল বিশ্ববিদ্যালয়ে উচ্চতর ডিগ্রির জন্য ভর্তি হয়। সেখানে সে কৃত্রিম পরিবেশে কোনো রোগী ছাড়াই সার্জারি প্রশিক্ষণ গ্রহণ করে। \t[রা.বো.'২৩]"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc90",
@@ -32137,7 +32537,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_022",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image43.png"
   },
   {
     "_id": "6aef4900541019a0004afcbe",
@@ -33314,7 +33717,9 @@
     ],
     "correctAnswer": "<a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.496Z"
+    "createdAt": "2026-11-04T13:27:54.496Z",
+    "uddipokGroup": "grp_ch4_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac731c",
@@ -33515,7 +33920,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.577Z"
+    "createdAt": "2026-11-04T13:27:54.577Z",
+    "uddipokGroup": "grp_ch4_010",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কেয়া ও দিয়া প্রায়ই পরস্পরের ওয়েবসাইটে ঢুকে প্রয়োজনীয় তথ্য সংগ্রহ করে। বিষয়টি তাদের কাছে বেশ সময়-সাপেক্ষে বলে মনে হয়। তারা সমস্যাটির কথা তাদের ICT শিক্ষককে জানালে তিনি তাদেরকে এক বিশেষ ধরনের ট্যাগ ব্যবহারের পরামর্শ দেন।\t \t\t\t\t\t\t[ব.বো.'২৩]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac731d",
@@ -33752,7 +34160,9 @@
     ],
     "correctAnswer": "জেনেটিক ইঞ্জিনিয়ারিং",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.866Z"
+    "createdAt": "2026-11-02T16:02:03.866Z",
+    "uddipokGroup": "grp_ch1_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af01cbf268cb6b55a18cc99",
@@ -33885,7 +34295,9 @@
     "correctAnswer": "Text",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.597Z",
-    "liveExamNo": "Live Exam 49"
+    "liveExamNo": "Live Exam 49",
+    "uddipokGroup": "grp_ch4_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac731f",
@@ -33936,7 +34348,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.870Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সেলিম মিয়া কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থী। সে এক ধরনে প্রযুক্তি ব্যবহার করে জমিতে উচ্চ ফলনশীল হাইব্রিড জাতের ফসল উৎপাদন করেছেন। \t\t[দি.বো.'২৩]"
   },
   {
     "_id": "6af01cbf268cb6b55a18cc9a",
@@ -34070,7 +34485,10 @@
     ],
     "correctAnswer": "Style",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.604Z"
+    "createdAt": "2026-11-04T13:27:54.604Z",
+    "uddipokGroup": "grp_ch4_011",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <span style = ''color : red'' > Text </span> []"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7320",
@@ -34255,7 +34673,9 @@
     ],
     "correctAnswer": "FTP",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.616Z"
+    "createdAt": "2026-11-04T13:27:54.616Z",
+    "uddipokGroup": "grp_ch4_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7321",
@@ -34417,7 +34837,9 @@
       "Live Exam 03",
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_1_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e0fd",
@@ -34443,7 +34865,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.634Z"
+    "createdAt": "2026-11-04T13:27:54.634Z",
+    "uddipokGroup": "grp_ch4_012",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রাজু ইন্টারনেট হতে ছবি ও ফাইল নিজের কম্পিউটারে সংরক্ষণ করে আবার মাঝে মাঝে প্রিন্টও করে।\t\t\t[য.বো.'২৩]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7322",
@@ -34602,7 +35027,10 @@
     "correctAnswer": "(lE)₁₆",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_001",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: অভিন্ন তথ্যভিত্তিক প্রশ্নোত্তর\nউদ্দীপকটি পড়ে ১৮০ ও ১৮১ নং প্রশ্নের উত্তর দাও:\nক্লাসে শিক্ষক আতিককে তার বয়স জিজ্ঞেস করেন। আতিক বলল, তার বয়স (১০১০০)₂।\n\nআতিকের বয়সের সমকক্ষ সংখ্যা হলো—ু"
   },
   {
     "_id": "6aeb32daf84660475440e0fe",
@@ -34628,7 +35056,9 @@
     ],
     "correctAnswer": "স্ট্যাটিক ওয়েবপেইজ",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.640Z"
+    "createdAt": "2026-11-04T13:27:54.640Z",
+    "uddipokGroup": "grp_ch4_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7323",
@@ -34793,7 +35223,9 @@
     "correctAnswer": "61",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e0ff",
@@ -34819,7 +35251,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.658Z"
+    "createdAt": "2026-11-04T13:27:54.658Z",
+    "uddipokGroup": "grp_ch4_013",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: তমালের তৈরিকৃত ওয়েব পেজটি লোডিং করার পরও ডেটার মান পরিবর্তন করতে পারছে না। এ সমস্যা সমাধানের জন্য তার শিক্ষক তাকে কয়েকটি ভাষা ব্যবহারের পরামর্শ দিলেন।\t[ঢা.বো.'১৯]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7324",
@@ -34974,7 +35409,9 @@
     "correctAnswer": "(66)₁₀",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_002",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aeb32daf84660475440e100",
@@ -35000,7 +35437,9 @@
     ],
     "correctAnswer": "<Br>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.669Z"
+    "createdAt": "2026-11-04T13:27:54.669Z",
+    "uddipokGroup": "grp_ch4_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7325",
@@ -35154,7 +35593,9 @@
     "correctAnswer": "16",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e101",
@@ -35180,7 +35621,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.685Z"
+    "createdAt": "2026-11-04T13:27:54.685Z",
+    "uddipokGroup": "grp_ch4_014",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি. কামাল তার ওয়েব পেজে ইমেজ সংযোজন করলেন। কিন্তু কোনভাবেই ব্রাউজারে তার সংযোজিত ইমেজটি প্রদর্শিত হচ্ছে না।\n[রা.বো.'১৮]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7326",
@@ -35335,7 +35779,10 @@
     "correctAnswer": "202",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একজন ফল বিক্রেতা (৫অ)₁₆ টাকার আপেল ও (৫০)₈ টাকার কমলা বিক্রয় করে সর্বমোট (২০)₈ টাকা লাভ করে।"
   },
   {
     "_id": "6aeb32daf84660475440e102",
@@ -35361,7 +35808,9 @@
     ],
     "correctAnswer": "Bangladesh",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.690Z"
+    "createdAt": "2026-11-04T13:27:54.690Z",
+    "uddipokGroup": "grp_ch4_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7327",
@@ -35522,7 +35971,9 @@
     "correctAnswer": "(55)₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e103",
@@ -35548,7 +35999,10 @@
     ],
     "correctAnswer": "center",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.694Z"
+    "createdAt": "2026-11-04T13:27:54.694Z",
+    "uddipokGroup": "grp_ch4_015",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <p align = ''center'' > Bangladesh </P>\t [য.বো.'১৬]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7328",
@@ -35708,7 +36162,10 @@
     "correctAnswer": "(110111)₂",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি. আতিক কামালকে বলল, \"তোমার বয়স কত\" কামাল বলল যে তার বয়স (১০১১০১)₂।"
   },
   {
     "_id": "6aeb32daf84660475440e104",
@@ -35734,7 +36191,9 @@
     ],
     "correctAnswer": "#FF OOOO",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.703Z"
+    "createdAt": "2026-11-04T13:27:54.703Z",
+    "uddipokGroup": "grp_ch4_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7329",
@@ -35863,7 +36322,9 @@
     "correctAnswer": "(10110)₂",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e105",
@@ -35889,7 +36350,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.715Z"
+    "createdAt": "2026-11-04T13:27:54.715Z",
+    "uddipokGroup": "grp_ch4_016",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <html><body><font color = ''red'' > HSC Exam </font><body><html> \t\t\t\t\t\t[সি.বো.'১৯]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac732a",
@@ -36018,7 +36482,9 @@
     "correctAnswer": "31",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_005",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aeb32daf84660475440e106",
@@ -36044,7 +36510,9 @@
     ],
     "correctAnswer": "হায়ারকির্ক্যাল",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.720Z"
+    "createdAt": "2026-11-04T13:27:54.720Z",
+    "uddipokGroup": "grp_ch4_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac732b",
@@ -36190,7 +36658,10 @@
       "Live Exam 03",
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_1_005",
+    "uddipokOrder": 3,
+    "context_stem": "উদ্দীপক: শিক্ষক ছাত্রকে রোল নং জিজ্ঞাসা করল। ছাত্রটি বাইনারি পদ্ধতিতে রোল নং ১১০১ বলল।"
   },
   {
     "_id": "6aeb32daf84660475440e107",
@@ -36216,7 +36687,10 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.733Z"
+    "createdAt": "2026-11-04T13:27:54.733Z",
+    "uddipokGroup": "grp_ch4_017",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: দিদার ও তার বন্ধুরা মিলে একটি ওয়েবসাইট তৈরি করল, যেখানে ওয়েব পেইজসমূহ বহুস্তরে বিন্যস্ত। পরবতীের্ত ওয়েবসাইটটিকে ইন্টারনেটে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করল।\t [সকল বোর্ড ২০১৮]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac732c",
@@ -36266,7 +36740,9 @@
     ],
     "correctAnswer": "হ্যাকিং",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.917Z"
+    "createdAt": "2026-11-02T16:02:03.917Z",
+    "uddipokGroup": "grp_ch1_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3013",
@@ -36292,7 +36768,9 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9c0",
@@ -36370,7 +36848,9 @@
     ],
     "correctAnswer": "<a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.739Z"
+    "createdAt": "2026-11-04T13:27:54.739Z",
+    "uddipokGroup": "grp_ch4_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac732d",
@@ -36421,7 +36901,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.919Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_009",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'ক' শিক্ষার্থী কলেজে পড়াশুনা করে। তথ্যের উৎস উল্লেখ করে পড়াশুনা প্রয়োজনে কম্পিউটার এবাং ইন্টারনেটের সহায়তায় টার্মপেপার তৈরি করে। কিন্তু 'খ' শিক্ষার্থী কোনো অনুমতি ছাড়াই লাইব্রেরির কম্পিউটার থেকে ফইল কপি করে নেয়। এমনকি ইন্টারনেট থেকে প্রাপ্ত তথ্যের কোনোরূপ কৃতজ্ঞতা ছাড়াই নিজের নামে প্রকাশ করে। \t [ঢ.বো.'১৭]"
   },
   {
     "_id": "6af015f629f22f72f1eb3014",
@@ -36447,7 +36930,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_019",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain ()\nint a, b;\nb = 125\na=b%25;\nprint f(\"%d\",a);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c1",
@@ -36499,7 +36985,9 @@
     "correctAnswer": "0111",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e109",
@@ -36525,7 +37013,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.752Z"
+    "createdAt": "2026-11-04T13:27:54.752Z",
+    "uddipokGroup": "grp_ch4_018",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: নীরব নতুন ওয়েব ডেভেলপারসে HTML ব্যবহার করে ওয়েব পেজ তৈরি করে এবং হাইপারলিঙ্ক এর কাজ করে।\t [চ.বো., সি.বো.'১৭]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac732e",
@@ -36576,7 +37067,9 @@
     ],
     "correctAnswer": "জেনেটিক ইঞ্জিনিয়ারিং",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.922Z"
+    "createdAt": "2026-11-02T16:02:03.922Z",
+    "uddipokGroup": "grp_ch1_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3015",
@@ -36602,7 +37095,9 @@
     "correctAnswer": "25",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_020",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9c2",
@@ -36737,7 +37232,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_010",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: BRRI কর্তৃক উদ্ভাবিত বিভিন্ন উচ্চফলনশীল ধান আবিষ্কারের ফলে বাংলাদেশ এখন চাল রপ্তানিকারক দেশ হিসেবে পরিচিত লাভ করেছে। \t\t[রা.বো.'১৭]"
   },
   {
     "_id": "6af015f629f22f72f1eb3016",
@@ -36763,7 +37261,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_020",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main ()\n}\nint x = 100;\nx/= 20;\nprint f(\"%d\", pow (x, 2));\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c3",
@@ -36815,7 +37316,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_006",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_stimulus_signals.png"
   },
   {
     "_id": "6aeb32daf84660475440e10b",
@@ -36892,7 +37396,9 @@
     ],
     "correctAnswer": "বিশ্বগ্রাম",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.930Z"
+    "createdAt": "2026-11-02T16:02:03.930Z",
+    "uddipokGroup": "grp_ch1_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3017",
@@ -36918,7 +37424,9 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_021",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9c4",
@@ -37052,7 +37560,10 @@
     "modelTestNos": [
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_011",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সমগ্র পৃথিবী এখন একটি গ্রামে পরিণত হয়েছে। এখন বিভিন্ন দেশের মানুষ খুব সহজেই একজন অন্য জনের সুখদুঃখে পাশাপাশি ও প্রতিবেশীর মতো ভাব বিনিময় করছে। \t[য.বো.'১৭]"
   },
   {
     "_id": "6af015f629f22f72f1eb3018",
@@ -37078,7 +37589,10 @@
     "correctAnswer": "1245",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_021",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int i;\nfor(i = 1; i ≤ 5; i++);\n{\nif(i == 3);\n{\ncontinue;\n}\nprintf(\"%d\",i);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c5",
@@ -37161,7 +37675,9 @@
     ],
     "correctAnswer": "ওয়েবসাইট",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.775Z"
+    "createdAt": "2026-11-04T13:27:54.775Z",
+    "uddipokGroup": "grp_ch4_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7332",
@@ -37220,7 +37736,9 @@
     "modelTestNos": [
       "Model Test 46",
       "Live Exam 46"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_011",
+    "uddipokOrder": 3
   },
   {
     "_id": "6af015f629f22f72f1eb3019",
@@ -37246,7 +37764,9 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_022",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9c6",
@@ -37333,7 +37853,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.789Z"
+    "createdAt": "2026-11-04T13:27:54.789Z",
+    "uddipokGroup": "grp_ch4_019",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: দৃশ্যকল্প ১ : শুভ কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প ২ :\n```html\n<html><body>This is first website</body></html>\n```\n[ঢা.বো.'১৬]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7333",
@@ -37410,7 +37933,10 @@
     "correctAnswer": "9",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_022",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nvoid main()\n{int i, n = 10;\nfor (i = 1 ; i < = n ; i + =3)\n{if (i == 4) continue;\nprint f(\"\\nGood\");\n}\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c7",
@@ -37488,7 +38014,9 @@
     ],
     "correctAnswer": "লিনিয়ার",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.793Z"
+    "createdAt": "2026-11-04T13:27:54.793Z",
+    "uddipokGroup": "grp_ch4_020",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7334",
@@ -37545,7 +38073,9 @@
     "modelTestNos": [
       "Model Test 43",
       "Live Exam 43"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb301b",
@@ -37649,7 +38179,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.813Z"
+    "createdAt": "2026-11-04T13:27:54.813Z",
+    "uddipokGroup": "grp_ch4_020",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: eq \\x(Page–1)→eq \\x(Page–2)→eq \\x(Page–3)  eq \\x(Page–4) eq \\x(Page–5) \t\t\t\t\t\t[রা.বো.'১৬]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7335",
@@ -37700,7 +38233,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.945Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_012",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সোনার বাংলা নামক প্রতিষ্ঠানটি দীর্ঘ ১৫ বছর যাবৎ গবেষণা করে একটি নতুন জাতের ধানের উদ্ভাবন করেছে যা বন্যার পানিতে ডুবে থাকার পরও নষ্ট হয় না। বর্তমানে প্রতিষ্ঠানটি নিজেদের অভ্যান্তরীণ নিরাপত্তা ও কর্মী ব্যবস্থাপনার অত্যাধুনিক প্রযুক্তি ব্যবহার করেছে। \t\t\t[ঢা.বো.'১৬]\nউদ্দীপকে উল্লিখিত প্রযুক্তি হচ্ছে-\ni. জেনেটিক ইঞ্জিনিয়ারিং\nii. বায়োমেট্রিক্স\niii. বায়োইনফরমেটিকস"
   },
   {
     "_id": "6af015f629f22f72f1eb301c",
@@ -37731,7 +38267,9 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_023",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9c9",
@@ -37868,7 +38406,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb301d",
@@ -37894,7 +38434,10 @@
     "correctAnswer": "C = 3, S = S + C * C;",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_023",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain(){\nint C, S = 1;\nfor (C=2; C<= 10; C+= 3) {\nS=S+C; }\nprintf(\"%d\", S); }"
   },
   {
     "_id": "6aef62db441e8a8634d0c9ca",
@@ -38036,7 +38579,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.950Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: শুভ সাহেব এর ছোট ভাই নীল ইউএন মিশনে গেলেন। একদিন একটি প্রযুক্তি ব্যবহার করে শুভ তার অসুস্থ মা এর সাথে নীলের কথা বলার ব্যবস্থা করলেন। আরেকদিন তিনি দ্বিতীয় আরেকটি প্রযুক্তি ব্যবহার করে নীলের সাথে মায়ের কথা ও দেখার ব্যবস্থা করে দিলেন। \t[রা.বো.'১৬]"
   },
   {
     "_id": "6af015f629f22f72f1eb301e",
@@ -38062,7 +38608,9 @@
     "correctAnswer": "6",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_024",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9cb",
@@ -38140,7 +38688,9 @@
     ],
     "correctAnswer": "আন্ডারলাইন",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.836Z"
+    "createdAt": "2026-11-04T13:27:54.836Z",
+    "uddipokGroup": "grp_ch4_021",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7338",
@@ -38166,7 +38716,9 @@
     ],
     "correctAnswer": "WAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.331Z"
+    "createdAt": "2026-11-03T05:41:47.331Z",
+    "uddipokGroup": "grp_ch2_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981a",
@@ -38198,7 +38750,9 @@
       "Live Exam 47",
       "Model Test 51",
       "Live Exam 51"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 3
   },
   {
     "_id": "6af015f629f22f72f1eb301f",
@@ -38224,7 +38778,10 @@
     "correctAnswer": "4",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_024",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int k\nfor(k = 7; k<49; k=k+7)\nprintf(\"Exam\\n\");"
   },
   {
     "_id": "6aef62db441e8a8634d0c9cc",
@@ -38276,7 +38833,9 @@
     "correctAnswer": "40",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aeb32daf84660475440e114",
@@ -38302,7 +38861,10 @@
     ],
     "correctAnswer": "<a> ....... </a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.840Z"
+    "createdAt": "2026-11-04T13:27:54.840Z",
+    "uddipokGroup": "grp_ch4_021",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <html><head><title> This is My First Web page <\\title></head><body><h1> This is My Website </h1><P><U> This is My Personal Website</U></P></body></html>\t\t\t\t\t[চ.বো.'১৬]"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7339",
@@ -38328,7 +38890,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.347Z"
+    "createdAt": "2026-11-03T05:41:47.347Z",
+    "uddipokGroup": "grp_ch2_018",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: অভিন্ন তথ্যভিত্তিক বহুনির্বাচনি প্রশ্নোত্তর\nউদ্দীপকটি পড় এবং ১০৩ ও ১০৪নং প্রশ্নের উত্তর দাও:\nকরিম সাহেব তার প্রয়োজন কম্পিউটারভিত্তিক একটি সেবা গ্রহণ করলেন, যা ২৪ ঘন্টা খোলা থাকে। সকল সফটওয়্যার স্বয়ংক্রিয়ভাবে আপডেট হয়, খরচ কম এবং ব্যাকআপ ক্যাপাসিটি অনেক বেশি। তার কম্পিউটারটি বিভিন্ন দেশের কম্পিউটারের সাথে যুক্ত। \t[ঢা.বো.'২৩]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981b",
@@ -38353,7 +38918,10 @@
     "correctAnswer": "ফিংগার প্রিন্ট",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.954Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 4,
+    "context_stem": "উদ্দীপক: শুভ সাহেব এর ছোট ভাই নীল ইউএন মিশনে গেলেন। একদিন একটি প্রযুক্তি ব্যবহার করে শুভ তার অসুস্থ মা এর সাথে নীলের কথা বলার ব্যবস্থা করলেন। আরেকদিন তিনি দ্বিতীয় আরেকটি প্রযুক্তি ব্যবহার করে নীলের সাথে মায়ের কথা ও দেখার ব্যবস্থা করে দিলেন। \t[রা.বো.'১৬]"
   },
   {
     "_id": "6af015f629f22f72f1eb3020",
@@ -38379,7 +38947,9 @@
     "correctAnswer": "21",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_025",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef62db441e8a8634d0c9cd",
@@ -38431,7 +39001,10 @@
     "correctAnswer": "(77)₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_007",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'ছ' নির্বাচনী পরীক্ষায় ICT বিষয়ে (১০০)₈ নম্বর পেয়েছে।"
   },
   {
     "_id": "6ae9741b8dfcb51410ac733a",
@@ -38457,7 +39030,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.360Z"
+    "createdAt": "2026-11-03T05:41:47.360Z",
+    "uddipokGroup": "grp_ch2_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981c",
@@ -38482,7 +39057,9 @@
     ],
     "correctAnswer": "এমএমএস",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:03.957Z"
+    "createdAt": "2026-11-02T16:02:03.957Z",
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 5
   },
   {
     "_id": "6af015f629f22f72f1eb3021",
@@ -38508,7 +39085,10 @@
     "correctAnswer": "i = 4, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_025",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h> main ()\n{\nint i, s = 0;\nfor (i = 1; i <= 6; i++)\n{\ns=s+i;\n}\nprint f(\"%d\", s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9ce",
@@ -38586,7 +39166,10 @@
     ],
     "correctAnswer": "টুইস্টেড পেয়ার ক্যাবল",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.367Z"
+    "createdAt": "2026-11-03T05:41:47.367Z",
+    "uddipokGroup": "grp_ch2_019",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: জনাব শারার একজন ব্যবসায়ী। তার অফিসে ৭টি ডেক্সটপ কম্পিউটার রয়েছে। তিনি কম্পিউটারগুলো নেটওয়ার্কের সাথে যুক্ত করতে চান। \t[চ.বো.'২৩]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981d",
@@ -38611,7 +39194,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.962Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_013",
+    "uddipokOrder": 6,
+    "context_stem": "উদ্দীপক: শুভ সাহেব এর ছোট ভাই নীল ইউএন মিশনে গেলেন। একদিন একটি প্রযুক্তি ব্যবহার করে শুভ তার অসুস্থ মা এর সাথে নীলের কথা বলার ব্যবস্থা করলেন। আরেকদিন তিনি দ্বিতীয় আরেকটি প্রযুক্তি ব্যবহার করে নীলের সাথে মায়ের কথা ও দেখার ব্যবস্থা করে দিলেন। \t[রা.বো.'১৬]"
   },
   {
     "_id": "6af015f629f22f72f1eb3022",
@@ -38715,7 +39301,9 @@
     ],
     "correctAnswer": "বাস",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.387Z"
+    "createdAt": "2026-11-03T05:41:47.387Z",
+    "uddipokGroup": "grp_ch2_020",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981e",
@@ -38747,7 +39335,9 @@
       "Live Exam 47",
       "Model Test 46",
       "Live Exam 46"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3023",
@@ -38863,7 +39453,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_020",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি: আরিফ তার অফিসের কম্পিউটার ও অন্যান্য ইলেক্ট্রনিক ডিভাইসগুলো একটি নেটওয়ার্কের সাহায্যে সংযুক্ত করার পরিকল্পনা করলেন। এত নেটওয়ার্ক ব্যাকবোন হিসাবে তিনি এক ধরনের ক্যাবল ব্যবহার করেন। \t\t[ব.বো.'২৩]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae981f",
@@ -38888,7 +39481,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:03.967Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_014",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ড. সিরাজ একজন কৃষিবিজ্ঞানী। সে এখন একটি উচ্চফলনশীল পেপে উদ্ভাবন করল যার প্রতিটির ওজন প্রায় ১৫ কেজি। \t[সি.বো.'১৬]"
   },
   {
     "_id": "6af015f629f22f72f1eb3024",
@@ -38992,7 +39588,9 @@
     ],
     "correctAnswer": "Cloud computing",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.420Z"
+    "createdAt": "2026-11-03T05:41:47.420Z",
+    "uddipokGroup": "grp_ch2_021",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9820",
@@ -39139,7 +39737,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.437Z"
+    "createdAt": "2026-11-03T05:41:47.437Z",
+    "uddipokGroup": "grp_ch2_021",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মিনা তার ল্যাপটপ নতুন কোনো সফটওয়্যার ব্যবহার করতে পারে না। যার ফলে সে এমন একটি সার্ভিস গ্রহণ করল যার মাধ্যমে সফটওয়্যার স্বয়ংক্রিয়ভাবে আপডেট হয়, উচ্চ গতি সম্পন্ন কম্পিউটারের সুবিধা পাওয়া যায় এবং খরচ কমে যায়। \t[কু.বো.,সি.বো.,ম.বো.'২৩]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9821",
@@ -39273,7 +39874,9 @@
     ],
     "correctAnswer": "কস্নাউড কম্পিউটিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.453Z"
+    "createdAt": "2026-11-03T05:41:47.453Z",
+    "uddipokGroup": "grp_ch2_022",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9822",
@@ -39407,7 +40010,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.472Z"
+    "createdAt": "2026-11-03T05:41:47.472Z",
+    "uddipokGroup": "grp_ch2_022",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'X' তার ডিজিটাল ডিভাইসে নতুন সফটওয়্যার ব্যবহার করতে পারে না। বর্তমানে এক নতুন সার্ভিস গ্রহণ করায় অটো আটডেট, উচ্চ গতিসম্পন্ন ডিজিটাল সুবিধা পায়। \t[ঢা.বো.'১৯]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9823",
@@ -39541,7 +40147,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.490Z"
+    "createdAt": "2026-11-03T05:41:47.490Z",
+    "uddipokGroup": "grp_ch2_023",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9824",
@@ -39670,7 +40278,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.507Z"
+    "createdAt": "2026-11-03T05:41:47.507Z",
+    "uddipokGroup": "grp_ch2_023",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'ক' কলেজের মান উন্নয়নের জন্য সরকার ১২ টি কম্পিউটার প্রদান করে। কম্পিউটারগুলো একই ফ্লোরে অবস্থিত কম্পিউটার ল্যাব, লাইব্রেরি এবং ক্লাসরুমে ব্যবহৃত হচ্ছে। কম্পিউটারগুলোর মধ্যে ডেটা স্থানান্তরের জন্য পেনড্রাইভ ব্যবহৃত ওয়ার কারণে অনেক অসুবিধা হচ্ছিল। তাই আইসিটি শিক্ষকের পরামর্শে কলেজ কতৃর্পক্ষ কম্পিউটারগুলোকে পরস্পরের সাথে সংযোগের ব্যবস্থা করলেন। \t\t\t[রা.বো.'১৯]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9825",
@@ -39799,7 +40410,9 @@
     ],
     "correctAnswer": "সিমপ্লেক্স",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.525Z"
+    "createdAt": "2026-11-03T05:41:47.525Z",
+    "uddipokGroup": "grp_ch2_024",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9826",
@@ -39934,7 +40547,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.541Z"
+    "createdAt": "2026-11-03T05:41:47.541Z",
+    "uddipokGroup": "grp_ch2_024",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রায়হান সাহেব মাল্টিমিডিয়া প্রজেক্টর ব্যবহার করে ক্লাস নেন। যে সকল শিক্ষার্থীরা ক্লাসে অনুপস্থিত থাকে তাদের অভিভাবকদের SMS এর মাধ্যমে অনুপস্থিতির বিষযটি অবহিত করা হয়। \t[চ.বো.'১৯]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9827",
@@ -40067,7 +40683,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.558Z"
+    "createdAt": "2026-11-03T05:41:47.558Z",
+    "uddipokGroup": "grp_ch2_025",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9828",
@@ -40205,7 +40823,10 @@
     ],
     "correctAnswer": "মাল্টিকাস্ট",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.565Z"
+    "createdAt": "2026-11-03T05:41:47.565Z",
+    "uddipokGroup": "grp_ch2_025",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কলেজের বিজ্ঞান ভবনে বিশটি কম্পিউটার নেটওয়ার্ক সংযুক্ত করা হলো। ২০১৮ সালে শিক্ষা সচিব মহোদয় ভিডিও কনফারেন্স এর মাধ্যমে উক্ত ভবনে অনার্স প্রথম বর্ষের ওরিয়েন্টেশন ক্লাস উদ্ভোবন করেন। \t\t[ব.বো.'১৯]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9829",
@@ -40308,7 +40929,9 @@
     ],
     "correctAnswer": "LAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.583Z"
+    "createdAt": "2026-11-03T05:41:47.583Z",
+    "uddipokGroup": "grp_ch2_026",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982a",
@@ -40411,7 +41034,10 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.599Z"
+    "createdAt": "2026-11-03T05:41:47.599Z",
+    "uddipokGroup": "grp_ch2_026",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একটি অফিসের দটি কক্ষ থেকে দু'জন কম্পিউটার অপারেটর একটি প্রিন্টার থেকে প্রিন্ট দিতে পারেন। অফিসের পরিচালক কম্পিউটার ব্যবহার করে বিশেষ ব্যবস্থায় তার ছেলেরে সাথে প্রবাসী মেয়ের কথা বলিয়ে দিলেন। \t\t[দি.বো.'১৯]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982b",
@@ -40521,7 +41147,9 @@
     ],
     "correctAnswer": "মাল্টিকাস্ট",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.617Z"
+    "createdAt": "2026-11-03T05:41:47.617Z",
+    "uddipokGroup": "grp_ch2_027",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982c",
@@ -40625,7 +41253,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.635Z"
+    "createdAt": "2026-11-03T05:41:47.635Z",
+    "uddipokGroup": "grp_ch2_027",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রাসেল 4G মোবাইল ফোন ব্যবহার করে তার নির্দিষ্ট কিছু বন্ধুকে SMS -এর মাধ্যম একটি বার্তা প্রেরণ করে। \t[সকল বোর্ড ২০১৮]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982d",
@@ -40707,7 +41338,9 @@
     "correctAnswer": "(A + B)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_023",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac734c",
@@ -40733,7 +41366,9 @@
     ],
     "correctAnswer": "WLAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.652Z"
+    "createdAt": "2026-11-03T05:41:47.652Z",
+    "uddipokGroup": "grp_ch2_028",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982e",
@@ -40815,7 +41450,11 @@
     "correctAnswer": "A = 0 ও B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_023",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৩৩ ও ২৩৪ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image57.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac734d",
@@ -40841,7 +41480,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.670Z"
+    "createdAt": "2026-11-03T05:41:47.670Z",
+    "uddipokGroup": "grp_ch2_028",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একটি রুমে থাকা ল্যাপটপগুলো নেটওয়ার্কের আওতায় আনার পরিকল্পনা গ্রহণ করা হয়। \t\t[ঢা.বো.'১৭]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae982f",
@@ -40931,7 +41573,9 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_024",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac734e",
@@ -40957,7 +41601,9 @@
     ],
     "correctAnswer": "MAN",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.688Z"
+    "createdAt": "2026-11-03T05:41:47.688Z",
+    "uddipokGroup": "grp_ch2_029",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9830",
@@ -41039,7 +41685,11 @@
     "correctAnswer": "3নং এর পরিবর্তে NAND gate",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_024",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: উদ্দীপকের Y এর মান হতে পারে–\ni. P ⊕ Q\tii. P̅Q + PQ̅\niii. (P ⊕ Q)̅",
+    "context_image": "/uploads/images/mcq_ch3_p2_image58.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac734f",
@@ -41065,7 +41715,10 @@
     ],
     "correctAnswer": "51-100 Mbps",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.692Z"
+    "createdAt": "2026-11-03T05:41:47.692Z",
+    "uddipokGroup": "grp_ch2_029",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একটি অফিসের আটতলা ভবনের বিভিন্ন তলায় অবস্থিত সকল কম্পিউটার নেটওয়ার্কের আওতায় আনার পরিকল্পনা করা হচ্ছে।\n[রা.বো.'১৭]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9831",
@@ -41148,7 +41801,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_025",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7350",
@@ -41174,7 +41829,9 @@
     ],
     "correctAnswer": "বাস",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.702Z"
+    "createdAt": "2026-11-03T05:41:47.702Z",
+    "uddipokGroup": "grp_ch2_030",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9832",
@@ -41256,7 +41913,11 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_025",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৩৭ ও ২৩৮ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image59.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7351",
@@ -41282,7 +41943,10 @@
     ],
     "correctAnswer": "মেশ",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.706Z"
+    "createdAt": "2026-11-03T05:41:47.706Z",
+    "uddipokGroup": "grp_ch2_030",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: চিত্র: ১\nচিত্র: ২\n[য.বো.'১৭]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9833",
@@ -41359,7 +42023,9 @@
     "correctAnswer": "A + B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_026",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7352",
@@ -41385,7 +42051,9 @@
     ],
     "correctAnswer": "রিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.717Z"
+    "createdAt": "2026-11-03T05:41:47.717Z",
+    "uddipokGroup": "grp_ch2_031",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9834",
@@ -41467,7 +42135,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_026",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image60.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7353",
@@ -41498,7 +42169,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_031",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কুশিয়ারা কলেজে বিভিন্ন বিভাগের কম্পিউটারগুলো এমনভাবে যুক্ত রয়েছে যেন প্রথম হতে শেষ পযর্ন্ত কম্পিউটারগুলো পরস্পর চক্রাকারে যুক্ত। কিন্তু সময় বাঁচানোর জন্য আইসিটি শিক্ষক নেটওয়ার্ক টপোলজির পরিবর্তন করলেন। \t\t [চ.বো.'১৭]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9835",
@@ -41586,7 +42260,9 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_027",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7354",
@@ -41612,7 +42288,9 @@
     ],
     "correctAnswer": "স্টার",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.731Z"
+    "createdAt": "2026-11-03T05:41:47.731Z",
+    "uddipokGroup": "grp_ch2_032",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9836",
@@ -41692,7 +42370,11 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_027",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৪১ ও ২৪২ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image61.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7355",
@@ -41718,7 +42400,10 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.753Z"
+    "createdAt": "2026-11-03T05:41:47.753Z",
+    "uddipokGroup": "grp_ch2_032",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৩১ ও ১৩২ নং প্রশ্নের উত্তর দাও:\n[সি.বো.'১৭]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9837",
@@ -41800,7 +42485,9 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_028",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7356",
@@ -41826,7 +42513,9 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.780Z"
+    "createdAt": "2026-11-03T05:41:47.780Z",
+    "uddipokGroup": "grp_ch2_033",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9838",
@@ -41915,7 +42604,10 @@
     "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_p2_image64.png\" style=\"max-height: 48px; vertical-align: middle;\">",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_028",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n| A | B | Y |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7357",
@@ -41941,7 +42633,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.797Z"
+    "createdAt": "2026-11-03T05:41:47.797Z",
+    "uddipokGroup": "grp_ch2_033",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মনিমার কলেজটি ৩ তলা। তাদের কম্পিউটার শিক্ষক সিদ্ধান্ত নিয়েছেন বিভিন্ন তলায় অবস্থিত তাদের সকল কম্পিউটার একই নেটওয়ার্কের আওতায় আনবেন। \t[দি.বো.'১৭]\nকলেজটির নেটওয়ার্ক গড়ে উঠতে পারে-\ni. ক্যবল ব্যবহারের মাধ্যমে\nii. স্যাটেলাইট ব্যবহারের মাধ্যমে\niii. রেডিও লিঙ্ক ব্যবহারের মাধ্যমে"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9839",
@@ -42025,7 +42720,9 @@
     "correctAnswer": "P ⊕ Q",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_029",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7358",
@@ -42051,7 +42748,9 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.819Z"
+    "createdAt": "2026-11-03T05:41:47.819Z",
+    "uddipokGroup": "grp_ch2_034",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983a",
@@ -42129,7 +42828,11 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_029",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৪৫ ও ২৪৬ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image66.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7359",
@@ -42155,7 +42858,10 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.830Z"
+    "createdAt": "2026-11-03T05:41:47.830Z",
+    "uddipokGroup": "grp_ch2_034",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রাজিব তার বাবার অফিসে গিয়ে দেখল তার বাবা নিজের টেবিলে বসে কম্পিউটারে প্রিন্ট কমান্ড দিলেন এবং তাঁর থেকে কিছু দূরে অবস্থিত আরেকজন অফিসারও একই সাথে প্রিন্ট কমান্ড দিয়ে একই প্রিন্টার থেকে প্রিন্ট নিলেন। রাজিবের বাবা নিজের কম্পিউটার ব্যবহার করে রাজিবকে তার প্রবাসী ফুফুর সাথে সরাসরি কথা বলিয়ে দিলেন।\n[ঢা.বো.'১৬]\nউদ্দীপকে নেটওয়ার্কের ধরন হচ্ছে-\ni. LAN\tii. MAN\niii. WAN"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983b",
@@ -42232,7 +42938,9 @@
     "correctAnswer": "A̅ + B̅ + C̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_030",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac735a",
@@ -42258,7 +42966,9 @@
     ],
     "correctAnswer": "স্টার",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.840Z"
+    "createdAt": "2026-11-03T05:41:47.840Z",
+    "uddipokGroup": "grp_ch2_035",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983c",
@@ -42342,7 +43052,10 @@
     "correctAnswer": "1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_030",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image67.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735b",
@@ -42368,7 +43081,10 @@
     ],
     "correctAnswer": "টুইস্টেড ক্যবলের পরিবর্তে অপটিক্যাল ফাইবার ব্যবহার করতে হবে",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.846Z"
+    "createdAt": "2026-11-03T05:41:47.846Z",
+    "uddipokGroup": "grp_ch2_035",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৩৭ ও ১৩৮ নং প্রশ্নের উত্তর দাও:"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983d",
@@ -42457,7 +43173,9 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_031",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac735c",
@@ -42483,7 +43201,9 @@
     ],
     "correctAnswer": "হাফ-ডুপ্লেক্স",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.857Z"
+    "createdAt": "2026-11-03T05:41:47.857Z",
+    "uddipokGroup": "grp_ch2_036",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983e",
@@ -42561,7 +43281,10 @@
     "correctAnswer": "A = 1 ও B = 1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_031",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image68.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735d",
@@ -42592,7 +43315,10 @@
     "modelTestNos": [
       "Model Test 99",
       "Live Exam 99"
-    ]
+    ],
+    "uddipokGroup": "grp_ch2_036",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: কোনো কোম্পানির দুইজন নিরাপত্তা কর্মকর্তা নিজেদের মধ্যে যোগাযোগ করেন কিন্তু একই সময়ে তারা কথা বলতে পারেন না।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae983f",
@@ -42679,7 +43405,9 @@
     "correctAnswer": "XOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_032",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac735e",
@@ -42705,7 +43433,9 @@
     ],
     "correctAnswer": "রেডিও ওয়েভ",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.885Z"
+    "createdAt": "2026-11-03T05:41:47.885Z",
+    "uddipokGroup": "grp_ch2_037",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9840",
@@ -42782,7 +43512,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_032",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image69.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735f",
@@ -42808,7 +43541,10 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.903Z"
+    "createdAt": "2026-11-03T05:41:47.903Z",
+    "uddipokGroup": "grp_ch2_037",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মোহনা লক্ষ করল, তাদের এলাকার সবচেয়ে উচুঁ দালানগুলোর ওপর বিভিন্ন মোবাইল কোম্পানির টাওয়ার বসানো আছে। এমনকি খোলা প্রান্তরেও অনেক দূরে দূরে টাওয়ারগুলো বসানো যাদের মাঝখানে কোনো বাধা নেই। একটি দালানের ওপর কিছু যন্ত্রপাতিসহ একটি এন্টিনা আকাশমূখী করে রাখা হয়েছে।\nউদ্দীপকের উচুঁ টাওয়ারগুলো কোন ধরনের মিডিয়া ব্যবহার করে?\n[চ.বো.'১৬]"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9841",
@@ -42916,7 +43652,9 @@
     ],
     "correctAnswer": "রিং",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.920Z"
+    "createdAt": "2026-11-03T05:41:47.920Z",
+    "uddipokGroup": "grp_ch2_038",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9842",
@@ -42993,7 +43731,9 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_033",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7361",
@@ -43019,7 +43759,10 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-03T05:41:47.939Z"
+    "createdAt": "2026-11-03T05:41:47.939Z",
+    "uddipokGroup": "grp_ch2_038",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি. বিশ্বজিত তার অফিসের দশটি কম্পিউটার এমনভাবে যুক্ত করে নেটওয়ার্ক তৈরি করলে যাতে ১ম ও শেষ কম্পিউটার পরস্পরের সাথে যুক্ত থাকে। হঠাৎ একদিন কম্পিউটার নষ্ট হওয়ায় নেটওয়ার্ক বন্ধ হয়ে যায়। তিনি নেটওয়ার্কটির কাঠামো পরিবর্তনের সিদ্ধান্ত নিলেন।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9843",
@@ -43096,7 +43839,11 @@
     "correctAnswer": "(P ⊕ Q ⊕ R)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_033",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৫৩ ও ১৫৪ নং প্রশ্নের উত্তর দাও:\nx এর মান 1 হবে যখন–\ni. P = 1, Q = 1, R = 0\tii. P = 0, Q = 1, R = 1\niii. P = 1, Q = 1, R = 1",
+    "context_image": "/uploads/images/mcq_ch3_p2_image71.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9844",
@@ -43173,7 +43920,9 @@
     "correctAnswer": "A̅B + AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_034",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9845",
@@ -43250,7 +43999,11 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_034",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৫৭ ও ২৫৮ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image72.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9846",
@@ -43327,7 +44080,9 @@
     "correctAnswer": "A̅ + B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_035",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9847",
@@ -43404,7 +44159,11 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_035",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ২৫৯ ও ২৬০ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image73.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9848",
@@ -43481,7 +44240,9 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_036",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9849",
@@ -43568,7 +44329,10 @@
     "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_p2_image74.png\" style=\"max-height: 48px; vertical-align: middle;\">",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_036",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | A | B | X |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984a",
@@ -43645,7 +44409,9 @@
     "correctAnswer": "AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_037",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984b",
@@ -43722,7 +44488,11 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_037",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৬৩ ও ১৬৪ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image76.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984c",
@@ -43800,7 +44570,9 @@
     "correctAnswer": "1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_038",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984d",
@@ -43881,7 +44653,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_038",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image77.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984e",
@@ -43958,7 +44733,9 @@
     "correctAnswer": "AND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_039",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984f",
@@ -44036,7 +44813,11 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_039",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৬৯ ও ১৭০ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image78.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9850",
@@ -44190,7 +44971,9 @@
     "correctAnswer": "অ্যাডার",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_040",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9852",
@@ -44272,7 +45055,10 @@
     "correctAnswer": "কী বোর্ডে",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_040",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: A ও B দুটি বর্তনীর প্রথমটি দুটি সংখ্যা কম্পিউটারে বোধগম্যভাবে উপস্থাপন করে এবং অপরটি সংখ্যা দুটির গুণফল বের করতে সহায়তা করে।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9853",
@@ -44354,7 +45140,9 @@
     "correctAnswer": "OR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_041",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9854",
@@ -44431,7 +45219,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_041",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image83.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9855",
@@ -44511,7 +45302,9 @@
     "correctAnswer": "B(C + A)",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_042",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9856",
@@ -44588,7 +45381,11 @@
     "correctAnswer": "2-কে NOR এবং 3-কে AND করলে",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_042",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৭৮ ও ১৭৯ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image84.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9857",
@@ -44665,7 +45462,9 @@
     "correctAnswer": "X̅Y + XY̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_043",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9858",
@@ -44742,7 +45541,11 @@
     "correctAnswer": "X-NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_043",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৮০ ও ১৮১ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image85.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9859",
@@ -44828,7 +45631,9 @@
     "correctAnswer": "ABC",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_044",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985a",
@@ -44910,7 +45715,10 @@
     "correctAnswer": "OR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_044",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ১৮৪ ও ১৮৫ নং প্রশ্নের উত্তর দাও:"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985b",
@@ -44992,7 +45800,9 @@
     "correctAnswer": "S = M ⊕ N",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_045",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985c",
@@ -45069,7 +45879,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_045",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image89.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985d",
@@ -45146,7 +45959,9 @@
     "correctAnswer": "(A+B+C)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_046",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985e",
@@ -45223,7 +46038,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_046",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image90.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985f",
@@ -45300,7 +46118,9 @@
     "correctAnswer": "X+Y+Z",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_047",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9860",
@@ -45377,7 +46197,10 @@
     "correctAnswer": "P = 1, P' = 1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_047",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image91.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9861",
@@ -45455,7 +46278,9 @@
     "correctAnswer": "হাফ অ্যাডার",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_048",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9862",
@@ -45532,7 +46357,10 @@
     "correctAnswer": "S=A ⨁ B,C=AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_048",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: | Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9863",
@@ -45610,7 +46438,9 @@
     "correctAnswer": "0111",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_049",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9864",
@@ -45698,7 +46528,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_2_049",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image92.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9865",
@@ -45854,7 +46687,9 @@
     "correctAnswer": "A̅+B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_050",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9867",
@@ -45932,7 +46767,11 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_050",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: এবং ৩০০ ও ৩০১ নং প্রশ্নের উত্তর দাও:",
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9868",
@@ -46088,7 +46927,9 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_051",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae986a",
@@ -46254,7 +47095,11 @@
     "correctAnswer": "(A ⨁ B)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_051",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: উদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে—\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরর ক্ষেত্রে",
+    "context_image": "/uploads/images/mcq_ch3_p2_image40.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae986c",
@@ -46332,7 +47177,11 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_2_051",
+    "uddipokOrder": 3,
+    "context_stem": "উদ্দীপক: উদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে—\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরর ক্ষেত্রে",
+    "context_image": "/uploads/images/mcq_ch3_p2_image40.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae986d",
@@ -46696,7 +47545,9 @@
     "modelTestNos": [
       "Model Test 42",
       "Live Exam 42"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3077",
@@ -46748,7 +47599,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.172Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_015",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ডাঃ রাফিয়া মাছ-মাংসের উৎপাদন বৃদ্ধির জন্য প্রাণীর জীন পরিবর্তন নিয়ে গবেষণা করেন। তিনি এক প্রাণীর জীন অন্য প্রাণীর দেহে প্রতিস্থাপন করে সফলতা অর্জন করেন।\nডাঃ রাফিয়ার তৈরি নতুন জীবকোষকে বলা হয় -\n[ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা]"
   },
   {
     "_id": "6af015f629f22f72f1eb3078",
@@ -46799,7 +47653,9 @@
     ],
     "correctAnswer": "বায়োমেট্রিক্স",
     "explanation": "",
-    "createdAt": "2026-11-02T16:02:04.174Z"
+    "createdAt": "2026-11-02T16:02:04.174Z",
+    "uddipokGroup": "grp_ch1_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3079",
@@ -46851,7 +47707,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.178Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_016",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: আহমেদ স্যার শিক্ষার্থীদের নিয়ে আইসিটি ল্যাবের সামনে দাঁড়ানোর সাথে সাথে দরজা খুলে গেল। ভিতরে প্রবেশ করলে তিনি সকল ছাত্রদের বিশেষ ধরনের হেলমেট পরিয়ে দিল। ফলে সকল শিক্ষার্থীরা সাফারি পার্কে ঘুরে বেড়ানোর অনুভূতি পেল।\nআহমেদ স্যার কোন পদ্ধতিতে ল্যাবে প্রবেশ করলেন?\n[নটর ডেম কলেজ, ঢাকা]"
   },
   {
     "_id": "6af015f629f22f72f1eb307a",
@@ -47015,7 +47874,9 @@
     "modelTestNos": [
       "Model Test 44",
       "Live Exam 44"
-    ]
+    ],
+    "uddipokGroup": "grp_ch1_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb307d",
@@ -47067,7 +47928,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.187Z",
-    "__v": 1
+    "__v": 1,
+    "uddipokGroup": "grp_ch1_017",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: আফজাল মিয়া কৃষিকাজ করে জীবিকা নির্বাহ করেন। সম্প্রতি তার এলাকায় বন্যা হওয়ায় তার অনেক ফসল নষ্ট হয়েছে। ভবিষ্যতে যেন এরূপ না হয় এ কারণে সে কৃষি বিভাগ থেকে উন্নত জাতের ধান সংগ্রহ করেছেন যেগুলো আকারে লম্বা হয় এবং বন্যা সহনশীল প্রজাতি।\nনতুন প্রজাতির ধান উদ্ভাবনে কোন প্রযুক্তি ব্যবহৃত হয়েছে?\n[মাইলস্টোন কলেজ, ঢাকা]"
   },
   {
     "_id": "6af015f629f22f72f1eb307e",
@@ -47229,7 +48093,9 @@
     "correctAnswer": "বায়োইনফরমেটিক্স",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.197Z",
-    "liveExamNo": ""
+    "liveExamNo": "",
+    "uddipokGroup": "grp_ch1_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3081",
@@ -47282,7 +48148,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.199Z",
     "__v": 1,
-    "liveExamNo": ""
+    "liveExamNo": "",
+    "uddipokGroup": "grp_ch1_018",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: উচ্চফলনশীল ধান গবেষণায় কৃষিবিজ্ঞানী জনাব আব্দুর রহমান নতুন প্রযুক্তি ব্যবহার করার মাধ্যমে অর্থনীতি উন্নয়ন ও খাদ্য উৎপাদনে স্বয়ংসম্পূর্ণতা অর্জন করার ক্ষেত্রে ভূমিকা রাখেন।"
   },
   {
     "_id": "6af015f629f22f72f1eb3082",
@@ -47334,7 +48203,9 @@
     "correctAnswer": "বায়োমেট্রিক্স",
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.201Z",
-    "liveExamNo": ""
+    "liveExamNo": "",
+    "uddipokGroup": "grp_ch1_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb3083",
@@ -47387,7 +48258,10 @@
     "explanation": "",
     "createdAt": "2026-11-02T16:02:04.203Z",
     "__v": 1,
-    "liveExamNo": ""
+    "liveExamNo": "",
+    "uddipokGroup": "grp_ch1_019",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: নাবিল সাহেবের একটি গাড়ি তৈরির কারখানা আছে। সম্প্রতি তিনি কর্মচারীদের উপস্থিতি নিশ্চিত করার জন্য কারখানাতে একটি বিশেষ ব্যবস্থা চালু করেন। গাড়ি তৈরির বিভিন্ন কাজে তিনি একটি নতুন যন্ত্র স্থাপন করেন।"
   },
   {
     "_id": "6af015f629f22f72f1eb3084",
@@ -48170,7 +49044,9 @@
     "correctAnswer": "56",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.080Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_026",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae988e",
@@ -48227,7 +49103,9 @@
     "correctAnswer": "13579",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.080Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_026",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae988f",
@@ -49637,7 +50515,9 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_027",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98a9",
@@ -49688,7 +50568,10 @@
     "correctAnswer": "b = a + 3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_027",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int a = 2, b;\nb = ++a;\nPrintf(\"%d\", b);\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98aa",
@@ -49739,7 +50622,9 @@
     "correctAnswer": "2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_028",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ab",
@@ -49790,7 +50675,10 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_028",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: int x;\nfor (x = 5; x < =14, x = x + 3)\n{\nif (x = = 11)\nbreak ;\nprint f (\"ICT\");"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ac",
@@ -49849,7 +50737,9 @@
     "correctAnswer": "int i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.082Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_029",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ad",
@@ -49906,7 +50796,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.082Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_029",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #Enclude<stdio.h>\nvoid main ( )\n{\nint i;\nfor (i = 1; i < = 5, i + +)\n{\nprint f (\"%d\", i);\n}\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ae",
@@ -50010,7 +50903,9 @@
     "correctAnswer": "চতুর্থ প্রজন্মের ভাষা",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_030",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30b5",
@@ -50036,7 +50931,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_030",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মীম একটি কম্পিউটার প্রোগ্রাম SQL ব্যবহার করে ইংরেজিতে ডেভেলোপ করল যা মানুষ সহজে বুঝতে পারে এবং তা কোনো কম্পিউটারের উপর নির্ভরশীল নয়।"
   },
   {
     "_id": "6af015f629f22f72f1eb30b6",
@@ -50062,7 +50960,9 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_031",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30b7",
@@ -50088,7 +50988,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_031",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: {\nchar name [ ? ];\nint K, length;\nscanf (\"% S\", name);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30b8",
@@ -50218,7 +51121,9 @@
     "correctAnswer": "36",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_032",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30bd",
@@ -50244,7 +51149,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_032",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include < stdio.h>\nint main ( )\n{\nint sum = 0;\nint i = 1;\nwhile (i < = 8) {\nsum = sum + i;\ni++\n}\nprint f (\"%d\", sum);\nreturn 0;\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30be",
@@ -50270,7 +51178,9 @@
     "correctAnswer": "১১",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_033",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30bf",
@@ -50296,7 +51206,10 @@
     "correctAnswer": "p = 1, p = p + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_033",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<studio.h>\nint main ( )\n{\nint p;\nfor (p = 0; p<= 10; p++)\n{\nprintf (\"\\n DHAKA\");\n}\nreturn 0;\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30c0",
@@ -50322,7 +51235,9 @@
     "correctAnswer": "15",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_034",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30c1",
@@ -50348,7 +51263,10 @@
     "correctAnswer": "s = s + i * i;",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_034",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain( )\n{\nint n, i, s;\nscanf(\"%d\", &n);\ns = 0;\nfor(i=1; i=<n; i=i+1)\ns = s+i\nprintf(\"%d\", s);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30c2",
@@ -50374,7 +51292,9 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_035",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30c3",
@@ -50400,7 +51320,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_035",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include < stdio.h>\nmain ( )\n{\nint a, b,\nb = 50;\na = b% 25;\nprintf (\"%d\", a);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30c4",
@@ -50452,7 +51375,9 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_036",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30c6",
@@ -50478,7 +51403,10 @@
     "correctAnswer": "b = a  + 5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_036",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);"
   },
   {
     "_id": "6af015f629f22f72f1eb30c7",
@@ -50504,7 +51432,9 @@
     "correctAnswer": "২১",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_037",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30c8",
@@ -50530,7 +51460,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_037",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain ( ){\nint i, s = 0;\nfor (i = 1; i < = 6; i++)\n{\ns = s + i;\n}\nprintf (\"%d\", s);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30c9",
@@ -50582,7 +51515,9 @@
     "correctAnswer": "২",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_038",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30cb",
@@ -50608,7 +51543,10 @@
     "correctAnswer": "printf(\"%d, & m);",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_038",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain ( )\n{\nint m\nprintf(\"Enter your marks\");\nscanf(\"%d\", & m);\nprintf(\"%d\", & m);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30cc",
@@ -50634,7 +51572,9 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_039",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30cd",
@@ -50660,7 +51600,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_039",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: for (c = 2; c < = 10; c = c + 2)\n(printf(\"ICT\");\nif (c = = 6)\nbreak; }"
   },
   {
     "_id": "6af015f629f22f72f1eb30ce",
@@ -50686,7 +51629,9 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_040",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30cf",
@@ -50712,7 +51657,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_040",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: for (i = 1; i < = 10; i = i + 2)\n{\nprintf(\"ICT\");\nif (i = = 7)\nbreak;\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30d0",
@@ -50738,7 +51686,9 @@
     "correctAnswer": "10",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_041",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30d1",
@@ -50764,7 +51714,10 @@
     "correctAnswer": "a = 2, a = a + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_041",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include <stdio.h>\nmain ( )\n{\nint a, s = 0;\nfor (a = 1; a < 5;a ++)\ns = s + a;\nprintf(\"%d\", s).\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30d2",
@@ -50790,7 +51743,9 @@
     "correctAnswer": "ভেরিয়েবল",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_042",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30d3",
@@ -50816,7 +51771,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_042",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: #include<stdio.h>\nmain ()\n{\nfloat r’\nprintf(\"Enter your GPA\") ;\nscanf(\"%d\", & r);\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30d4",
@@ -50842,7 +51800,9 @@
     "correctAnswer": "আউটপুট ফাংশনে ভুল চলক ঘোষণা করা",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_043",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30d5",
@@ -50868,7 +51828,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_043",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: জেরি সি ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর দুটি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।"
   },
   {
     "_id": "6af015f629f22f72f1eb30d6",
@@ -50894,7 +51857,9 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_044",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30d7",
@@ -50920,7 +51885,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_044",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\n# include <conio.h>\nmain ( )\nint a, b, c;\nprintf(“Enter Value : “);\nscan f (“,%d%d”, &a, &b, &c);\nc = a + b;\nprintf(“\\nc = %d”, c);\ngetch ( );\nউদ্দীপকে প্রাপ্ত আউটপুটে–\ni. c এর মান প্রদর্শন করবে\nii. যোগফল প্রদর্শন করবে\niii. a ও b এর মান প্রদর্শন করবে"
   },
   {
     "_id": "6af015f629f22f72f1eb30d8",
@@ -50946,7 +51914,9 @@
     "correctAnswer": "Primary",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_045",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30d9",
@@ -50972,7 +51942,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_045",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: main ( )\n{\nint n’\nscanf(\"%d\", &n);\nprintf (\"%d\", sqrt (n)),\n}"
   },
   {
     "_id": "6af015f629f22f72f1eb30da",
@@ -51024,7 +51997,9 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_046",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30dc",
@@ -51050,7 +52025,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_046",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);"
   },
   {
     "_id": "6af015f629f22f72f1eb30dd",
@@ -51076,7 +52054,9 @@
     "correctAnswer": "55",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_047",
+    "uddipokOrder": 1
   },
   {
     "_id": "6af015f629f22f72f1eb30de",
@@ -51102,7 +52082,10 @@
     "correctAnswer": "s = s + i*i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_047",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: # include <stdio.h>\n# include <conio.h>\nvoid main()\n{\nint n, i, s;\nscanf(\"%d\", & n);\ns = o\nfor (i = 1; i < = n; i ++)\ns = s + i;\nprintf (\"%d\", s);\ngetch ( );"
   },
   {
     "_id": "6af015f629f22f72f1eb30df",

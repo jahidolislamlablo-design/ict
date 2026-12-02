@@ -179,7 +179,7 @@ async function loadCollegeMCQQuestions() {
         let html = '';
         questions.forEach((q, idx) => {
             html += (typeof renderModernMCQCardHTML === 'function') 
-                ? renderModernMCQCardHTML(q, idx, { mode: 'study' }) 
+                ? renderModernMCQCardHTML(q, idx, { mode: 'study', hideDuplicateContext: Boolean(idx > 0 && q.uddipokGroup && questions[idx - 1].uddipokGroup === q.uddipokGroup) }) 
                 : renderMCQCardHTML(q, idx);
         });
         let readCount = 0;

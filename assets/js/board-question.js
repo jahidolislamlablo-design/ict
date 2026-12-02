@@ -183,8 +183,10 @@ async function loadBoardMCQQuestions() {
 
         let html = '';
         questions.forEach((q, idx) => {
+            const prevQ = idx > 0 ? questions[idx - 1] : null;
+            const hideDupCtx = Boolean(prevQ && q.uddipokGroup && prevQ.uddipokGroup === q.uddipokGroup);
             html += (typeof renderModernMCQCardHTML === 'function') 
-                ? renderModernMCQCardHTML(q, idx, { mode: 'study' }) 
+                ? renderModernMCQCardHTML(q, idx, { mode: 'study', hideDuplicateContext: hideDupCtx }) 
                 : renderMCQCardHTML(q, idx);
         });
         let readCount = 0;
