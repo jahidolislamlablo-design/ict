@@ -2158,7 +2158,7 @@ const ApiService = {
 
         const allMcqs = await fetchStaticJson('mcqs.json');
         if (allMcqs.length > 0) {
-            return allMcqs.map(mapBackendMcqToFrontend);
+            return ensureUddipokGroupsAdjacent(allMcqs).map(mapBackendMcqToFrontend);
         }
         return MOCK_DATA.questions;
     },

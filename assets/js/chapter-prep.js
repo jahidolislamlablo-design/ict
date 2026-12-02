@@ -82,7 +82,9 @@ async function loadDesktopChapterMCQs() {
 
         let html = '';
         questions.forEach((q, idx) => {
-            html += renderMCQCardHTML(q, idx);
+            const prevQ = idx > 0 ? questions[idx - 1] : null;
+            const hideDupCtx = Boolean(prevQ && q.uddipokGroup && prevQ.uddipokGroup === q.uddipokGroup);
+            html += renderMCQCardHTML(q, idx, { mode: 'study', hideDuplicateContext: hideDupCtx });
         });
         let readCount = 0;
         questions.forEach((q, idx) => { const qId = q.id ? String(q.id) : generateMCQUniqueId(q, idx); if (typeof isQuestionRead === 'function' && isQuestionRead(qId)) readCount++; });
