@@ -84,7 +84,7 @@
     "image": "",
     "options": [
       "২",
-      ") ৩",
+      "৩",
       "৪",
       "৫"
     ],
@@ -332,7 +332,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "নিচের উদ্দীপকটির আলোকে ১২ ও ১৩ নং প্রশ্নের উত্তর দাও:\n৩.   উদ্দীপকের লজিক গেইট আউটপুটে ১ পেতে হলে ইনপুট দিতে হবে—\nর. অ = ০, ই = ০, ঈ = ০\nরর. অ = ০, ই = ১, ঈ = ১\nররর. অ = ১, ই = ০, ঈ = ১\nনিচের কোনটি সঠিক?",
+    "question": "নিচের উদ্দীপকটির আলোকে প্রশ্নের উত্তর দাও:\nউদ্দীপকের লজিক গেইট আউটপুটে ১ পেতে হলে ইনপুট দিতে হবে—\ni. A = 0, B = 0, C = 0\nii. A = 0, B = 1, C = 1\niii. A = 1, B = 0, C = 1\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image3.png",
     "options": [
       "i ও ii",
@@ -1448,7 +1448,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের সত্যক সারণি কোন গেটকে প্রতিনিধিত্ব করে?\n| ইনপুট | আউটপুট |\n| :---: | :---: |\n| ঢণ | ত |\n| ০০ | ০ |\n| ০১ | ১ |\n| ১০ | ১ |\n| ১১ | ০ |",
+    "question": "নিচের সত্যক সারণি কোন গেটকে প্রতিনিধিত্ব করে?\n| ইনপুট | আউটপুট |\n| :---: | :---: |\n| XY | Z |\n| 00 | 0 |\n| 01 | 1 |\n| 10 | 1 |\n| 11 | 0 |",
     "image": "",
     "options": [
       "AND",
@@ -2751,7 +2751,7 @@
       "AB",
       "(AB)̅",
       "1",
-      "0<img src=\"/uploads/images/mcq_ch3_p2_image5.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "0"
     ],
     "correctAnswer": "AB",
     "explanation": "",
@@ -2961,7 +2961,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "লজিক বর্তনীতে আউটপুট Y=?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image5.png",
     "options": [
       "AB",
       "(AB)̅",
@@ -3169,7 +3169,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "কোন ডিডিজটাল সার্কিটের ইনপুট এবং আউটপুট সংখ্যা সমান?",
+    "question": "কোন ডিজিটাল সার্কিটের ইনপুট এবং আউটপুট সংখ্যা সমান?",
     "image": "",
     "options": [
       "হাফ অ্যাডার",
@@ -3785,7 +3785,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বুলিয়ান এলজেবরা ও ডিজিটাল ডিভাইস\nA+AC= কত?",
+    "question": "A+AC= কত?",
     "image": "",
     "options": [
       "(A+C)",
@@ -7547,7 +7547,7 @@
       "OR",
       "NOT",
       "NOR",
-      "NAND<img src=\"/uploads/images/mcq_ch3_p2_image8.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "NAND"
     ],
     "correctAnswer": "NOT",
     "explanation": "",
@@ -7751,7 +7751,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উপরিউক্ত যুক্তি বর্তনীটি কোন গেট নির্দেশ করে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image8.png",
     "options": [
       "অ্যান্ড",
       "অর",
@@ -8160,43 +8160,12 @@
       "1",
       "0",
       "01",
-      "10<img src=\"/uploads/images/mcq_ch3_p2_image9.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "10"
     ],
     "correctAnswer": "1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
-  },
-  {
-    "_id": "6aef4900541019a0004afc3d",
-    "serialNo": 39,
-    "categoryTypes": [
-      "Chapter Practice"
-    ],
-    "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
-    "collegeName": "",
-    "boardName": "",
-    "examYear": "2025",
-    "testPaperName": "",
-    "modelTestNo": "",
-    "question": "তথ্য ও উপাত্ত সংরক্ষণের সাথে জড়িত\ni. অ্যাডা\niii. ফ্লিপফ্লপ\niii. রেজিস্টার\nনিচের কোনটি সঠিক?",
-    "image": "",
-    "options": [
-      "i ও ii",
-      "i ও iii",
-      "ii ও iii",
-      "i, ii ও iii"
-    ],
-    "correctAnswer": "ii ও iii",
-    "explanation": "",
-    "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0,
-    "liveExamNo": "",
-    "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
   },
   {
     "_id": "6aeb32daf84660475440e070",
@@ -8402,8 +8371,8 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "গেইটটি নিচের কোন গেইটটিকে নির্দেশ করে?\t[",
-    "image": "",
+    "question": "উদ্দীপকের গেইটটি নিচের কোন গেইটটিকে নির্দেশ করে?",
+    "image": "/uploads/images/mcq_ch3_p2_image9.png",
     "options": [
       "OR",
       "AND",
@@ -8793,7 +8762,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ইনপুট বিশিষ্ট OR গেইটের ক্ষেত্রে নিম্নের কোনটি সত্য?",
+    "question": "4 ইনপুট বিশিষ্ট OR গেইটের ক্ষেত্রে নিম্নের কোনটি সত্য?",
     "image": "",
     "options": [
       "1+1+0+0=00",
@@ -8998,7 +8967,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F=(A+B)+C সমীকরণটি কোন গেইট নির্দেম করে?",
+    "question": "F=(A+B)+C সমীকরণটি কোন গেইট নির্দেশ করে?",
     "image": "",
     "options": [
       "AND",
@@ -9414,7 +9383,7 @@
       "AND, OR, NOR",
       "OR, AND, XOR",
       "AND, OR, NOT",
-      "AND, XNOR, OR<img src=\"/uploads/images/mcq_ch3_p2_image10.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "AND, XNOR, OR"
     ],
     "correctAnswer": "AND, OR, NOT",
     "explanation": "",
@@ -9627,7 +9596,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উপরিউক্ত লজিক সার্কিটে AND গেইটের পরিবর্তে কোনটি ব্যবহার করলে আউটপুট A̅+B হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image10.png",
     "options": [
       "NAND",
       "NOR",
@@ -10658,7 +10627,7 @@
       "OR",
       "AND",
       "X-OR",
-      "X-NOR<img src=\"/uploads/images/mcq_ch3_p2_image13.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "X-NOR"
     ],
     "correctAnswer": "OR",
     "explanation": "",
@@ -10853,14 +10822,14 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উপরোক্ত যুক্তি বর্তনীটি কোন গেট নির্দেশ করে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image13.png",
     "options": [
       "NOT",
       "AND",
       "OR",
-      "NOR<img src=\"/uploads/images/mcq_ch3_p2_image14.png\" style=\"max-height: 48px; vertical-align: middle;\">"
+      "NOR"
     ],
-    "correctAnswer": "NOR<img src=\"/uploads/images/mcq_ch3_p2_image14.png\" style=\"max-height: 48px; vertical-align: middle;\">",
+    "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -11056,7 +11025,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উপরের লজিক সার্কিটটির আউটপুট হবে-",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image14.png",
     "options": [
       "A+B",
       "(A+B)̅",
@@ -11650,7 +11619,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "এর C ভাষায় এক্সপ্রেশন কোনটি?",
+    "question": "5x²+3x+4 এর C ভাষায় এক্সপ্রেশন কোনটি?",
     "image": "",
     "options": [
       "5*x2 + 3*x + 4",
@@ -11882,7 +11851,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 99",
-    "question": "X-NOR গইেটকে NOT গইেটের মধ্যে দিয়ে প্রবাহিত করলে-",
+    "question": "X-NOR গেইটকে NOT গেইটের মধ্যে দিয়ে প্রবাহিত করলে-",
     "image": "",
     "options": [
       "NAND",
@@ -17020,15 +16989,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 99",
-    "question": "bit counter গণনা করতে পারে-",
+    "question": "3 bit counter গণনা করতে পারে-",
     "image": "",
     "options": [
-      "001-110 পযর্ন্ত",
-      "000-100 পযর্ন্ত",
-      "001-111 পযর্ন্ত",
-      "000-111 পযর্ন্ত"
+      "001-110 পর্যন্ত",
+      "000-100 পর্যন্ত",
+      "001-111 পর্যন্ত",
+      "000-111 পর্যন্ত"
     ],
-    "correctAnswer": "000-111 পযর্ন্ত",
+    "correctAnswer": "000-111 পর্যন্ত",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -17227,7 +17196,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "গণনা করতে একটি কাউন্টারের কয়টি ফ্লিপ-ফ্লপের ব্যবহার করতে হবে?",
+    "question": "16 গণনা করতে একটি কাউন্টারের কয়টি ফ্লিপ-ফ্লপের ব্যবহার করতে হবে?",
     "image": "",
     "options": [
       "৩",
@@ -17656,12 +17625,12 @@
     "question": "n বিটের একটি কাউন্টার গণনা করতে পারে-",
     "image": "",
     "options": [
-      "0–(na-1) পযর্ন্ত",
-      "(2ⁿ-1)–0 পযর্ন্ত",
-      "0–n পযর্ন্ত",
-      "n–0 পযর্ন্ত"
+      "0–(nᵃ-1) পর্যন্ত",
+      "(2ⁿ-1)–0 পর্যন্ত",
+      "0–n পর্যন্ত",
+      "n–0 পর্যন্ত"
     ],
-    "correctAnswer": "(2ⁿ-1)–0 পযর্ন্ত",
+    "correctAnswer": "(2ⁿ-1)–0 পর্যন্ত",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0
@@ -18065,7 +18034,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বহুপদী সমাপ্তিসূচক বহুনির্বাচনি প্রশ্ন ও উত্তর\n৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তভুর্ক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
+    "question": "৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তর্ভুক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -18907,7 +18876,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "BCD কোড ব্যবহৃত হয় যে কাজে-\ni. জটিল হিসাব-নিকাশে\nii. কম্পিউটারের BIOS এর তারিখ সংরক্ষণে\niii. বিভিন্ন ইলেকট্রনিক ডিসপ্লে বোর্ডে নম্নর প্রদর্শনে\nনিচের কোনটি সঠিক?",
+    "question": "BCD কোড ব্যবহৃত হয় যে কাজে-\ni. জটিল হিসাব-নিকাশে\nii. কম্পিউটারের BIOS এর তারিখ সংরক্ষণে\niii. বিভিন্ন ইলেকট্রনিক ডিসপ্লে বোর্ডে নম্বর প্রদর্শনে\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -20142,7 +20111,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 45",
-    "question": "য় শুদ্ধ চলক হতে পারে-\ni. MyName\nii. My-Name\niii. My$Name\nনিচের কোনটি সঠিক?",
+    "question": "সি প্রোগ্রামিং ভাষায় শুদ্ধ চলক হতে পারে-\ni. MyName\nii. My-Name\niii. My$Name\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -20582,7 +20551,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "টি সংখ্যাকে নির্দিষ্ট করতে পারে-\ni. ASCII CODE\nii. EBCDIC CODE\niii. UNICODE\nনিচের কোনটি সঠিক?",
+    "question": "256 টি সংখ্যাকে নির্দিষ্ট করতে পারে-\ni. ASCII CODE\nii. EBCDIC CODE\niii. UNICODE\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -20776,7 +20745,10 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_100",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৯৪ ও ৯৫ নং প্রশ্নের উত্তর দাও:\nmain()\n{\nfloat n;\nscanf (“%f”,&n);\nprintf(“%f”,sqrt(n));\ngetch();\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c965",
@@ -20985,9 +20957,9 @@
     "createdAt": "2026-11-08T06:25:58.071Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৯৪ ও ৯৫ নং প্রশ্নের উত্তর দাও:\nmain()\n{\nfloat n;\nscanf (“%f”,&n);\nprintf(“%f”,sqrt(n));\ngetch();\n}",
+    "uddipokGroup": "grp_ch5_100",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c966",
@@ -21195,7 +21167,7 @@
   },
   {
     "_id": "6aef62db441e8a8634d0c967",
-    "serialNo": 289,
+    "serialNo": 102,
     "categoryTypes": [
       "Chapter Practice"
     ],
@@ -21397,11 +21369,14 @@
     "correctAnswer": "অ্যাসাইনমেন্ট অপারেটর",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_103",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:\nmain()\n{int a = 5, b = 4;\na + = b;\nprintf(“%d”, sqrt(a));}"
   },
   {
     "_id": "6aef62db441e8a8634d0c968",
-    "serialNo": 290,
+    "serialNo": 103,
     "categoryTypes": [
       "Chapter Practice"
     ],
@@ -21423,7 +21398,10 @@
     "correctAnswer": "A=1,B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_103",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image21.png"
   },
   {
     "_id": "6aef4900541019a0004afc7d",
@@ -21605,9 +21583,9 @@
       "Live Exam 45"
     ],
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:\nmain()\n{int a = 5, b = 4;\na + = b;\nprintf(“%d”, sqrt(a));}",
+    "uddipokGroup": "grp_ch5_103",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c969",
@@ -21623,7 +21601,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "S ফাংশনটি বাস্তবায়ন করতে গেইট লাগবে-\ni. অর\nii. অ্যান্ড\niii. এক্স-অর\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image21.png",
     "options": [
       "i ও ii",
       "ii ও iii",
@@ -21634,10 +21612,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image21.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_103",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afc7e",
@@ -21794,7 +21772,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং ৯৯ ও ১০০ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main ()\n{\tfloat a, b, sum;\nscanf (“%f%f”, &a, &b);\nsum = a + b;\nprintf(“sum=%f”, sum);\nreturn 0;\n}\nভ্যারিয়েবলগুলো মেমোরিতে মোট কত বিট স্থান দখল করবে?",
+    "question": "নিচের উদ্দীপকটি পড় এবং ৯৯ ও ১০০ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main ()\n{ float a, b, sum;\nscanf (“%f%f”, &a, &b);\nsum = a + b;\nprintf(“sum=%f”, sum);\nreturn 0;\n}\nভ্যারিয়েবলগুলো মেমোরিতে মোট কত বিট স্থান দখল করবে?",
     "image": "",
     "options": [
       "৯৬",
@@ -21805,7 +21783,10 @@
     "correctAnswer": "৩২",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_105",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৯৯ ও ১০০ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main ()\n{ float a, b, sum;\nscanf (“%f%f”, &a, &b);\nsum = a + b;\nprintf(“sum=%f”, sum);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96a",
@@ -21831,7 +21812,10 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_105",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image22.png"
   },
   {
     "_id": "6aef4900541019a0004afc7f",
@@ -22003,7 +21987,10 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_105",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৯৯ ও ১০০ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main ()\n{ float a, b, sum;\nscanf (“%f%f”, &a, &b);\nsum = a + b;\nprintf(“sum=%f”, sum);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96b",
@@ -22019,7 +22006,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের বর্তনীটির আউটপুট Y=1 পেতে ইনপুটের মান কত দিতে হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image22.png",
     "options": [
       "A=0 ও B=0",
       "A=0 ও B=1",
@@ -22029,7 +22016,10 @@
     "correctAnswer": "A=1 ও B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_105",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image22.png"
   },
   {
     "_id": "6aef4900541019a0004afc80",
@@ -22203,7 +22193,10 @@
     "correctAnswer": "21",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_107",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের তথ্যের আলোকে ১০১ ও ১০২ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ( ){\nint i, s = 0\nfor (i=1; i<=6; i ++)\n{\ns=s+i;\n}\nPrintf(“%d”,S);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96c",
@@ -22229,7 +22222,10 @@
     "correctAnswer": "A̅+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_107",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image23.png"
   },
   {
     "_id": "6aef4900541019a0004afc81",
@@ -22401,7 +22397,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.071Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_107",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের তথ্যের আলোকে ১০১ ও ১০২ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ( ){\nint i, s = 0\nfor (i=1; i<=6; i ++)\n{\ns=s+i;\n}\nPrintf(“%d”,S);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96d",
@@ -22417,7 +22416,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "চিত্রের Y মান 0 পেতে হলে A ও B এর মান হবে-",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image23.png",
     "options": [
       "A=0,B=0",
       "A=0,B=1",
@@ -22427,7 +22426,10 @@
     "correctAnswer": "A=1,B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_107",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image23.png"
   },
   {
     "_id": "6aef4900541019a0004afc82",
@@ -22604,7 +22606,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_109",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১০৩ ও ১০৪ নং প্রশ্নের উত্তর দাও:\nint main()\n{\nfloat x;\nprintf(“Enter the number.”);\nscanf(“%d”,&x);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96e",
@@ -22797,7 +22802,10 @@
     "correctAnswer": "%f",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_109",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে ১০৩ ও ১০৪ নং প্রশ্নের উত্তর দাও:\nint main()\n{\nfloat x;\nprintf(“Enter the number.”);\nscanf(“%d”,&x);\nreturn 0;\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c96f",
@@ -22823,7 +22831,10 @@
     "correctAnswer": "A+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_110",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image24.png"
   },
   {
     "_id": "6aef4900541019a0004afc84",
@@ -22993,7 +23004,10 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_111",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের প্রোগ্রামটি দেখে ১০৫ ও ১০৬ নং প্রশ্নের উত্তর দাও:\nmain( )\n{ int a = 1;\ndo {\nif (a = = 6 || a = =9)\ncontinue;\nprintf (“%f”, a);\na = a + 2;\n}while (a < – 10)}"
   },
   {
     "_id": "6aef62db441e8a8634d0c970",
@@ -23009,7 +23023,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে X-OR গেটের স্থলে কোন গেট ব্যবহার করলে আউটপুট 1 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image24.png",
     "options": [
       "NAND",
       "X-NOR",
@@ -23019,7 +23033,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_110",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image24.png"
   },
   {
     "_id": "6aef4900541019a0004afc85",
@@ -23175,7 +23192,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "সংশোষিত প্রোগ্রামটির আউটপুট কোনটি?",
+    "question": "সংশোধিত প্রোগ্রামটির আউটপুট কোনটি?",
     "image": "",
     "options": [
       "1, 3, 7",
@@ -23186,7 +23203,10 @@
     "correctAnswer": "1, 3, 7",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_111",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের প্রোগ্রামটি দেখে ১০৫ ও ১০৬ নং প্রশ্নের উত্তর দাও:\nmain( )\n{ int a = 1;\ndo {\nif (a = = 6 || a = =9)\ncontinue;\nprintf (“%f”, a);\na = a + 2;\n}while (a < – 10)}"
   },
   {
     "_id": "6aef62db441e8a8634d0c971",
@@ -23212,7 +23232,10 @@
     "correctAnswer": "(A ⨁ B)C",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_112",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image25.png"
   },
   {
     "_id": "6aef4900541019a0004afc86",
@@ -23391,7 +23414,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_113",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১০৭ ও ১০৮ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nvoid main ( )\n{\nint x, a = 18, b = 15;\nx = (a>b)? a : b;\nprintf “%d”, x);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c972",
@@ -23407,7 +23433,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের গেইটটিতে ব্যবহার করা হয়েছে-\ni. AND Gate\nii. OR Gate\niii. NOT Gate\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image25.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -23418,10 +23444,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image25.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_112",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afc87",
@@ -23597,9 +23623,9 @@
     "createdAt": "2026-11-08T06:25:58.072Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপকটি পড়ে ১০৭ ও ১০৮ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nvoid main ( )\n{\nint x, a = 18, b = 15;\nx = (a>b)? a : b;\nprintf “%d”, x);\n}",
+    "uddipokGroup": "grp_ch5_113",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c973",
@@ -23796,11 +23822,14 @@
     "correctAnswer": "রেজিস্টার",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_115",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১০৯ ও ১১০ নং প্রশ্নের উত্তর দাও:\nmain( )\n{\nint n;\nscanf(“%d”, &n);\nprintf(“%d”, abs(n));\ngetch ( );\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c974",
-    "serialNo": 291,
+    "serialNo": 115,
     "categoryTypes": [
       "Chapter Practice"
     ],
@@ -23811,7 +23840,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | C | S |\n| ০ | ০ | ০ | ০ |\n| ০ | ১ | ১ | ০ |\n| ১ | ০ | ১ | ০ |\n| ১ | ১ | ০ | ১ |\nসত্যক সারণিটি কোন লজিক সার্কিটকে নির্দেশ করে?",
+    "question": "নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| ০ | ০ | ০ | ০ |\n| ০ | ১ | ১ | ০ |\n| ১ | ০ | ১ | ০ |\n| ১ | ১ | ০ | ১ |\nসত্যক সারণিটি কোন লজিক সার্কিটকে নির্দেশ করে?",
     "image": "",
     "options": [
       "ন্যান্ড গেইট",
@@ -23827,7 +23856,10 @@
     "modelTestNos": [
       "Model Test 51",
       "Live Exam 51"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_115",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| ০ | ০ | ০ | ০ |\n| ০ | ১ | ১ | ০ |\n| ১ | ০ | ১ | ০ |\n| ১ | ১ | ০ | ১ |"
   },
   {
     "_id": "6aef4900541019a0004afc89",
@@ -24014,9 +24046,9 @@
     "createdAt": "2026-11-08T06:25:58.072Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপকটি পড়ে ১০৯ ও ১১০ নং প্রশ্নের উত্তর দাও:\nmain( )\n{\nint n;\nscanf(“%d”, &n);\nprintf(“%d”, abs(n));\ngetch ( );\n}",
+    "uddipokGroup": "grp_ch5_115",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c975",
@@ -24042,7 +24074,10 @@
     "correctAnswer": "S=A ⨁ B,C=AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_115",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| ০ | ০ | ০ | ০ |\n| ০ | ১ | ১ | ০ |\n| ১ | ০ | ১ | ০ |\n| ১ | ১ | ০ | ১ |"
   },
   {
     "_id": "6aef4900541019a0004afc8a",
@@ -24206,7 +24241,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকে ব্যবহৃত  হলে প্রোগ্রামের আউটপুট কী হবে?",
+    "question": "উদ্দীপকে ব্যবহৃত n = -5 হলে প্রোগ্রামের আউটপুট কী হবে?",
     "image": "",
     "options": [
       "–5",
@@ -24217,7 +24252,10 @@
     "correctAnswer": "5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_115",
+    "uddipokOrder": 3,
+    "context_stem": "উদ্দীপকটি পড়ে ১০৯ ও ১১০ নং প্রশ্নের উত্তর দাও:\nmain( )\n{\nint n;\nscanf(“%d”, &n);\nprintf(“%d”, abs(n));\ngetch ( );\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c976",
@@ -24243,7 +24281,10 @@
     "correctAnswer": "(((ABC)̅) .(B⨁C)+A) ⨁ (A+(B⨁C))̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_117",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image26.png"
   },
   {
     "_id": "6aef4900541019a0004afc8b",
@@ -24424,7 +24465,11 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_118",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch5_image8.png",
+    "context_stem": "নিচের ফ্লোচার্ট থেকে ১১২ ও ১১৩ নং প্রশ্নের উত্তর দাও:"
   },
   {
     "_id": "6aef62db441e8a8634d0c977",
@@ -24634,7 +24679,11 @@
     "correctAnswer": "10",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_118",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch5_image8.png",
+    "context_stem": "নিচের ফ্লোচার্ট থেকে ১১২ ও ১১৩ নং প্রশ্নের উত্তর দাও:"
   },
   {
     "_id": "6aef62db441e8a8634d0c978",
@@ -24650,7 +24699,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "চিত্রের ১নং অংশে NOR gate বসালে কি পরিবর্তন আসবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image26.png",
     "options": [
       "((((A+B+C)̅) .(B⨁C)+A)) ⨁ (A+B⨁C)))̅",
       "((A⨁B⨁C).(A⨁(B⨁C)̅) ⨁ ((A+B+C)̅))",
@@ -24660,7 +24709,10 @@
     "correctAnswer": "((((A+B+C)̅) .(B⨁C)+A) ⨁ (A+(B⨁C)))̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_117",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image26.png"
   },
   {
     "_id": "6aef4900541019a0004afc8d",
@@ -24830,7 +24882,10 @@
     "correctAnswer": "i = 2 ও j = 1",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_120",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১১৪ ও ১১৫ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main0\n{\nint j;\nint i = 1;\nj=i++;\nprint(“i=%d”, i,j);\nreturn 0;}"
   },
   {
     "_id": "6aef62db441e8a8634d0c979",
@@ -24857,10 +24912,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image27.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_120",
+    "uddipokOrder": 1
   },
   {
     "_id": "6aef4900541019a0004afc8e",
@@ -25032,7 +25087,10 @@
     "correctAnswer": "j = ++i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.072Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_120",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে ১১৪ ও ১১৫ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nint main0\n{\nint j;\nint i = 1;\nj=i++;\nprint(“i=%d”, i,j);\nreturn 0;}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97a",
@@ -25048,7 +25106,7 @@
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
     "question": "A ইনপুটের সাথে সংযুক্ত NOT Gate টি বাদ দিলে সরলীকৃত সমীকরণ হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image27.png",
     "options": [
       "X=(A⨁B)̅",
       "X=A⨁B",
@@ -25063,7 +25121,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_120",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image27.png"
   },
   {
     "_id": "6aef4900541019a0004afc8f",
@@ -25230,11 +25291,14 @@
     "correctAnswer": "4",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_122",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে ১১৬ ও ১১৭ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ()\n{\nfloat n;\nprintf (“Give input”)\nscanf (“%d”, %n)\nprintf (“%f”, n);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97b",
-    "serialNo": 292,
+    "serialNo": 122,
     "categoryTypes": [
       "Chapter Practice"
     ],
@@ -25433,7 +25497,10 @@
     "correctAnswer": "scanf (“%d”, &n)",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_122",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে ১১৬ ও ১১৭ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ()\n{\nfloat n;\nprintf (“Give input”)\nscanf (“%d”, %n)\nprintf (“%f”, n);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97c",
@@ -25626,7 +25693,10 @@
     "correctAnswer": "চলক",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_124",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১১৮ ও ১১৯ নং প্রশ্নের উত্তর দাও:\nmain ( )\n{\nfloat a;\nprintf(“Enter three Integers”);\nscanf (“%d”, &a);"
   },
   {
     "_id": "6aef62db441e8a8634d0c97d",
@@ -25641,7 +25711,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "মৌলিক গেইট\nনিচের সার্কিটটির ক্ষেত্রে কখন আলো জ্বলবে না?",
+    "question": "নিচের সার্কিটটির ক্ষেত্রে কখন আলো জ্বলবে না?",
     "image": "/uploads/images/mcq_ch3_p2_image28.png",
     "options": [
       "A=0, B=0",
@@ -25829,9 +25899,9 @@
     "createdAt": "2026-11-08T06:25:58.073Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপকটি পড়ে ১১৮ ও ১১৯ নং প্রশ্নের উত্তর দাও:\nmain ( )\n{\nfloat a;\nprintf(“Enter three Integers”);\nscanf (“%d”, &a);",
+    "uddipokGroup": "grp_ch5_124",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c97e",
@@ -25857,7 +25927,10 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_125",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image29.png"
   },
   {
     "_id": "6aef4900541019a0004afc93",
@@ -26013,7 +26086,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( ) {\nint i;\nfor (i = 1; i < = 6; i = i + 1)\n{\nif(i = = 4)\nContinue;\nprint f (“HTML”);\n}\n}\nউদ্দীপকের প্রোগ্রামটিতে “HTML” কতকবার প্রদর্শিত হবে?",
+    "question": "নিচের উদ্দীপকটি পড় এবং ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( ) {\nint i;\nfor (i = 1; i < = 6; i = i + 1)\n{\nif(i = = 4)\nContinue;\nprint f (“HTML”);\n}\n}\nউদ্দীপকের প্রোগ্রামটিতে “HTML” কতবার প্রদর্শিত হবে?",
     "image": "",
     "options": [
       "3",
@@ -26024,7 +26097,10 @@
     "correctAnswer": "5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.073Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_126",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( ) {\nint i;\nfor (i = 1; i < = 6; i = i + 1)\n{\nif(i = = 4)\nContinue;\nprint f (“HTML”);\n}\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c97f",
@@ -26040,7 +26116,7 @@
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
     "question": "উদ্দীপকে বর্তনীর অ্যান্ড গেইটের পরিবর্তে অর গেইট বসালে Y এর মান কত হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image29.png",
     "options": [
       "A",
       "B",
@@ -26055,7 +26131,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_125",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image29.png"
   },
   {
     "_id": "6aef4900541019a0004afc94",
@@ -26224,9 +26303,9 @@
     "createdAt": "2026-11-08T06:25:58.073Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( ) {\nint i;\nfor (i = 1; i < = 6; i = i + 1)\n{\nif(i = = 4)\nContinue;\nprint f (“HTML”);\n}\n}",
+    "uddipokGroup": "grp_ch5_126",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c980",
@@ -26459,7 +26538,10 @@
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_128",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image30.png"
   },
   {
     "_id": "6aef4900541019a0004afc96",
@@ -26645,7 +26727,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "চিত্রে Y এর মান 1 পেতে হলে A ও B এর মান হবে–",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image30.png",
     "options": [
       "A=0, B=0",
       "A=1, B=1",
@@ -26655,7 +26737,10 @@
     "correctAnswer": "A=1, B=1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_128",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image30.png"
   },
   {
     "_id": "6aef4900541019a0004afc97",
@@ -26847,7 +26932,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "সার্বজনীন গেইট এবং বিশেষ গেইট\nনিচের উদ্দীপকটি পড় এবং ৩০ ও ৩১ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের Y এর সমীকরণ কোনটি?",
+    "question": "নিচের উদ্দীপকটি পড় এবং ৩০ ও ৩১ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের Y এর সমীকরণ কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image31.png",
     "options": [
       "A̅ B̅+AB",
@@ -26863,7 +26948,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_130",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image31.png"
   },
   {
     "_id": "6aef4900541019a0004afc98",
@@ -27025,7 +27113,7 @@
       "রেজিস্টার",
       "ক্যাশ মেমোরি",
       "র্যাম",
-      "ভাচুর্য়াল মেমোরি"
+      "ভার্চুয়াল মেমোরি"
     ],
     "correctAnswer": "রেজিস্টার",
     "explanation": "",
@@ -27046,7 +27134,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে Y এর মান 0, যখন–\ni. A=1, B=0\nii. A=0, B=1\niii. A=1, B=1\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image31.png",
     "options": [
       "i",
       "ii",
@@ -27057,10 +27145,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image31.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_130",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afc99",
@@ -27216,7 +27304,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ে ২০%—৪০% সময় ব্যায় করা হয় কোনটিতে?",
+    "question": "প্রোগ্রাম ডিজাইন মডেলে ২০%—৪০% সময় ব্যয় করা হয় কোনটিতে?",
     "image": "",
     "options": [
       "রক্ষণাবেক্ষণ",
@@ -27253,7 +27341,10 @@
     "correctAnswer": "X̅Y",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_132",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image32.png"
   },
   {
     "_id": "6aef4900541019a0004afc9a",
@@ -27436,7 +27527,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "চিত্রে '2' নং গেইটের পরিবর্তে কোন গেইট স্থাপন করলে F = 0 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image32.png",
     "options": [
       "OR",
       "AND",
@@ -27446,7 +27537,10 @@
     "correctAnswer": "AND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_132",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image32.png"
   },
   {
     "_id": "6aef4900541019a0004afc9b",
@@ -27651,7 +27745,10 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_134",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image33.png"
   },
   {
     "_id": "6aef4900541019a0004afc9c",
@@ -27837,7 +27934,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে 'Y' এর মান '1' পেতে K এর স্থলে কোন গেইট হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image33.png",
     "options": [
       "NOR",
       "NAND",
@@ -27847,7 +27944,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_134",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image33.png"
   },
   {
     "_id": "6aef4900541019a0004afc9d",
@@ -28248,7 +28348,10 @@
     "correctAnswer": "A+B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_137",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image34.png"
   },
   {
     "_id": "6aef4900541019a0004afc9f",
@@ -28438,7 +28541,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "XOR গেইটের স্থলে কোন গেইট বসালে আউটপুট 1 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image34.png",
     "options": [
       "AND",
       "OR",
@@ -28448,7 +28551,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_137",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image34.png"
   },
   {
     "_id": "6aef4900541019a0004afca0",
@@ -28618,7 +28724,10 @@
     "correctAnswer": "9 11 15",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_139",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৩৩ ও ১৩৪ নং প্রশ্নের উত্তর দাও:\nfor ( i = 10; i < = 15; i + = 2)\n{\nif (i > 12)\nprint f (“%d”, i + 1);\nelse\nprint f (“%d”, i – 1);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c98c",
@@ -28644,7 +28753,10 @@
     "correctAnswer": "১, ০, ১",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_139",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের সারণিটি দেখ এবং ৩৬ ও ৩৭ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| x | y | z | <img src=\"/uploads/images/mcq_ch3_p2_image35.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | A |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | B |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | C |"
   },
   {
     "_id": "6aef4900541019a0004afca1",
@@ -28811,7 +28923,10 @@
     "correctAnswer": "11 11 13",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_139",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৩৩ ও ১৩৪ নং প্রশ্নের উত্তর দাও:\nfor ( i = 10; i < = 15; i + = 2)\n{\nif (i > 12)\nprint f (“%d”, i + 1);\nelse\nprint f (“%d”, i – 1);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c98d",
@@ -28839,9 +28954,9 @@
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের সারণিটি দেখ এবং ৩৬ ও ৩৭ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| x | y | z | <img src=\"/uploads/images/mcq_ch3_p2_image35.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | A |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | B |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | C |",
+    "uddipokGroup": "grp_ch3_p2_139",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afca2",
@@ -29042,7 +29157,10 @@
     "correctAnswer": "X-NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_141",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৮ ও ৩৯ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |\n| :---: | :---: | :---: |\n| A | B | X |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |"
   },
   {
     "_id": "6aef4900541019a0004afca3",
@@ -29240,9 +29358,9 @@
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৮ ও ৩৯ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |\n| :---: | :---: | :---: |\n| A | B | X |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |",
+    "uddipokGroup": "grp_ch3_p2_141",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afca4",
@@ -29409,7 +29527,10 @@
     "correctAnswer": "৬",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_143",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড় এবং ৫ ও ৬ নং প্রশ্নের উত্তর দাও:\nint I;\nfor (i = 3; i<=20; i = i + 3)\nPrintf(“ICT”);"
   },
   {
     "_id": "6aef62db441e8a8634d0c990",
@@ -29435,7 +29556,10 @@
     "correctAnswer": "A̅BC̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_143",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image36.png"
   },
   {
     "_id": "6aef4900541019a0004afca5",
@@ -29608,7 +29732,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_143",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড় এবং ৫ ও ৬ নং প্রশ্নের উত্তর দাও:\nint I;\nfor (i = 3; i<=20; i = i + 3)\nPrintf(“ICT”);"
   },
   {
     "_id": "6aef62db441e8a8634d0c991",
@@ -29624,7 +29751,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "P = 1 হবে, যখন–",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image36.png",
     "options": [
       "A=0, B=1, C=1",
       "A=1, B=0, C=1",
@@ -29634,7 +29761,10 @@
     "correctAnswer": "A=0, B=1, C=0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_143",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image36.png"
   },
   {
     "_id": "6aef4900541019a0004afca6",
@@ -29838,7 +29968,10 @@
     "correctAnswer": "xy",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_145",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image37.png"
   },
   {
     "_id": "6aef4900541019a0004afca7",
@@ -30027,7 +30160,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "F-এর সরলীকৃত মানকে প্রতিস্থাপন করা যাবে–\ni. NAND Gate দিয়ে\nii. NOR Gate দিয়ে\niii. AND Gate দিয়ে\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image37.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -30038,10 +30171,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image37.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_145",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afca8",
@@ -30613,7 +30746,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n{\nS = 2;\nfor ( i = 1; i  10; i = i + 1)\ns = s + i;\nprintf (“%d”, s);\n}\nসি ভাষায় লেখা উদ্দীপকটির আউটপুট কত হবে?",
+    "question": "উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n{\nS = 2;\nfor ( i = 1; i ≤ 10; i = i + 1)\ns = s + i;\nprintf (“%d”, s);\n}\nসি ভাষায় লেখা উদ্দীপকটির আউটপুট কত হবে?",
     "image": "",
     "options": [
       "7",
@@ -30624,7 +30757,10 @@
     "correctAnswer": "57",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_149",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n{\nS = 2;\nfor ( i = 1; i ≤ 10; i = i + 1)\ns = s + i;\nprintf (“%d”, s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c996",
@@ -30823,7 +30959,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_149",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n{\nS = 2;\nfor ( i = 1; i ≤ 10; i = i + 1)\ns = s + i;\nprintf (“%d”, s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c997",
@@ -30854,7 +30993,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_150",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6aef4900541019a0004afcac",
@@ -31043,7 +31185,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে Y = 0 যখন",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image39.png",
     "options": [
       "A = 0, B = 0",
       "A = 0, B = 1",
@@ -31053,7 +31195,10 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_150",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6aef4900541019a0004afcad",
@@ -31439,7 +31584,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি দেখ এবং ১৫৮ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরর ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+    "question": "নিচের উদ্দীপকটি দেখ এবং ১৫৮ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরির ক্ষেত্রে\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image40.png",
     "options": [
       "i ও ii",
@@ -31637,7 +31782,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "থেকে ৩১ গণনা করার জন্য রিপল কাউন্টারে কয়টি ফ্লিপফ্লপ ব্যবহার করতে হবে?",
+    "question": "0 থেকে ৩১ গণনা করার জন্য রিপল কাউন্টারে কয়টি ফ্লিপফ্লপ ব্যবহার করতে হবে?",
     "image": "",
     "options": [
       "৪",
@@ -31821,7 +31966,10 @@
     "correctAnswer": "৫ম",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_155",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের অনুচ্ছেদটি পড় এবং ১৪৯ ও ১৫০ নং প্রশ্নের উত্তর দাও:\nখুশির নতুন মোবাইলটি দ্রুতগতিতে ডেটা ট্রান্সফার করতে পারে।\nসে এর মাধ্যমে 4k সমর্থিত টিভি প্রোগ্রাম উপভোগ করে।"
   },
   {
     "_id": "6aef62db441e8a8634d0c99c",
@@ -32025,7 +32173,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.074Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_155",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের অনুচ্ছেদটি পড় এবং ১৪৯ ও ১৫০ নং প্রশ্নের উত্তর দাও:\nখুশির নতুন মোবাইলটি দ্রুতগতিতে ডেটা ট্রান্সফার করতে পারে।\nসে এর মাধ্যমে 4k সমর্থিত টিভি প্রোগ্রাম উপভোগ করে।"
   },
   {
     "_id": "6aef62db441e8a8634d0c99d",
@@ -32051,7 +32202,10 @@
     "correctAnswer": "A̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_156",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image41.png"
   },
   {
     "_id": "6aef4900541019a0004afcb2",
@@ -32242,7 +32396,7 @@
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
     "question": "উদ্দীপকের ইনপুট O এর পরিবর্তে B হলে বর্তনীয় আউটপুট কত হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
       "(A ⨁ B)̅",
       "A ⨁ B",
@@ -32257,7 +32411,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_156",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image41.png"
   },
   {
     "_id": "6aef4900541019a0004afcb3",
@@ -32645,7 +32802,10 @@
     "correctAnswer": "31.20",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.075Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_159",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৫৩ ও ১৫৪ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\n{ float A = 21.5;\nfloat B = 9.7;\nfloat sum = A + B;\nprint f (“summation %2f”, sum);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9a0",
@@ -32671,7 +32831,10 @@
     "correctAnswer": "AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_159",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image42.png"
   },
   {
     "_id": "6aef4900541019a0004afcb5",
@@ -32854,7 +33017,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_159",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৫৩ ও ১৫৪ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\n{ float A = 21.5;\nfloat B = 9.7;\nfloat sum = A + B;\nprint f (“summation %2f”, sum);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9a1",
@@ -32870,7 +33036,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে ‘F’ এর মান ‘0’ পেতে হলে ‘P’ এর স্থলে কোন গেইট হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image42.png",
     "options": [
       "AND",
       "OR",
@@ -32880,7 +33046,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_159",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image42.png"
   },
   {
     "_id": "6aef4900541019a0004afcb6",
@@ -33867,11 +34036,11 @@
     "image": "",
     "options": [
       "গুণ",
-      "পুরক",
+      "পূরক",
       "যোগ",
       "ভাগ"
     ],
-    "correctAnswer": "পুরক",
+    "correctAnswer": "পূরক",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0
@@ -34031,7 +34200,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "}\nICT লেখাটি কতবার প্রিন্ট হবে?",
+    "question": "নিচের উদ্দীপকটি হতে প্রশ্নের উত্তর দাও:\nM = 5 % 3;\nwhile (M < 5) {\n    print (\"ICT\");\n    M = M + 1;\n}\nICT লেখাটি কতবার প্রিন্ট হবে?",
     "image": "",
     "options": [
       "2",
@@ -34044,7 +34213,7 @@
     "createdAt": "2026-11-08T06:25:58.075Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
+    "context_stem": "M = 5 % 3;\nwhile (M < 5) {\n    print (\"ICT\");\n    M = M + 1;\n}",
     "uddipokGroup": "grp_ch5_extra_002",
     "uddipokOrder": 1
   },
@@ -34250,7 +34419,7 @@
     "createdAt": "2026-11-08T06:25:58.075Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
+    "context_stem": "M = 5 % 3;\nwhile (M < 5) {\n    print (\"ICT\");\n    M = M + 1;\n}",
     "uddipokGroup": "grp_ch5_extra_002",
     "uddipokOrder": 2
   },
@@ -34278,7 +34447,10 @@
     "correctAnswer": "A⨁B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_167",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image43.png"
   },
   {
     "_id": "6aef4900541019a0004afcbd",
@@ -34466,7 +34638,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের ব্লকচিত্রের সার্কিট বাস্তবায়নে যে গেইটের প্রয়োজন\ni. AND\nii. X-OR\niii. OR\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image43.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -34477,10 +34649,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image43.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_167",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef4900541019a0004afcbe",
@@ -34667,7 +34839,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "নিচের চিত্র হতে ১৭ নং প্রশ্নের উত্তর দাও:\nP এর সরলীকৃত মানের সমতুল্য গোইট কোনটি?",
+    "question": "নিচের চিত্র হতে ১৭ নং প্রশ্নের উত্তর দাও:\nP এর সরলীকৃত মানের সমতুল্য গেইট কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image44.png",
     "options": [
       "NAND",
@@ -35437,12 +35609,12 @@
     "question": "নিম্নগতি থেকে উচ্চ গতির সঠিক ক্রম কোনটি?",
     "image": "",
     "options": [
-      "ভাচুর্য়াল মেমোরি  রেজিষ্ট্রার  র্যাম",
-      "ভাচুর্য়াল মেমোরি  র্যাম  রেজিষ্ট্রার",
-      "রেজিস্টার  র্যাম  ভাচুর্য়াল মেমোরি",
-      "রেজিস্টার  ভাচুর্য়াল মেমোরি  র্যাম"
+      "ভার্চুয়াল মেমোরি  রেজিস্টার  র্যাম",
+      "ভার্চুয়াল মেমোরি  র্যাম  রেজিস্টার",
+      "রেজিস্টার  র্যাম  ভার্চুয়াল মেমোরি",
+      "রেজিস্টার  ভার্চুয়াল মেমোরি  র্যাম"
     ],
-    "correctAnswer": "ভাচুর্য়াল মেমোরি  র্যাম  রেজিষ্ট্রার",
+    "correctAnswer": "ভার্চুয়াল মেমোরি  র্যাম  রেজিস্টার",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.075Z",
     "__v": 0
@@ -35886,7 +36058,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "কোন ডিডিজটাল সার্কিটের ইনপুট এবং আউটপুট সংখ্যা সমান?",
+    "question": "কোন ডিজিটাল সার্কিটের ইনপুট এবং আউটপুট সংখ্যা সমান?",
     "image": "",
     "options": [
       "হাফ অ্যাডার",
@@ -36858,7 +37030,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": ", ধ্রুবক এবং চলক\nক্যারেক্টার ইনপুট দেয়া যায় কোনটি দিয়ে?",
+    "question": "ক্যারেক্টার ইনপুট দেয়া যায় কোনটি দিয়ে?",
     "image": "",
     "options": [
       "%c",
@@ -37501,7 +37673,7 @@
     "options": [
       "ক্যাশ লেভেল-১",
       "রেজিস্টার",
-      "ভাচুর্য়াল মেমোরি",
+      "ভার্চুয়াল মেমোরি",
       "র্যাম"
     ],
     "correctAnswer": "রেজিস্টার",
@@ -38470,7 +38642,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "Y = A̅. B + C বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রযোজন?",
+    "question": "Y = A̅. B + C বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রয়োজন?",
     "image": "",
     "options": [
       "2",
@@ -38989,7 +39161,10 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_191",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৫ ও ১৮৬ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ()\nint a, b;\nb = 125\na=b%25;\nprint f(\"%d\",a);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c0",
@@ -39156,7 +39331,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_191",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৫ ও ১৮৬ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ()\nint a, b;\nb = 125\na=b%25;\nprint f(\"%d\",a);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c1",
@@ -39327,7 +39505,10 @@
     "correctAnswer": "25",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_193",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৭ ও ১৮৮ নং প্রশ্নের উত্তর দাও:\nmain ()\n}\nint x = 100;\nx/= 20;\nprint f(\"%d\", pow (x, 2));\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c2",
@@ -39475,9 +39656,9 @@
     "createdAt": "2026-11-08T06:25:58.076Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৭ ও ১৮৮ নং প্রশ্নের উত্তর দাও:\nmain ()\n}\nint x = 100;\nx/= 20;\nprint f(\"%d\", pow (x, 2));\n}",
+    "uddipokGroup": "grp_ch5_193",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aef62db441e8a8634d0c9c3",
@@ -39648,7 +39829,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_195",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৯ ও ১৯০ নং প্রশ্নের উত্তর দাও:\nint i;\nfor(i = 1; i ≤ 5; i++);\n{\nif(i == 3);\n{\ncontinue;\n}\nprintf(\"%d\",i);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c4",
@@ -39813,7 +39997,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "গ্রোগ্রামটি সি ভাষায় সঠিকভাবে লেখা হলে এর আউটপুট কী হবে?",
+    "question": "প্রোগ্রামটি সি ভাষায় সঠিকভাবে লেখা হলে এর আউটপুট কী হবে?",
     "image": "",
     "options": [
       "11",
@@ -39824,7 +40008,10 @@
     "correctAnswer": "1245",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_195",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৮৯ ও ১৯০ নং প্রশ্নের উত্তর দাও:\nint i;\nfor(i = 1; i ≤ 5; i++);\n{\nif(i == 3);\n{\ncontinue;\n}\nprintf(\"%d\",i);"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c5",
@@ -39993,7 +40180,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকের আলোকে ১৯১ ও ১৯২ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nvoid main()\n{int i, n = 10;\nfor (i = 1 ; i < = n ; i + =3)\n{if (i == 4) continue;\nprint f(\"\\nGood\");\n}\n}\nউদ্দপিকের কোডটির আউটপুটে \"Good\" লেখাটি কতবার প্রদর্শিত হবে?",
+    "question": "নিচের উদ্দীপকের আলোকে ১৯১ ও ১৯২ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nvoid main()\n{int i, n = 10;\nfor (i = 1 ; i < = n ; i + =3)\n{if (i == 4) continue;\nprint f(\"\\nGood\");\n}\n}\nউদ্দীপকের কোডটির আউটপুটে \"Good\" লেখাটি কতবার প্রদর্শিত হবে?",
     "image": "",
     "options": [
       "2",
@@ -40004,7 +40191,10 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_197",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯১ ও ১৯২ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nvoid main()\n{int i, n = 10;\nfor (i = 1 ; i < = n ; i + =3)\n{if (i == 4) continue;\nprint f(\"\\nGood\");\n}\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c6",
@@ -40184,7 +40374,10 @@
     "correctAnswer": "9",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.076Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_197",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯১ ও ১৯২ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nvoid main()\n{int i, n = 10;\nfor (i = 1 ; i < = n ; i + =3)\n{if (i == 4) continue;\nprint f(\"\\nGood\");\n}\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c7",
@@ -40537,7 +40730,10 @@
     "modelTestNos": [
       "Model Test 45",
       "Live Exam 45"
-    ]
+    ],
+    "uddipokGroup": "grp_ch5_200",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯৪ ও ১৯৫ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain(){\nint C, S = 1;\nfor (C=2; C<= 10; C+= 3) {\nS=S+C; }\nprintf(\"%d\", S); }"
   },
   {
     "_id": "6aef62db441e8a8634d0c9c9",
@@ -40552,7 +40748,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ইনপুট বিশিষ্ট এনকোডারের আউটপুট সংখ্যা কতটি হবে?",
+    "question": "16 ইনপুট বিশিষ্ট এনকোডারের আউটপুট সংখ্যা কতটি হবে?",
     "image": "",
     "options": [
       "২",
@@ -40716,7 +40912,10 @@
     "correctAnswer": "C = 3, S = S + C * C;",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_200",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯৪ ও ১৯৫ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain(){\nint C, S = 1;\nfor (C=2; C<= 10; C+= 3) {\nS=S+C; }\nprintf(\"%d\", S); }"
   },
   {
     "_id": "6aef62db441e8a8634d0c9ca",
@@ -40900,7 +41099,10 @@
     "correctAnswer": "6",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_202",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ৩৬ ও ৩৭ নং প্রশ্নের উত্তর দাও:\nint k\nfor(k = 7; k<49; k=k+7)\nprintf(\"Exam\\n\");"
   },
   {
     "_id": "6aef62db441e8a8634d0c9cb",
@@ -41074,7 +41276,10 @@
     "correctAnswer": "4",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_202",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ৩৬ ও ৩৭ নং প্রশ্নের উত্তর দাও:\nint k\nfor(k = 7; k<49; k=k+7)\nprintf(\"Exam\\n\");"
   },
   {
     "_id": "6aef62db441e8a8634d0c9cc",
@@ -41277,7 +41482,10 @@
     "correctAnswer": "21",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_204",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯৮ ও ১৯৯ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h> main ()\n{\nint i, s = 0;\nfor (i = 1; i <= 6; i++)\n{\ns=s+i;\n}\nprint f(\"%d\", s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9cd",
@@ -41450,7 +41658,10 @@
     "correctAnswer": "i = 4, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_204",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১৯৮ ও ১৯৯ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h> main ()\n{\nint i, s = 0;\nfor (i = 1; i <= 6; i++)\n{\ns=s+i;\n}\nprint f(\"%d\", s);\n}"
   },
   {
     "_id": "6aef62db441e8a8634d0c9ce",
@@ -41788,7 +41999,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "sয়rt ( ) এর জন্য প্রয়োজনীয় হেডার ফাইল হলো-",
+    "question": "sqrt ( ) এর জন্য প্রয়োজনীয় হেডার ফাইল হলো-",
     "image": "",
     "options": [
       "<stodio.h>",
@@ -42144,7 +42355,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "সি প্রোগ্রামিংয়ে একটি স্ট্রিংয়ের দৈঘ্যর্ বের করার জন্য কোন ফাংশনটি ব্যবহার করা হয়?",
+    "question": "সি প্রোগ্রামিংয়ে একটি স্ট্রিংয়ের দৈর্ঘ্য বের করার জন্য কোন ফাংশনটি ব্যবহার করা হয়?",
     "image": "",
     "options": [
       "String ( )",
@@ -42351,7 +42562,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "NOR গেইটের আউটপুটকে NOT গেইটের মধ্য দিয়ে প্রবশে করালে কোন গেইট পাওয়া যায়?",
+    "question": "NOR গেইটের আউটপুটকে NOT গেইটের মধ্য দিয়ে প্রবেশ করালে কোন গেইট পাওয়া যায়?",
     "image": "",
     "options": [
       "OR",
@@ -42530,7 +42741,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "সার্বজনীন গেইট তৈরিতে ব্যবহৃত হয়––\n| i. | <img src=\"/uploads/images/mcq_ch3_p2_image53.png\" style=\"max-height: 48px; vertical-align: middle;\"> | ii. | <img src=\"/uploads/images/mcq_ch3_p2_image54.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| :---: | :---: | :---: | :---: |\n|  |  |  |  |\n| iii. | <img src=\"/uploads/images/mcq_ch3_p2_image55.png\" style=\"max-height: 48px; vertical-align: middle;\"> |  |  |\nনিচের কোনটি সঠিক?",
+    "question": "সার্বজনীন গেইট তৈরিতে ব্যবহৃত হয়––\n| i. | <img src=\"/uploads/images/mcq_ch3_p2_image53.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\nii. | <img src=\"/uploads/images/mcq_ch3_p2_image54.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| :---: | :---: | :---: | :---: |\n|  |  |  |  |\n|\niii. | <img src=\"/uploads/images/mcq_ch3_p2_image55.png\" style=\"max-height: 48px; vertical-align: middle;\"> |  |  |\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -42704,7 +42915,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(A+ B̅)(A̅ +B)̅ এই সমীকণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে––\ni. A ⊕ B\nii. A̅ B + AB̅\niii. (A ⊕ B)̅\nনিচের কোনটি সঠিক?",
+    "question": "((A + B̅)(A̅ + B))̅ এই সমীকরণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে––\ni. A ⊕ B\nii. A̅ B + AB̅\niii. (A ⊕ B)̅\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -43559,7 +43770,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "C ভাষায় লেখা প্রোগ্রাম কীসের সহায্যে মেশিন কোডে রূপান্তরিত হয়?",
+    "question": "C ভাষায় লেখা প্রোগ্রাম কীসের সাহায্যে মেশিন কোডে রূপান্তরিত হয়?",
     "image": "",
     "options": [
       "এডিটর",
@@ -44369,7 +44580,10 @@
     "correctAnswer": "(A + B)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_222",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image57.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac734c",
@@ -44507,7 +44721,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের বর্তনীটির আউটপুট Y = 1 পেতে হলে A ও B এর ইনপুট কত দিতে হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image57.png",
     "options": [
       "A = 0 ও B = 0",
       "A = 0 ও B = 1",
@@ -44517,7 +44731,10 @@
     "correctAnswer": "A = 0 ও B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_222",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image57.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac734d",
@@ -44674,10 +44891,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image58.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_224",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac734e",
@@ -44815,7 +45032,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে বর্তনীর আউটপুট Y = O হবে, যখন––",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image58.png",
     "options": [
       "1 ও 2নং এর পরিবর্তে NOR gate",
       "3নং এর পরিবর্তে NAND gate",
@@ -44825,7 +45042,10 @@
     "correctAnswer": "3নং এর পরিবর্তে NAND gate",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_224",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image58.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac734f",
@@ -44974,7 +45194,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_226",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image59.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7350",
@@ -45107,7 +45330,7 @@
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
     "question": "উদ্দীপকে সার্কিটের ইনপুট A, B ও C হলে কখন X = 1 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image59.png",
     "options": [
       "A = 0, B = 0, C = 0",
       "A = 0, B = 0, C = 1",
@@ -45122,7 +45345,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_226",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image59.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7351",
@@ -45228,7 +45454,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ANSI Cএর Double Data Typeকম্পিউটার মেমোরিতে কতবাইট জায়গা নেয়",
+    "question": "ANSI C এর Double Data Type কম্পিউটার মেমোরিতে কত বাইট জায়গা নেয়?",
     "image": "",
     "options": [
       "1 বাইট",
@@ -45265,7 +45491,10 @@
     "correctAnswer": "A + B̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_228",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image60.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7352",
@@ -45371,7 +45600,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 45",
-    "question": "Integer type data কত মেমোরি দখল করে?\t[",
+    "question": "Integer type data কত মেমোরি দখল করে?",
     "image": "",
     "options": [
       "২ বিটস",
@@ -45403,7 +45632,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "A ও B এর মান কত হলে Y = 1 হবে?\ni. A = 0, B = 0\nii. A = 1, B = 0\niii. A = 0, B = 1\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image60.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -45414,10 +45643,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image60.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_228",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7353",
@@ -45539,7 +45768,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "য় integer টাইপ ডেটার ইনপুট/আউটপুট ফরম্যাট স্পেসিফায়ার কোনটি?",
+    "question": "সি প্রোগ্রামিং ভাষায় integer টাইপ ডেটার ইনপুট/আউটপুট ফরম্যাট স্পেসিফায়ার কোনটি?",
     "image": "",
     "options": [
       "%d",
@@ -45576,7 +45805,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_230",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image61.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7354",
@@ -45712,7 +45944,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "NAND এর ক্ষেত্রে কখন আলো জ্বলবে?\ni. A = 0, B = 0\nii. A = 1, B = 0\niii. A = 0, B = 1\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image61.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -45723,10 +45955,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image61.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_230",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7355",
@@ -45858,7 +46090,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n| A | B | Y |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\nউদ্দীপকের সত্যক সারণি যে গেইট নিদের্র্শ করে তা হলো–",
+    "question": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n| A | B | Y |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\nউদ্দীপকের সত্যক সারণি যে গেইট নির্দেশ করে তা হলো–",
     "image": "",
     "options": [
       "NOR",
@@ -45874,7 +46106,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_232",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n| A | B | Y |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7356",
@@ -46029,7 +46264,10 @@
     "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_p2_image64.png\" style=\"max-height: 48px; vertical-align: middle;\">",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_232",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n| A | B | Y |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7357",
@@ -46179,7 +46417,10 @@
     "correctAnswer": "P ⊕ Q",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_234",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image66.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7358",
@@ -46312,8 +46553,8 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F এর সরলীকৃত মানকে মোট কয়টি মৌলিক গেইট দ্বারা বাস্তবায়ন সম্ভ",
-    "image": "",
+    "question": "F এর সরলীকৃত মানকে মোট কয়টি মৌলিক গেইট দ্বারা বাস্তবায়ন সম্ভব?",
+    "image": "/uploads/images/mcq_ch3_p2_image66.png",
     "options": [
       "২",
       "৩",
@@ -46323,7 +46564,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_234",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image66.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac7359",
@@ -46466,7 +46710,10 @@
     "correctAnswer": "A̅ + B̅ + C̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_236",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image67.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735a",
@@ -46606,7 +46853,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "A = 0, B = 1, C = 1 হলে আউটপুট কত?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image67.png",
     "options": [
       "0",
       "1",
@@ -46616,7 +46863,10 @@
     "correctAnswer": "1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_236",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image67.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735b",
@@ -46732,12 +46982,12 @@
     "question": "যে স্টেটমেন্টের সাহায্যে উপাত্ত প্রদান করা হয় তাকে কী বলে?",
     "image": "",
     "options": [
-      "আউটপুপ স্টেটমেন্ট",
+      "আউটপুট স্টেটমেন্ট",
       "ইনপুট স্টেটমেন্ট",
       "কন্ট্রোল স্টেটমেন্ট",
       "ব্রাঞ্চিং স্টেটমেন্ট"
     ],
-    "correctAnswer": "আউটপুপ স্টেটমেন্ট",
+    "correctAnswer": "আউটপুট স্টেটমেন্ট",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.077Z",
     "__v": 0,
@@ -46764,14 +47014,17 @@
     "image": "/uploads/images/mcq_ch3_p2_image68.png",
     "options": [
       "(AB)̅",
-      "AB",
+      "((AB)̅)̅",
       "(A+B)̅",
       "AB"
     ],
     "correctAnswer": "AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_238",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image68.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735c",
@@ -46905,7 +47158,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের বর্তনীটির আউটপুট Y = 1 পেতে হলে A ও B এর কত ইনপুট দিতে হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image68.png",
     "options": [
       "A = 0 ও B = 0",
       "A = 0 ও B = 1",
@@ -46915,7 +47168,10 @@
     "correctAnswer": "A = 1 ও B = 1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_238",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image68.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735d",
@@ -47073,7 +47329,10 @@
     "correctAnswer": "XOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_240",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image69.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735e",
@@ -47206,7 +47465,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের G থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে–\ni. দুটি বিটের অবস্থা তুলনা করার জন্য\nii. হাফ এ্যাডার তৈরির ক্ষেত্রে\niii. কাউন্টার তৈরির ক্ষেত্রে\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image69.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -47216,7 +47475,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_240",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image69.png"
   },
   {
     "_id": "6ae9741b8dfcb51410ac735f",
@@ -47508,10 +47770,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image71.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_243",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7361",
@@ -47677,7 +47939,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "x এর সমীকরণ কোনটি?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image71.png",
     "options": [
       "P̅QR + PQ̅R + PQR̅ + PQR",
       "P̅Q̅R + PQ̅R̅ + P̅QR̅ + PQR",
@@ -47687,7 +47949,10 @@
     "correctAnswer": "(P ⊕ Q ⊕ R)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_243",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image71.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9844",
@@ -47833,7 +48098,10 @@
     "correctAnswer": "A̅B + AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_245",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image72.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9845",
@@ -47969,7 +48237,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের চিত্রে OR গেইটের পরিবর্তে AND গেইট ব্যবহার করলে F এর মান কত হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image72.png",
     "options": [
       "A",
       "B",
@@ -47979,7 +48247,10 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_245",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image72.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9846",
@@ -48125,7 +48396,10 @@
     "correctAnswer": "A̅ + B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_247",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image73.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9847",
@@ -48261,7 +48535,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের P = 0 যখন–",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image73.png",
     "options": [
       "A = 0, B = 0",
       "A = 0, B = 1",
@@ -48271,7 +48545,10 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_247",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image73.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9848",
@@ -48417,7 +48694,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_249",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ২৬১ ও ২৬২ নং প্রশ্নের উত্তর দাও:\n| A | B | X |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9849",
@@ -48573,7 +48853,10 @@
     "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_p2_image74.png\" style=\"max-height: 48px; vertical-align: middle;\">",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_249",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে ২৬১ ও ২৬২ নং প্রশ্নের উত্তর দাও:\n| A | B | X |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984a",
@@ -48719,7 +49002,10 @@
     "correctAnswer": "AB̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_251",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image76.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984b",
@@ -48854,7 +49140,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "X-NOR এর স্থলে কোন গেইট বসালে আউটপুট 0 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image76.png",
     "options": [
       "AND",
       "OR",
@@ -48864,7 +49150,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_251",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image76.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984c",
@@ -49011,7 +49300,10 @@
     "correctAnswer": "1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_253",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image77.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984d",
@@ -49151,7 +49443,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের OR গেটটির পরিবর্তে কোন গেট ব্যবহার করলে সর্বদা Q = 0 হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image77.png",
     "options": [
       "AND",
       "NOR",
@@ -49161,7 +49453,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_253",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image77.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984e",
@@ -49307,7 +49602,10 @@
     "correctAnswer": "AND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_255",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image78.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae984f",
@@ -49444,7 +49742,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের চিত্রের গেটের সাথে Not Gate যুক্ত করলে কোন গেট পাওয়া যাবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image78.png",
     "options": [
       "AND",
       "NAND",
@@ -49454,7 +49752,10 @@
     "correctAnswer": "NAND",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_255",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image78.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9850",
@@ -49589,7 +49890,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ে ১৭১ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের বর্তনীর আউটপুটের সরলীকৃত মানের বর্তনী হতে পারে–\n| i. | <img src=\"/uploads/images/mcq_ch3_p2_image80.png\" style=\"max-height: 48px; vertical-align: middle;\"> | ii. | <img src=\"/uploads/images/mcq_ch3_p2_image81.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| :---: | :---: | :---: | :---: |\n|  |  |  |  |\n| iii. | <img src=\"/uploads/images/mcq_ch3_p2_image82.png\" style=\"max-height: 48px; vertical-align: middle;\"> |  |  |\nনিচের কোনটি সঠিক?",
+    "question": "উদ্দীপকটি পড়ে ১৭১ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের বর্তনীর আউটপুটের সরলীকৃত মানের বর্তনী হতে পারে–\n| i. | <img src=\"/uploads/images/mcq_ch3_p2_image80.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\nii. | <img src=\"/uploads/images/mcq_ch3_p2_image81.png\" style=\"max-height: 48px; vertical-align: middle;\"> |\n| :---: | :---: | :---: | :---: |\n|  |  |  |  |\n|\niii. | <img src=\"/uploads/images/mcq_ch3_p2_image82.png\" style=\"max-height: 48px; vertical-align: middle;\"> |  |  |\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image79.png",
     "options": [
       "i ও ii",
@@ -49746,7 +50047,10 @@
     "correctAnswer": "অ্যাডার",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_258",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি অনুসারে ১৭১ ও ১৭৩ নং প্রশ্নের উত্তর দাও:\nA ও B দুটি বর্তনীর প্রথমটি দুটি সংখ্যা কম্পিউটারে বোধগম্যভাবে উপস্থাপন করে এবং অপরটি সংখ্যা দুটির গুণফল বের করতে সহায়তা করে।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9852",
@@ -49897,7 +50201,10 @@
     "correctAnswer": "কী বোর্ডে",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_258",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি অনুসারে ১৭১ ও ১৭৩ নং প্রশ্নের উত্তর দাও:\nA ও B দুটি বর্তনীর প্রথমটি দুটি সংখ্যা কম্পিউটারে বোধগম্যভাবে উপস্থাপন করে এবং অপরটি সংখ্যা দুটির গুণফল বের করতে সহায়তা করে।"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9853",
@@ -50048,7 +50355,10 @@
     "correctAnswer": "OR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_260",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image83.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9854",
@@ -50184,7 +50494,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "Y এর মান 1 হবে যদি–\ni. A = 0, B = 1\nii. A = 0, B = 0\niii. A = 1, B = 0\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image83.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -50195,10 +50505,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image83.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_260",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9855",
@@ -50347,7 +50657,10 @@
     "correctAnswer": "B(C + A)",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_262",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image84.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9856",
@@ -50482,8 +50795,8 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ও 3 নং গেইটের কিরূপ পরিবর্তন করলে F এর মান শূন্য হবে?",
-    "image": "",
+    "question": "2 ও 3 নং গেইটের কিরূপ পরিবর্তন করলে F এর মান শূন্য হবে?",
+    "image": "/uploads/images/mcq_ch3_p2_image84.png",
     "options": [
       "2-কে NAND এবং 3-কে NOR করলে",
       "2-কে NOR এবং 3-কে AND করলে",
@@ -50493,7 +50806,10 @@
     "correctAnswer": "2-কে NOR এবং 3-কে AND করলে",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_262",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image84.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9857",
@@ -50639,7 +50955,10 @@
     "correctAnswer": "X̅Y + XY̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_264",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image85.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9858",
@@ -50775,7 +51094,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকটিতে OR গেইটটির স্থলে NOR Gate বসালে ফলাফলটি কোন গেইটটির সমান?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image85.png",
     "options": [
       "NOR",
       "OR",
@@ -50785,7 +51104,10 @@
     "correctAnswer": "X-NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_264",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image85.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9859",
@@ -50940,7 +51262,10 @@
     "correctAnswer": "ABC",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_266",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image86.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985a",
@@ -51080,8 +51405,8 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকে  এর স্থলে  বসালে F এর সরলীকৃত মান নিচের কোন গেইটকে সমর্থন করে?",
-    "image": "/uploads/images/mcq_ch3_p2_image87.png",
+    "question": "উদ্দীপকে <img src=\"/uploads/images/mcq_ch3_p2_image87.png\" style=\"max-height: 36px; vertical-align: middle;\"> এর স্থলে <img src=\"/uploads/images/mcq_ch3_p2_image88.png\" style=\"max-height: 36px; vertical-align: middle;\"> বসালে F এর সরলীকৃত মান নিচের কোন গেইটকে সমর্থন করে?",
+    "image": "/uploads/images/mcq_ch3_p2_image86.png",
     "options": [
       "OR",
       "AND",
@@ -51091,7 +51416,10 @@
     "correctAnswer": "OR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_266",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image86.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985b",
@@ -51242,7 +51570,10 @@
     "correctAnswer": "S = M ⊕ N",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_268",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image89.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985c",
@@ -51378,7 +51709,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "\"খ\" চিত্রের আউটপুট ক্যারি Co = 0 পেতে হলে ইনপুট M, N ও Co এর মান হতে হবে–\ni. M = 0, N = 1, Cm = 1\nii. M = 0, N = 1, Cm = 0\niii. M = 1, N = 0, Cm = 0\nনিচের কোনটি সঠিক?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image89.png",
     "options": [
       "i ও ii",
       "i ও iii",
@@ -51389,10 +51720,10 @@
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_p2_image89.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_p2_268",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985d",
@@ -51501,7 +51832,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "য় লেখা প্রোগ্রামকে কি বলা হয়?",
+    "question": "প্রোগ্রামের ভাষায় লেখা প্রোগ্রামকে কি বলা হয়?",
     "image": "",
     "options": [
       "গন্তব্য প্রোগ্রাম",
@@ -51538,7 +51869,10 @@
     "correctAnswer": "(A+B+C)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_270",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image90.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985e",
@@ -51674,7 +52008,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "চিত্রে 'X' চিহ্নিত গেইট পরিবর্তন করে কোন গেইট বসালে আউটপুট ABC হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image90.png",
     "options": [
       "NAND",
       "NOR",
@@ -51684,7 +52018,10 @@
     "correctAnswer": "NOR",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_270",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image90.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae985f",
@@ -51830,7 +52167,10 @@
     "correctAnswer": "X+Y+Z",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_272",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image91.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9860",
@@ -51966,7 +52306,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "X = 0, Y = 1, Z = 1 হলে P' = ?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image91.png",
     "options": [
       "P = 1, P' = 1",
       "P = 1, P' = 0",
@@ -51976,7 +52316,10 @@
     "correctAnswer": "P = 1, P' = 1",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_272",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image91.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9861",
@@ -52123,7 +52466,10 @@
     "correctAnswer": "হাফ অ্যাডার",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_274",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের সারণিটি দেখ এবং ১৭৯ ও ১৮০ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9862",
@@ -52269,7 +52615,10 @@
     "correctAnswer": "S=A ⨁ B,C=AB",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_274",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের সারণিটি দেখ এবং ১৭৯ ও ১৮০ নং প্রশ্নের উত্তর দাও:\n| Input | Output |  |  |\n| :---: | :---: | :---: | :---: |\n| A | B | S | C |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9863",
@@ -52385,7 +52734,7 @@
       "সমস্যা বিশ্লেষণ",
       "প্রোগ্রাম ডিজাইন",
       "প্রোগ্রাম বাস্তবায়ন",
-      "প্রোগ্রাম রক্ষণাক্ষেণ"
+      "প্রোগ্রাম রক্ষণাবেক্ষণ"
     ],
     "correctAnswer": "প্রোগ্রাম ডিজাইন",
     "explanation": "",
@@ -52416,7 +52765,10 @@
     "correctAnswer": "0111",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_276",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image92.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9864",
@@ -52537,7 +52889,7 @@
       "সমস্যা বিশ্লেষণ",
       "প্রোগ্রাম কোডিং",
       "প্রোগ্রাম বাস্তবায়ন",
-      "প্রোগ্রাম রক্ষণাক্ষেণ"
+      "প্রোগ্রাম রক্ষণাবেক্ষণ"
     ],
     "correctAnswer": "প্রোগ্রাম কোডিং",
     "explanation": "",
@@ -52558,7 +52910,7 @@
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
     "question": "A ও B এর বুলীয় যোগফল সিগন্যাল-",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image92.png",
     "options": [
       "<img src=\"/uploads/images/mcq_ch3_p2_image93.png\" style=\"max-height: 48px; vertical-align: middle;\">",
       "<img src=\"/uploads/images/mcq_ch3_p2_image94.png\" style=\"max-height: 48px; vertical-align: middle;\">",
@@ -52573,7 +52925,10 @@
     "modelTestNos": [
       "Model Test 47",
       "Live Exam 47"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_276",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image92.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9865",
@@ -52867,7 +53222,10 @@
     "correctAnswer": "A̅+B",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_279",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9867",
@@ -53004,7 +53362,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকে Y = 0 যখন—",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image39.png",
     "options": [
       "A = 0, B = 0",
       "A = 0, B = 1",
@@ -53014,7 +53372,10 @@
     "correctAnswer": "A = 1, B = 0",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_279",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image39.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9868",
@@ -53150,7 +53511,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "-\nসার্বজনীন গেইট হলো—\ni. NAND\nii. XOR\niii. NOR\nনিচের কোনটি সঠিক?",
+    "question": "সার্বজনীন গেইট হলো—\ni. NAND\nii. XOR\niii. NOR\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -53301,7 +53662,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি দেখ এবং ৮ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে—\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরর ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+    "question": "নিচের উদ্দীপকটি দেখ এবং ৮ নং প্রশ্নের উত্তর দাও:\nউদ্দীপকের F থেকে প্রাপ্ত লজিক গেইট ব্যবহৃত হতে পারে—\ni. কাউন্টার তৈরির ক্ষেত্রে\nii. দুটি বিটের অবস্থা তুলনা করার জন্য\niii. হাফ অ্যাডার তৈরির ক্ষেত্রে\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image40.png",
     "options": [
       "i ও ii",
@@ -53442,7 +53803,7 @@
   },
   {
     "_id": "6aef62db441e8a8634d0ca1c",
-    "serialNo": 293,
+    "serialNo": 283,
     "categoryTypes": [
       "Chapter Practice"
     ],
@@ -53469,7 +53830,10 @@
     "modelTestNos": [
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_p2_283",
+    "uddipokOrder": 1,
+    "context_image": "/uploads/images/mcq_ch3_p2_image41.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae986b",
@@ -53606,7 +53970,7 @@
     "testPaperName": "",
     "modelTestNo": "",
     "question": "উদ্দীপকের ইনপুট O এর পরিবর্তে B হলে বর্তনীয় আউটপুট কত হবে?",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
       "(A ⨁ B)̅",
       "A ⨁ B",
@@ -53616,7 +53980,10 @@
     "correctAnswer": "(A ⨁ B)̅",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_p2_283",
+    "uddipokOrder": 2,
+    "context_image": "/uploads/images/mcq_ch3_p2_image41.png"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae986c",
@@ -56259,7 +56626,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "য় switch কি?",
+    "question": "সি প্রোগ্রামিং ভাষায় switch কি?",
     "image": "",
     "options": [
       "ভ্যারিয়েবল",
@@ -56433,7 +56800,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 45",
-    "question": "ইনপুট আউটপুট স্টেটমেন্ট এবং কনডিশনাল স্টেটমেন্ট\n#include < stdio.h>\tmain ( )\t{\nint a = 3, b;b = 2 * a;\nprintf(\"%d\", b);\nউদ্দীপকের প্রোগ্রামটি রান করলে b এর মান কত হবে?",
+    "question": "#include < stdio.h> main ( ) {\nint a = 3, b;b = 2 * a;\nprintf(\"%d\", b);\nউদ্দীপকের প্রোগ্রামটি রান করলে b এর মান কত হবে?",
     "image": "",
     "options": [
       "৩",
@@ -57398,7 +57765,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "#include <stdio.h>\t\t\tmain ( ){int x ;for (x = 5 ; x < = 10 ; x ++){printf (\"%d\", x);if (x = = 6)break ;}\n}\nপ্রোগ্রামটির আউটপুট কোনটি?",
+    "question": "#include <stdio.h> main ( ){int x ;for (x = 5 ; x < = 10 ; x ++){printf (\"%d\", x);if (x = = 6)break ;}\n}\nপ্রোগ্রামটির আউটপুট কোনটি?",
     "image": "",
     "options": [
       "5",
@@ -57838,7 +58205,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "েফ্লাচার্টে বৃত্তাকার চিহ্নটি বুঝায়-\ni. শুরু\nii. ইনপুট\niii. সংযোগ\nনিচের কোনটি সঠিক?",
+    "question": "ফ্লোচার্টে বৃত্তাকার চিহ্নটি বুঝায়-\ni. শুরু\nii. ইনপুট\niii. সংযোগ\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i",
@@ -58461,7 +58828,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "\"Hello World\" লেখাটি ৫ বার প্রদর্শনের ক্ষেত্রে C স্টেটমেন্ট হলো–]\ni. for (n = 1; n < 6; n + +)  printf(\"Hello World!\");\nii. n = 3; do {printf(\"Hello World!\") n ++;} while (n < =  8);\niii. n = 5; while (n < 10) (printf(\"Hello World!\"); n++;}\nনিচের কোনটি সঠিক?",
+    "question": "\"Hello World\" লেখাটি ৫ বার প্রদর্শনের ক্ষেত্রে C স্টেটমেন্ট হলো–\ni. for (n = 1; n < 6; n + +)  printf(\"Hello World!\");\nii. n = 3; do {printf(\"Hello World!\") n ++;} while (n < =  8);\niii. n = 5; while (n < 10) (printf(\"Hello World!\"); n++;}\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -58551,7 +58918,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "Y = p2x + eq \\f(2,3)-এর সমতুল্য সি এক্সপ্রেশন–\ni. Y = (pow (p, 2)) * x + 2/3\nii. Y = (pow (2, p)) * x + eq \\f(2,3)\niii. Y = p * p * x + 2/3\nনিচের কোনটি সঠিক?",
+    "question": "Y = p²x + 2/3-এর সমতুল্য সি এক্সপ্রেশন–\ni. Y = (pow (p, 2)) * x + 2/3\nii. Y = (pow (2, p)) * x + 2/3\niii. Y = p * p * x + 2/3\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -59718,7 +60085,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "'কম্পাইলার' ও 'ইন্টারপ্রেটার' এর মধ্যে পাথর্ক্য রয়েছে–\ni. প্রোগ্রামটি অনুবাদের ক্ষেত্রে\nii. কাজের গতির ক্ষেত্রে\niii. ভুল প্রদর্শনের ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+    "question": "'কম্পাইলার' ও 'ইন্টারপ্রেটার' এর মধ্যে পার্থক্য রয়েছে–\ni. প্রোগ্রামটি অনুবাদের ক্ষেত্রে\nii. কাজের গতির ক্ষেত্রে\niii. ভুল প্রদর্শনের ক্ষেত্রে\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -59823,7 +60190,10 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_345",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১০৬ ও ১০৭ নং প্রশ্নের উত্তর দাও: int a = 2, b;\nb = ++a;\nPrintf(\"%d\", b);\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98a9",
@@ -59907,7 +60277,10 @@
     "correctAnswer": "b = a + 3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_345",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১০৬ ও ১০৭ নং প্রশ্নের উত্তর দাও: int a = 2, b;\nb = ++a;\nPrintf(\"%d\", b);\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98aa",
@@ -59991,7 +60364,10 @@
     "correctAnswer": "2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_347",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১০৮ ও ১০৯ নং প্রশ্নের উত্তর দাও:\nint x;\nfor (x = 5; x < =14, x = x + 3)\n{\nif (x = = 11)\nbreak ;\nprint f (\"ICT\");"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ab",
@@ -60075,7 +60451,10 @@
     "correctAnswer": "3",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.081Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_347",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১০৮ ও ১০৯ নং প্রশ্নের উত্তর দাও:\nint x;\nfor (x = 5; x < =14, x = x + 3)\n{\nif (x = = 11)\nbreak ;\nprint f (\"ICT\");"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ac",
@@ -60167,7 +60546,10 @@
     "correctAnswer": "int i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.082Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_349",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১০ ও ১১১ নং প্রশ্নের উত্তর দাও:\n#Enclude<stdio.h>\nvoid main ( )\n{\nint i;\nfor (i = 1; i < = 5, i + +)\n{\nprint f (\"%d\", i);\n}\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ad",
@@ -60257,7 +60639,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.082Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_349",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১০ ও ১১১ নং প্রশ্নের উত্তর দাও:\n#Enclude<stdio.h>\nvoid main ( )\n{\nint i;\nfor (i = 1; i < = 5, i + +)\n{\nprint f (\"%d\", i);\n}\n}"
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae98ae",
@@ -60427,7 +60812,10 @@
     "correctAnswer": "চতুর্থ প্রজন্মের ভাষা",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_352",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১২ ও ১১৩ নং প্রশ্নের উত্তর দাও:\nমীম একটি কম্পিউটার প্রোগ্রাম SQL ব্যবহার করে ইংরেজিতে ডেভেলোপ করল যা মানুষ সহজে বুঝতে পারে এবং তা কোনো কম্পিউটারের উপর নির্ভরশীল নয়।"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba7c",
@@ -60475,7 +60863,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "প্রোগ্রামটি অনুবাদ করার জন্য যে অনুবাদকে প্রোগ্রামের প্রয়োজন–\ni. অ্যাসেম্বলার\nii. কম্পাইলার\niii. ইন্টার প্রেটার\nনিচের কোনটি সঠিক?",
+    "question": "প্রোগ্রামটি অনুবাদ করার জন্য যে অনুবাদক প্রোগ্রামের প্রয়োজন–\ni. অ্যাসেম্বলার\nii. কম্পাইলার\niii. ইন্টার প্রেটার\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -60486,7 +60874,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_352",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১২ ও ১১৩ নং প্রশ্নের উত্তর দাও:\nমীম একটি কম্পিউটার প্রোগ্রাম SQL ব্যবহার করে ইংরেজিতে ডেভেলোপ করল যা মানুষ সহজে বুঝতে পারে এবং তা কোনো কম্পিউটারের উপর নির্ভরশীল নয়।"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba7d",
@@ -60545,7 +60936,10 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_354",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১৪ ও ১১৫ নং প্রশ্নের উত্তর দাও:\n{\nchar name [ ? ];\nint K, length;\nscanf (\"% S\", name);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba7e",
@@ -60604,7 +60998,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_354",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১১৪ ও ১১৫ নং প্রশ্নের উত্তর দাও:\n{\nchar name [ ? ];\nint K, length;\nscanf (\"% S\", name);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba7f",
@@ -60652,15 +61049,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "সে স্টেটমেন্টের সাহায্যে উপাত্ত প্রদান করা হয় তাকে কী বলে?",
+    "question": "যে স্টেটমেন্টের সাহায্যে উপাত্ত প্রদান করা হয় তাকে কী বলে?",
     "image": "",
     "options": [
-      "আউটপুপ স্টেটমেন্ট",
+      "আউটপুট স্টেটমেন্ট",
       "ইনপুট স্টেটমেন্ট",
       "কন্ট্রোল স্টেটমেন্ট",
       "ব্রাঞ্চিং স্টেটমেন্ট"
     ],
-    "correctAnswer": "আউটপুপ স্টেটমেন্ট",
+    "correctAnswer": "আউটপুট স্টেটমেন্ট",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
     "__v": 0
@@ -60899,7 +61296,10 @@
     "correctAnswer": "36",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_360",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে ১১৬ ও ১১৭ নং প্রশ্নের উত্তর দাও:\n#include < stdio.h>\nint main ( )\n{\nint sum = 0;\nint i = 1;\nwhile (i < = 8) {\nsum = sum + i;\ni++\n}\nprint f (\"%d\", sum);\nreturn 0;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba84",
@@ -60958,7 +61358,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_360",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে ১১৬ ও ১১৭ নং প্রশ্নের উত্তর দাও:\n#include < stdio.h>\nint main ( )\n{\nint sum = 0;\nint i = 1;\nwhile (i < = 8) {\nsum = sum + i;\ni++\n}\nprint f (\"%d\", sum);\nreturn 0;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba85",
@@ -61017,7 +61420,10 @@
     "correctAnswer": "১১",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_362",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে এবং নং প্রশ্নের উত্তর দাও:\n#include<studio.h>\nint main ( )\n{\nint p;\nfor (p = 0; p<= 10; p++)\n{\nprintf (\"\\n DHAKA\");\n}\nreturn 0;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba86",
@@ -61076,7 +61482,10 @@
     "correctAnswer": "p = 1, p = p + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_362",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড়ে এবং নং প্রশ্নের উত্তর দাও:\n#include<studio.h>\nint main ( )\n{\nint p;\nfor (p = 0; p<= 10; p++)\n{\nprintf (\"\\n DHAKA\");\n}\nreturn 0;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba87",
@@ -61135,7 +61544,10 @@
     "correctAnswer": "15",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_364",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain( )\n{\nint n, i, s;\nscanf(\"%d\", &n);\ns = 0;\nfor(i=1; i=<n; i=i+1)\ns = s+i\nprintf(\"%d\", s);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba88",
@@ -61194,7 +61606,10 @@
     "correctAnswer": "s = s + i * i;",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_364",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ১২০ ও ১২১ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain( )\n{\nint n, i, s;\nscanf(\"%d\", &n);\ns = 0;\nfor(i=1; i=<n; i=i+1)\ns = s+i\nprintf(\"%d\", s);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba89",
@@ -61253,7 +61668,10 @@
     "correctAnswer": "0",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_366",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে ১২২ ও ১২৩ নং প্রশ্নের উত্তর দাও:\n#include < stdio.h>\nmain ( )\n{\nint a, b,\nb = 50;\na = b% 25;\nprintf (\"%d\", a);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba8a",
@@ -61312,7 +61730,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_366",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে ১২২ ও ১২৩ নং প্রশ্নের উত্তর দাও:\n#include < stdio.h>\nmain ( )\n{\nint a, b,\nb = 50;\na = b% 25;\nprintf (\"%d\", a);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba8b",
@@ -61430,7 +61851,10 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_369",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba8d",
@@ -61489,7 +61913,10 @@
     "correctAnswer": "b = a  + 5",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_369",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba8e",
@@ -61548,7 +61975,10 @@
     "correctAnswer": "২১",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.083Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_371",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে এবং ১২৫ ও ১২৬ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( ){\nint i, s = 0;\nfor (i = 1; i < = 6; i++)\n{\ns = s + i;\n}\nprintf (\"%d\", s);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba8f",
@@ -61607,7 +62037,10 @@
     "correctAnswer": "i = 2, i = i + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_371",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে এবং ১২৫ ও ১২৬ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( ){\nint i, s = 0;\nfor (i = 1; i < = 6; i++)\n{\ns = s + i;\n}\nprintf (\"%d\", s);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba90",
@@ -61668,9 +62101,9 @@
     "createdAt": "2026-11-08T06:25:58.084Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৪১ ও ১৪২ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);",
+    "uddipokGroup": "grp_ch5_369",
+    "uddipokOrder": 3
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba91",
@@ -61729,7 +62162,10 @@
     "correctAnswer": "২",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_374",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ও ১২৯ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( )\n{\nint m\nprintf(\"Enter your marks\");\nscanf(\"%d\", & m);\nprintf(\"%d\", & m);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba92",
@@ -61788,7 +62224,10 @@
     "correctAnswer": "printf(\"%d, & m);",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_374",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ও ১২৯ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( )\n{\nint m\nprintf(\"Enter your marks\");\nscanf(\"%d\", & m);\nprintf(\"%d\", & m);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba93",
@@ -61847,7 +62286,10 @@
     "correctAnswer": "৩",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_376",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৩০ ও ১৩১ নং প্রশ্নের উত্তর দাও:\nfor (c = 2; c < = 10; c = c + 2)\n(printf(\"ICT\");\nif (c = = 6)\nbreak; }"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba94",
@@ -61906,7 +62348,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_376",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৩০ ও ১৩১ নং প্রশ্নের উত্তর দাও:\nfor (c = 2; c < = 10; c = c + 2)\n(printf(\"ICT\");\nif (c = = 6)\nbreak; }"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba95",
@@ -61965,7 +62410,10 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_378",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৭২ ও ৩৭৩ নং প্রশ্নের উত্তর দাও:\nfor (i = 1; i < = 10; i = i + 2)\n{\nprintf(\"ICT\");\nif (i = = 7)\nbreak;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba96",
@@ -62024,7 +62472,10 @@
     "correctAnswer": "৫",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_378",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৭২ ও ৩৭৩ নং প্রশ্নের উত্তর দাও:\nfor (i = 1; i < = 10; i = i + 2)\n{\nprintf(\"ICT\");\nif (i = = 7)\nbreak;\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba97",
@@ -62083,7 +62534,10 @@
     "correctAnswer": "10",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_380",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৭৪ ও ৩৭৫ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( )\n{\nint a, s = 0;\nfor (a = 1; a < 5;a ++)\ns = s + a;\nprintf(\"%d\", s).\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba98",
@@ -62142,7 +62596,10 @@
     "correctAnswer": "a = 2, a = a + 2",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_380",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৭৪ ও ৩৭৫ নং প্রশ্নের উত্তর দাও:\n#include <stdio.h>\nmain ( )\n{\nint a, s = 0;\nfor (a = 1; a < 5;a ++)\ns = s + a;\nprintf(\"%d\", s).\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba99",
@@ -62201,7 +62658,10 @@
     "correctAnswer": "ভেরিয়েবল",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_382",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৩৬ ও ১৩৭ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ()\n{\nfloat r’\nprintf(\"Enter your GPA\") ;\nscanf(\"%d\", & r);\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9a",
@@ -62262,9 +62722,9 @@
     "createdAt": "2026-11-08T06:25:58.084Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৩৬ ও ১৩৭ নং প্রশ্নের উত্তর দাও:\n#include<stdio.h>\nmain ()\n{\nfloat r’\nprintf(\"Enter your GPA\") ;\nscanf(\"%d\", & r);\n}",
+    "uddipokGroup": "grp_ch5_382",
+    "uddipokOrder": 2
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9b",
@@ -62315,7 +62775,7 @@
     "question": "উদ্দীপকটি পড়ে এবং ৩৭৮ ও ৩৭৯ নং প্রশ্নের উত্তর দাও:\nজেরি সি ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর দুটি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।\nউদ্দীপকে উদ্ভূত সমস্যার কারণ কোনটি?",
     "image": "",
     "options": [
-      "সঠিক হেডার ফাইল উলেস্নখ না করা",
+      "সঠিক হেডার ফাইল উল্লেখ না করা",
       "ইনপুটে ভগ্নাংশ সংখ্যা প্রদান করা",
       "আউটপুট ফাংশনে ভুল চলক ঘোষণা করা",
       "প্রয়োজনীয় চলক ঘোষণা না করা"
@@ -62323,7 +62783,10 @@
     "correctAnswer": "আউটপুট ফাংশনে ভুল চলক ঘোষণা করা",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_384",
+    "uddipokOrder": 1,
+    "context_stem": "উদ্দীপকটি পড়ে এবং ৩৭৮ ও ৩৭৯ নং প্রশ্নের উত্তর দাও:\nজেরি সি ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর দুটি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9c",
@@ -62382,7 +62845,10 @@
     "correctAnswer": "ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_384",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপকটি পড়ে এবং ৩৭৮ ও ৩৭৯ নং প্রশ্নের উত্তর দাও:\nজেরি সি ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর দুটি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9d",
@@ -62441,7 +62907,10 @@
     "correctAnswer": "i ও ii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_386",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\n# include <conio.h>\nmain ( )\nint a, b, c;\nprintf(“Enter Value : “);\nscan f (“,%d%d”, &a, &b, &c);\nc = a + b;\nprintf(“\\nc = %d”, c);\ngetch ( );"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9e",
@@ -62500,7 +62969,10 @@
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_386",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ১৪৩ ও ১৪৪ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\n# include <conio.h>\nmain ( )\nint a, b, c;\nprintf(“Enter Value : “);\nscan f (“,%d%d”, &a, &b, &c);\nc = a + b;\nprintf(“\\nc = %d”, c);\ngetch ( );"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba9f",
@@ -62559,7 +63031,10 @@
     "correctAnswer": "Primary",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_388",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় ৩৮২ ও ৩৮৩ নং প্রশ্নের উত্তর দাও:\nmain ( )\n{\nint n’\nscanf(\"%d\", &n);\nprintf (\"%d\", sqrt (n)),\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa0",
@@ -62618,7 +63093,10 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.084Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_388",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকটি পড় ৩৮২ ও ৩৮৩ নং প্রশ্নের উত্তর দাও:\nmain ( )\n{\nint n’\nscanf(\"%d\", &n);\nprintf (\"%d\", sqrt (n)),\n}"
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa1",
@@ -62736,7 +63214,10 @@
     "correctAnswer": "৪",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_391",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৮৫ ও ৩৮৬ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);"
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa3",
@@ -62797,9 +63278,9 @@
     "createdAt": "2026-11-08T06:25:58.085Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "নিচের উদ্দীপকটি পড় এবং ৩৮৫ ও ৩৮৬ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\nmain ( )\nint a =3, b;\nb = + + a\nPrintf(\"%d\", b);",
+    "uddipokGroup": "grp_ch5_391",
+    "uddipokOrder": 2
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa4",
@@ -62858,7 +63339,10 @@
     "correctAnswer": "55",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_393",
+    "uddipokOrder": 1,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ৩৮৭ ও ৩৮৮ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\n# include <conio.h>\nvoid main()\n{\nint n, i, s;\nscanf(\"%d\", & n);\ns = o\nfor (i = 1; i < = n; i ++)\ns = s + i;\nprintf (\"%d\", s);\ngetch ( );"
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa5",
@@ -62916,7 +63400,10 @@
     "correctAnswer": "s = s + i*i",
     "explanation": "",
     "createdAt": "2026-11-08T06:25:58.085Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch5_393",
+    "uddipokOrder": 2,
+    "context_stem": "নিচের উদ্দীপকের আলোকে ৩৮৭ ও ৩৮৮ নং প্রশ্নের উত্তর দাও:\n# include <stdio.h>\n# include <conio.h>\nvoid main()\n{\nint n, i, s;\nscanf(\"%d\", & n);\ns = o\nfor (i = 1; i < = n; i ++)\ns = s + i;\nprintf (\"%d\", s);\ngetch ( );"
   },
   {
     "_id": "6b0fff6ce4d0faf3032ebaa6",
@@ -63081,7 +63568,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "C ভাষায় লেখা প্রোগ্রাম কীসের সহায্যে মেশিন কোডে রূপান্তরিত হয়?",
+    "question": "C ভাষায় লেখা প্রোগ্রাম কীসের সাহায্যে মেশিন কোডে রূপান্তরিত হয়?",
     "image": "",
     "options": [
       "এডিটর",
@@ -63139,7 +63626,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোনটি সোর্স কোডকে এক লইন করে মেশিন কোডে রূপান্তর করে?",
+    "question": "কোনটি সোর্স কোডকে এক লাইন করে মেশিন কোডে রূপান্তর করে?",
     "image": "",
     "options": [
       "কম্পাইলার",

@@ -3648,7 +3648,7 @@ async function updateAllCardProgressRings() {
             { id: '1', statId: 'ch-stat-1', ratio: 'ring-ratio-ch-1', pct: 'ring-pct-ch-1', fill: 'ring-fill-ch-1', fallbackTotal: 351 },
             { id: '2', statId: 'ch-stat-2', ratio: 'ring-ratio-ch-2', pct: 'ring-pct-ch-2', fill: 'ring-fill-ch-2', fallbackTotal: 408 },
             { id: '3.1', statId: 'ch-stat-3-1', ratio: 'ring-ratio-ch-3-1', pct: 'ring-pct-ch-3-1', fill: 'ring-fill-ch-3-1', fallbackTotal: 217 },
-            { id: '3.2', statId: 'ch-stat-3-2', ratio: 'ring-ratio-ch-3-2', pct: 'ring-pct-ch-3-2', fill: 'ring-fill-ch-3-2', fallbackTotal: 288 },
+            { id: '3.2', statId: 'ch-stat-3-2', ratio: 'ring-ratio-ch-3-2', pct: 'ring-pct-ch-3-2', fill: 'ring-fill-ch-3-2', fallbackTotal: 287 },
             { id: '4', statId: 'ch-stat-4', ratio: 'ring-ratio-ch-4', pct: 'ring-pct-ch-4', fill: 'ring-fill-ch-4', fallbackTotal: 305 },
             { id: '5', statId: 'ch-stat-5', ratio: 'ring-ratio-ch-5', pct: 'ring-pct-ch-5', fill: 'ring-fill-ch-5', fallbackTotal: 402 },
             { id: '6', statId: 'ch-stat-6', ratio: 'ring-ratio-ch-6', pct: 'ring-pct-ch-6', fill: 'ring-fill-ch-6', fallbackTotal: 187 }
