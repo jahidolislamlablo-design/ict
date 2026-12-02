@@ -30,6 +30,20 @@ document.addEventListener('DOMContentLoaded', () => {
  * ব্যাকএন্ড এপিআই বেস URL নির্ধারণ
  * লাইভ সার্ভার (৫৫০০), লোকালহোস্ট (৩০০০/৫০০), ফাইল বা গিটহাব পেজ সব জায়গা থেকেই ব্যাকএন্ড যুক্ত থাকবে
  */
+const CLOUD_AUTH_API_URL = 'https://hscict.onrender.com';
+
+async function fetchJsonWithTimeout(url, options = {}, timeoutMs = 25000) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+        const response = await fetch(url, { ...options, signal: controller.signal });
+        const data = await response.json().catch(() => null);
+        return { response, data };
+    } finally {
+        clearTimeout(timeoutId);
+    }
+}
+
 function getAuthApiBaseUrl() {
     // ১. কাস্টম লাইভ ব্যাকএন্ড URL (যদি কনফিগার করা থাকে)
     const liveApi = localStorage.getItem('ICT_LIVE_API_URL');
@@ -526,20 +540,13 @@ async function handleCreateAccount(e) {
     let savedUser = null;
     const baseUrl = getAuthApiBaseUrl();
 
-    // ১. ব্যাকএন্ডে রেজিস্ট্রেশন রিকোয়েস্ট পাঠানো (সর্বদাই চেষ্টা করবে)
+    // ১. ব্যাকএন্ডে রেজিস্ট্রেশন রিকোয়েস্ট পাঠানো (Render cold start এর জন্য ২৫ সেকেন্ড টাইমআউট)
     try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 7000);
-
-        const response = await fetch(`${baseUrl}/api/auth/register`, {
+        const { response, data } = await fetchJsonWithTimeout(`${baseUrl}/api/auth/register`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload),
-            signal: controller.signal
-        });
-        clearTimeout(timeoutId);
-
-        const data = await response.json().catch(() => null);
+            body: JSON.stringify(payload)
+        }, 25000);
 
         if (!response.ok) {
             const errorMsg = (data && data.message) || 'এই ইমেইল বা নম্বর দিয়ে ইতিমধ্যে একাউন্ট রয়েছে!';
@@ -557,7 +564,25 @@ async function handleCreateAccount(e) {
             if (data.token) localStorage.setItem('ict_auth_token', data.token);
         }
     } catch (netErr) {
-        console.warn('Backend register request failed or timed out, fallback to local storage:', netErr.message);
+        console.warn('Backend register request failed or timed out, trying cloud fallback:', netErr.message);
+    }
+
+    // ১.১ যদি পিসি localhost থেকে একাউন্ট খোলা হয়, তাহলে ক্লাউড সার্ভারেও (Render) সিঙ্ক করা যাতে মোবাইল থেকেও লগইন করা যায়
+    if (baseUrl !== CLOUD_AUTH_API_URL) {
+        try {
+            const { response: cloudRes, data: cloudData } = await fetchJsonWithTimeout(`${CLOUD_AUTH_API_URL}/api/auth/register`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            }, 15000);
+            if (!backendSuccess && cloudRes && cloudRes.ok && cloudData && cloudData.success) {
+                backendSuccess = true;
+                savedUser = cloudData.user;
+                if (cloudData.token) localStorage.setItem('ict_auth_token', cloudData.token);
+            }
+        } catch (cloudSyncErr) {
+            console.warn('Cloud mirror registration skipped/offline:', cloudSyncErr.message);
+        }
     }
 
     // ২. লোকাল রেজিস্ট্রি আপডেট (GitHub Pages ও অফলাইন ফলব্যাক)
@@ -568,7 +593,7 @@ async function handleCreateAccount(e) {
 
     // যদি ব্যাকএন্ড অফলাইনে থাকে তবে লোকাল ডুপ্লিকেট চেক
     if (!backendSuccess) {
-        const existing = accounts.find(a => a.emailOrNumber === emailOrNumber);
+        const existing = accounts.find(a => normalizeAccountIdentifier(a.emailOrNumber || a.email || '') === normEmailOrNumber);
         if (existing) {
             setAuthAlert('এই ইমেইল বা নম্বর দিয়ে ইতিমধ্যে অ্যাকাউন্ট রয়েছে! অনুগ্রহ করে লগইন করুন।', 'error', 'signup');
             if (submitBtn) {
@@ -582,8 +607,8 @@ async function handleCreateAccount(e) {
     // স্টুডেন্ট প্রোফাইল অবজেক্ট তৈরি
     const profile = {
         name: (savedUser && savedUser.name) || fullName,
-        email: (savedUser && savedUser.emailOrNumber) || emailOrNumber,
-        emailOrNumber: (savedUser && savedUser.emailOrNumber) || emailOrNumber,
+        email: (savedUser && savedUser.emailOrNumber) || normEmailOrNumber,
+        emailOrNumber: (savedUser && savedUser.emailOrNumber) || normEmailOrNumber,
         college: (savedUser && savedUser.college) || payload.college,
         hsc_batch: (savedUser && savedUser.hscYear) || payload.hscYear,
         batch: (savedUser && savedUser.hscYear) || payload.hscYear,
@@ -598,13 +623,13 @@ async function handleCreateAccount(e) {
     localStorage.setItem('ict_is_logged_in', 'true');
 
     // লোকাল অ্যাকাউন্টেও সংরক্ষণ
-    accounts = accounts.filter(a => a.emailOrNumber !== emailOrNumber);
+    accounts = accounts.filter(a => normalizeAccountIdentifier(a.emailOrNumber || a.email || '') !== normEmailOrNumber);
     accounts.push({
         name: profile.name,
-        emailOrNumber: emailOrNumber,
+        emailOrNumber: normEmailOrNumber,
         college: profile.college,
         hscYear: profile.hscYear,
-        password: password,
+        password: normPass,
         avatar: profile.avatar
     });
     localStorage.setItem('ict_registered_accounts', JSON.stringify(accounts));
@@ -675,6 +700,7 @@ async function handleLogin(e) {
     }
 
     let loggedInUser = null;
+    let backendErrorMsg = '';
     const baseUrl = getAuthApiBaseUrl();
 
     const normInput = emailOrNumber.includes('@') 
@@ -682,38 +708,64 @@ async function handleLogin(e) {
         : normalizeBanglaDigits(emailOrNumber).replace(/[\s\-\(\)\+]/g, '').replace(/^880/, '0');
     const normPass = normalizeBanglaDigits(password);
 
-    // ১. ব্যাকএন্ডের মাধ্যমে অথেনটিকেশন যাচাইকরণ
+    // ১. ব্যাকএন্ডের মাধ্যমে অথেনটিকেশন যাচাইকরণ (Render cold start সহ ২৫ সেকেন্ড পর্যন্ত অপেক্ষা করবে)
     try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 7000);
-
-        const response = await fetch(`${baseUrl}/api/auth/login`, {
+        const { response, data } = await fetchJsonWithTimeout(`${baseUrl}/api/auth/login`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ emailOrNumber: normInput, password: normPass }),
-            signal: controller.signal
-        });
-        clearTimeout(timeoutId);
-
-        const data = await response.json().catch(() => null);
+            body: JSON.stringify({ emailOrNumber: normInput, password: normPass })
+        }, 25000);
 
         if (response.ok && data && data.success) {
             loggedInUser = data.user;
             if (data.token) localStorage.setItem('ict_auth_token', data.token);
         } else if (response.status === 400 || response.status === 401 || (data && data.message)) {
             const msg = (data && data.message) || 'ভুল ইমেইল/নম্বর অথবা পাসওয়ার্ড!';
-            setAuthAlert(msg, 'error', 'login');
-            if (submitBtn) {
-                submitBtn.disabled = false;
-                submitBtn.innerText = 'Login';
+            // পাসওয়ার্ড ভুল হলে সরাসরি থেমে যাবে; শুধু "খুঁজে পাওয়া যায়নি" হলে ক্লাউড/অফলাইন ফলব্যাক চেক করবে
+            if (msg.includes('ভুল পাসওয়ার্ড') || response.status === 401) {
+                setAuthAlert(msg, 'error', 'login');
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = 'Login';
+                }
+                return;
             }
-            return; // ভুল হলে লগইন বন্ধ!
+            backendErrorMsg = msg;
         }
     } catch (netErr) {
-        console.warn('Backend login network error, fallback to local storage:', netErr.message);
+        console.warn('Backend login network error, checking cloud/local fallback:', netErr.message);
     }
 
-    // ২. ফলব্যাক চেক (GitHub Pages বা ডাটাবেজ students.json ও লোকাল রেজিস্ট্রি)
+    // ১.১ যদি পিসি localhost-এ না পাওয়া যায়, তাহলে Render ক্লাউড ব্যাকএন্ডেও চেক করবে
+    if (!loggedInUser && baseUrl !== CLOUD_AUTH_API_URL) {
+        try {
+            const { response: cRes, data: cData } = await fetchJsonWithTimeout(`${CLOUD_AUTH_API_URL}/api/auth/login`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ emailOrNumber: normInput, password: normPass })
+            }, 20000);
+            if (cRes.ok && cData && cData.success) {
+                loggedInUser = cData.user;
+                if (cData.token) localStorage.setItem('ict_auth_token', cData.token);
+                // লোকাল ব্যাকএন্ডেও সিঙ্ক করে রাখি যাতে পরবর্তীতে অফলাইন/লোকালে কাজ করে
+                fetch(`${baseUrl}/api/auth/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ ...loggedInUser, emailOrNumber: loggedInUser.emailOrNumber || normInput, password: normPass }),
+                    keepalive: true
+                }).catch(() => {});
+            } else if (cData && cData.message && cData.message.includes('ভুল পাসওয়ার্ড')) {
+                setAuthAlert(cData.message, 'error', 'login');
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = 'Login';
+                }
+                return;
+            }
+        } catch (cErr) {}
+    }
+
+    // ২. ফলব্যাক চেক (GitHub Pages বা ডাটাবেজ students.json ও লোকাল/ক্লাউড রেজিস্ট্রি)
     if (!loggedInUser) {
         let allAccounts = [];
 
@@ -762,7 +814,7 @@ async function handleLogin(e) {
         }
 
         if (!matchedAccount) {
-            setAuthAlert('এই ইমেইল বা নম্বর দিয়ে কোনো অ্যাকাউন্ট পাওয়া যায় নি! সঠিক তথ্য দিন অথবা Create Account করুন।', 'error', 'login');
+            setAuthAlert(backendErrorMsg || 'এই ইমেইল বা নম্বর দিয়ে কোনো অ্যাকাউন্ট খুঁজে পাওয়া যায়নি! সঠিক তথ্য দিন অথবা নতুন একাউন্ট তৈরি করুন।', 'error', 'login');
             if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.innerText = 'Login';
@@ -784,13 +836,24 @@ async function handleLogin(e) {
         loggedInUser = {
             id: matchedAccount._id || ('user_' + Date.now()),
             name: matchedAccount.name,
-            emailOrNumber: matchedAccount.emailOrNumber || matchedAccount.email || emailOrNumber,
+            emailOrNumber: matchedAccount.emailOrNumber || matchedAccount.email || normInput,
             college: matchedAccount.college || 'এইচএসসি পরীক্ষার্থী',
             hscYear: matchedAccount.hscYear || 'HSC 2026',
             avatar: matchedAccount.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
             points: matchedAccount.points !== undefined ? matchedAccount.points : 25,
             testsCompleted: matchedAccount.testsCompleted || 0
         };
+
+        // ফলব্যাক থেকে রিকভার করা একাউন্টটি ব্যাকএন্ডেও স্থায়ীভাবে সিঙ্ক করে দেই যাতে পরবর্তী সব ডিভাইস সরাসরি সার্ভারে পায়
+        const syncRegisterUrls = baseUrl === CLOUD_AUTH_API_URL ? [baseUrl] : [baseUrl, CLOUD_AUTH_API_URL];
+        syncRegisterUrls.forEach(u => {
+            fetch(`${u}/api/auth/register`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...loggedInUser, password: cleanPass }),
+                keepalive: true
+            }).catch(() => {});
+        });
 
         // লোকাল স্টোরেজেও ক্যাশ করে রাখি যাতে পরবর্তীতে দ্রুত কাজ করে
         try {
@@ -881,34 +944,52 @@ async function handleResetPassword(e) {
 
     let resetDone = false;
     const baseUrl = getAuthApiBaseUrl();
+    const normResetInput = emailOrNumber.includes('@')
+        ? emailOrNumber.toLowerCase().trim()
+        : normalizeBanglaDigits(emailOrNumber).replace(/[\s\-\(\)\+]/g, '').replace(/^880/, '0');
+    const normNewPass = normalizeBanglaDigits(newPassword);
 
     // ১. ব্যাকএন্ডে রিসেট রিকোয়েস্ট পাঠানো
     try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 7000);
-
-        const response = await fetch(`${baseUrl}/api/auth/reset-password`, {
+        const { response, data } = await fetchJsonWithTimeout(`${baseUrl}/api/auth/reset-password`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ emailOrNumber, newPassword }),
-            signal: controller.signal
-        });
-        clearTimeout(timeoutId);
-
-        const data = await response.json().catch(() => null);
+            body: JSON.stringify({ emailOrNumber: normResetInput, newPassword: normNewPass })
+        }, 25000);
 
         if (response.ok && data && data.success) {
             resetDone = true;
         } else if (response.status === 404 || response.status === 400 || (data && data.message)) {
-            setAuthAlert((data && data.message) || 'কোনো অ্যাকাউন্ট পাওয়া যায়নি!', 'error', 'forgot');
-            if (submitBtn) {
-                submitBtn.disabled = false;
-                submitBtn.innerText = 'RESET PASSWORD';
+            if (baseUrl !== CLOUD_AUTH_API_URL) {
+                try {
+                    const { response: cRes, data: cData } = await fetchJsonWithTimeout(`${CLOUD_AUTH_API_URL}/api/auth/reset-password`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ emailOrNumber: normResetInput, newPassword: normNewPass })
+                    }, 15000);
+                    if (cRes.ok && cData && cData.success) resetDone = true;
+                } catch (e) {}
             }
-            return;
+            if (!resetDone) {
+                setAuthAlert((data && data.message) || 'কোনো অ্যাকাউন্ট পাওয়া যায়নি!', 'error', 'forgot');
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = 'RESET PASSWORD';
+                }
+                return;
+            }
         }
     } catch (err) {
         console.warn('Backend reset password network error:', err.message);
+    }
+
+    if (resetDone && baseUrl !== CLOUD_AUTH_API_URL) {
+        fetch(`${CLOUD_AUTH_API_URL}/api/auth/reset-password`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ emailOrNumber: normResetInput, newPassword: normNewPass }),
+            keepalive: true
+        }).catch(() => {});
     }
 
     // ২. লোকাল ও ক্লাউড অ্যাকাউন্ট আপডেট
@@ -1136,7 +1217,7 @@ async function checkServerConnectionStatus() {
 
     try {
         const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 3500);
+        const timeoutId = setTimeout(() => controller.abort(), 20000);
         const res = await fetch(`${baseUrl}/api/health`, { signal: controller.signal });
         clearTimeout(timeoutId);
 

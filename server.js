@@ -1574,6 +1574,14 @@ async function syncDatabaseJson(type = 'all') {
           fs.writeFileSync(path.join(dir, 'students.json'), jsonStr, 'utf8');
         } catch (e) {}
       });
+      try {
+        const hash = crypto.createHash('sha256').update(jsonStr).digest('hex');
+        await mongoose.connection.collection('system_meta').updateOne(
+          { _id: 'students_json_sync' },
+          { $set: { hash, count: allStudents.length, syncedAt: new Date() } },
+          { upsert: true }
+        );
+      } catch (e) {}
     }
 
     if (type === 'all' || type === 'modelTests' || type === 'model_tests') {
@@ -1775,40 +1783,77 @@ async function seedInitialModelTestsIfEmpty() {
   }
 }
 
-// প্রাথমিক শিক্ষার্থী ও ফলাফল সিডিং (যদি ডাটাবেজে পর্যাপ্ত শিক্ষার্থী না থাকে)
+// প্রাথমিক শিক্ষার্থী ও ফলাফল সিডিং (হ্যাশ ভিত্তিক — missing শিক্ষার্থীরা সবসময় সিঙ্ক হবে)
 async function seedInitialStudentsIfEmpty() {
   try {
     if (!isConnected) return;
-    const count = await Student.countDocuments();
     const jsonPath = path.join(__dirname, 'database', 'students.json');
-    if (fs.existsSync(jsonPath)) {
-      const list = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
-      if (Array.isArray(list) && list.length > count) {
-        for (const s of list) {
-          const doc = {
-            name: s.name,
-            emailOrNumber: s.emailOrNumber || '',
-            password: s.password || '',
-            college: s.college || '',
-            hscYear: s.hscYear || 'HSC 2026',
-            avatar: s.avatar || '',
-            points: Number(s.points) || 25,
-            testsCompleted: Number(s.testsCompleted) || 0,
-            isCurrentUser: !!s.isCurrentUser,
-            createdAt: s.createdAt ? new Date(s.createdAt) : new Date(),
-            updatedAt: new Date()
-          };
-          if (s._id && mongoose.Types.ObjectId.isValid(s._id)) {
-            doc._id = new mongoose.Types.ObjectId(s._id);
-          }
-          await Student.updateOne(
-            { $or: [{ name: s.name }, { emailOrNumber: s.emailOrNumber && s.emailOrNumber !== '' ? s.emailOrNumber : '__none__' }] },
-            { $set: doc },
-            { upsert: true }
-          );
-        }
-        console.log(`✅ [Student Seed] শিক্ষার্থীদের MongoDB ডাটাবেজে সিঙ্ক করা হয়েছে!`);
+    if (!fs.existsSync(jsonPath)) return;
+
+    const raw = fs.readFileSync(jsonPath, 'utf8');
+    const currentHash = crypto.createHash('sha256').update(raw).digest('hex');
+    const metaCol = mongoose.connection.collection('system_meta');
+    const metaDoc = await metaCol.findOne({ _id: 'students_json_sync' });
+    const count = await Student.countDocuments();
+
+    if (count > 0 && metaDoc && metaDoc.hash === currentHash) {
+      return;
+    }
+
+    const list = JSON.parse(raw);
+    if (!Array.isArray(list) || list.length === 0) return;
+
+    const deletedSet = getDeletedUsersSet();
+    let syncedCount = 0;
+
+    for (const s of list) {
+      const rawContact = s.emailOrNumber || s.email || '';
+      const normContact = normalizePhoneOrEmail(rawContact);
+      if (normContact && deletedSet.has(normContact.toLowerCase())) continue;
+      if (s._id && deletedSet.has(String(s._id).toLowerCase())) continue;
+
+      let existing = null;
+      if (normContact) {
+        existing = await Student.findOne({
+          $or: [
+            { emailOrNumber: rawContact },
+            { emailOrNumber: normContact }
+          ]
+        });
+      } else if (s.name) {
+        existing = await Student.findOne({ name: s.name });
       }
+
+      if (!existing) {
+        const doc = {
+          name: s.name,
+          emailOrNumber: normContact || rawContact || '',
+          password: s.password || '',
+          college: s.college || '',
+          hscYear: s.hscYear || 'HSC 2026',
+          avatar: s.avatar || '',
+          points: Number(s.points) || 25,
+          testsCompleted: Number(s.testsCompleted) || 0,
+          isCurrentUser: false,
+          createdAt: s.createdAt ? new Date(s.createdAt) : new Date(),
+          updatedAt: new Date()
+        };
+        if (s._id && mongoose.Types.ObjectId.isValid(s._id)) {
+          const idTaken = await Student.exists({ _id: new mongoose.Types.ObjectId(s._id) });
+          if (!idTaken) doc._id = new mongoose.Types.ObjectId(s._id);
+        }
+        await Student.create(doc);
+        syncedCount++;
+      }
+    }
+
+    await metaCol.updateOne(
+      { _id: 'students_json_sync' },
+      { $set: { hash: currentHash, count: list.length, syncedAt: new Date() } },
+      { upsert: true }
+    );
+    if (syncedCount > 0) {
+      console.log(`✅ [Student Seed] ${syncedCount} জন নতুন শিক্ষার্থী MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
     }
   } catch (err) {
     console.warn('seedInitialStudentsIfEmpty warning:', err.message);
@@ -4687,7 +4732,7 @@ app.post('/api/auth/register', async (req, res) => {
 // ৫.১ শিক্ষার্থী অ্যাকাউন্ট ক্লাউড ও লোকাল স্টোরেজ থেকে স্বয়ংক্রিয় সিঙ্ক (Auto Sync Profile)
 app.post('/api/auth/sync-profile', async (req, res) => {
   try {
-    const { name, emailOrNumber, college, hscYear, avatar, points, testsCompleted } = req.body || {};
+    const { name, emailOrNumber, college, hscYear, avatar, points, testsCompleted, password } = req.body || {};
     if (!name || (!emailOrNumber && !name)) {
       return res.status(400).json({ success: false, message: 'শিক্ষার্থীর তথ্য অসম্পূর্ণ' });
     }
@@ -4719,10 +4764,13 @@ app.post('/api/auth/sync-profile', async (req, res) => {
         const initialStats = (req.body && req.body.studyStats && typeof req.body.studyStats === 'object')
           ? mergeStudyStats({}, req.body.studyStats)
           : undefined;
+        const syncRawPass = password && String(password).trim().length >= 4
+          ? normalizeBanglaDigitsServer(String(password).trim())
+          : '12345';
         student = new Student({
           name: cleanName,
           emailOrNumber: normEmailOrNumber || ('student_' + Date.now()),
-          password: await hashPassword('12345'),
+          password: await hashPassword(syncRawPass),
           college: cleanCollege,
           hscYear: cleanHscYear,
           avatar: cleanAvatar,
@@ -4997,12 +5045,26 @@ app.post('/api/auth/reset-password', async (req, res) => {
     }
 
     const cleanInput = emailOrNumber.trim();
+    const normInput = normalizePhoneOrEmail(cleanInput);
     const cleanPass = normalizeBanglaDigitsServer(newPassword.trim());
     const hashedNewPass = await hashPassword(cleanPass);
 
     let student = null;
     if (mongoose.connection.readyState === 1) {
-      student = await Student.findOne({ emailOrNumber: cleanInput });
+      student = await Student.findOne({
+        $or: [
+          { emailOrNumber: cleanInput },
+          { emailOrNumber: normInput },
+          { email: cleanInput },
+          { email: normInput }
+        ]
+      });
+      if (!student && /^\d{10,11}$/.test(normInput)) {
+        const last10 = normInput.slice(-10);
+        student = await Student.findOne({
+          emailOrNumber: { $regex: new RegExp(last10 + '$') }
+        });
+      }
       if (student) {
         student.password = hashedNewPass;
         await student.save();
@@ -5013,7 +5075,11 @@ app.post('/api/auth/reset-password', async (req, res) => {
     const fallbackPath = path.join(__dirname, 'database', 'students.json');
     if (fs.existsSync(fallbackPath)) {
       const list = JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
-      const found = list.find(s => s.emailOrNumber === cleanInput);
+      const found = list.find(s => {
+        const sNorm = normalizePhoneOrEmail(s.emailOrNumber || s.email || '');
+        if (sNorm && (sNorm === normInput || (normInput.length >= 10 && sNorm.endsWith(normInput.slice(-10))))) return true;
+        return s.emailOrNumber === cleanInput || s.email === cleanInput;
+      });
       if (found) {
         found.password = hashedNewPass;
         fs.writeFileSync(fallbackPath, JSON.stringify(list, null, 2), 'utf8');
