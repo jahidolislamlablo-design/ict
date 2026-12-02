@@ -1777,14 +1777,16 @@ function matchesChapter(itemChapter, chapterId) {
         return ic.includes('chapter 6') || ic.includes('৬ষ্ঠ') || ic.includes('ডাটাবেজ') || ic.includes('dbms') || ic.includes('অধ্যায় ৬');
     }
 
-    // Chapter 1
-    if (ch === '1' || ch === '১' || ch.includes('1st') || ch.includes('১ম') || ch.includes('বিশ্ব ও বাংলাদেশ')) {
-        return ic.includes('chapter 1') || ic.includes('১ম') || ic.includes('বিশ্ব ও বাংলাদেশ') || ic.includes('অধ্যায় ১');
+    // Chapter 1 (অংশ হিসেবে থাকা '১ম অংশ' বা Chapter 3 যেন ম্যাচ না হয়)
+    if (ch === '1' || ch === '১' || ch.includes('1st') || ch === '১ম অধ্যায়' || ch.includes('১ম অধ্যায়') || ch.includes('বিশ্ব ও বাংলাদেশ') || ch.includes('তথ্য ও যোগাযোগ')) {
+        return !ic.includes('chapter 3') && !ic.includes('৩য়') && !ic.includes('১ম অংশ') &&
+               (ic.includes('chapter 1') || ic.includes('১ম অধ্যায়') || ic.includes('বিশ্ব ও বাংলাদেশ') || ic.includes('তথ্য ও যোগাযোগ') || ic.includes('অধ্যায় ১'));
     }
 
-    // Chapter 2
-    if (ch === '2' || ch === '২' || ch.includes('2nd') || ch.includes('২য়') || ch.includes('কমিউনিকেশন')) {
-        return ic.includes('chapter 2') || ic.includes('২য়') || ic.includes('কমিউনিকেশন') || ic.includes('অধ্যায় ২');
+    // Chapter 2 (অংশ হিসেবে থাকা '২য় অংশ' বা Chapter 3 যেন ম্যাচ না হয়)
+    if (ch === '2' || ch === '২' || ch.includes('2nd') || ch === '২য় অধ্যায়' || ch.includes('২য় অধ্যায়') || ch.includes('কমিউনিকেশন')) {
+        return !ic.includes('chapter 3') && !ic.includes('৩য়') && !ic.includes('২য় অংশ') &&
+               (ic.includes('chapter 2') || ic.includes('২য় অধ্যায়') || ic.includes('কমিউনিকেশন') || ic.includes('অধ্যায় ২'));
     }
 
     const banglaToEng = { '০':'0', '১':'1', '২':'2', '৩':'3', '৪':'4', '৫':'5', '৬':'6', '৭':'7', '৮':'8', '৯':'9' };
@@ -3640,22 +3642,30 @@ async function updateAllCardProgressRings() {
             return false;
         };
 
-        // 1. Chapter Rings
+        // 1. Chapter Rings & Dynamic Card MCQ Counts
+        const toBnNum = (num) => String(num).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
         const chapterRings = [
-            { id: 1, ratio: 'ring-ratio-ch-1', pct: 'ring-pct-ch-1', fill: 'ring-fill-ch-1', fallbackTotal: 352, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 1') || m.chapter.includes('১ম') || m.chapter.includes('তথ্য ও যোগাযোগ')) },
-            { id: 2, ratio: 'ring-ratio-ch-2', pct: 'ring-pct-ch-2', fill: 'ring-fill-ch-2', fallbackTotal: 243, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 2') || m.chapter.includes('২য়') || m.chapter.includes('কমিউনিকেশন')) },
-            { id: '3.1', ratio: 'ring-ratio-ch-3-1', pct: 'ring-pct-ch-3-1', fill: 'ring-fill-ch-3-1', fallbackTotal: 219, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 3 (১ম') || m.chapter.includes('সংখ্যা পদ্ধতি')) },
-            { id: '3.2', ratio: 'ring-ratio-ch-3-2', pct: 'ring-pct-ch-3-2', fill: 'ring-fill-ch-3-2', fallbackTotal: 283, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 3 (২য়') || m.chapter.includes('ডিজিটাল ডিভাইস')) },
-            { id: 4, ratio: 'ring-ratio-ch-4', pct: 'ring-pct-ch-4', fill: 'ring-fill-ch-4', fallbackTotal: 204, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 4') || m.chapter.includes('৪র্থ') || m.chapter.includes('HTML') || m.chapter.includes('ওয়েব') || m.chapter.includes('ওয়েব')) },
-            { id: 5, ratio: 'ring-ratio-ch-5', pct: 'ring-pct-ch-5', fill: 'ring-fill-ch-5', fallbackTotal: 402, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 5') || m.chapter.includes('৫ম') || m.chapter.includes('প্রোগ্রামিং')) },
-            { id: 6, ratio: 'ring-ratio-ch-6', pct: 'ring-pct-ch-6', fill: 'ring-fill-ch-6', fallbackTotal: 187, match: m => hasCategory(m, 'Chapter Practice') && m.chapter && (m.chapter.includes('Chapter 6') || m.chapter.includes('৬ষ্ঠ') || m.chapter.includes('ডেটাবেজ') || m.chapter.includes('ডাটাবেজ')) }
+            { id: '1', statId: 'ch-stat-1', ratio: 'ring-ratio-ch-1', pct: 'ring-pct-ch-1', fill: 'ring-fill-ch-1', fallbackTotal: 351 },
+            { id: '2', statId: 'ch-stat-2', ratio: 'ring-ratio-ch-2', pct: 'ring-pct-ch-2', fill: 'ring-fill-ch-2', fallbackTotal: 408 },
+            { id: '3.1', statId: 'ch-stat-3-1', ratio: 'ring-ratio-ch-3-1', pct: 'ring-pct-ch-3-1', fill: 'ring-fill-ch-3-1', fallbackTotal: 219 },
+            { id: '3.2', statId: 'ch-stat-3-2', ratio: 'ring-ratio-ch-3-2', pct: 'ring-pct-ch-3-2', fill: 'ring-fill-ch-3-2', fallbackTotal: 284 },
+            { id: '4', statId: 'ch-stat-4', ratio: 'ring-ratio-ch-4', pct: 'ring-pct-ch-4', fill: 'ring-fill-ch-4', fallbackTotal: 305 },
+            { id: '5', statId: 'ch-stat-5', ratio: 'ring-ratio-ch-5', pct: 'ring-pct-ch-5', fill: 'ring-fill-ch-5', fallbackTotal: 402 },
+            { id: '6', statId: 'ch-stat-6', ratio: 'ring-ratio-ch-6', pct: 'ring-pct-ch-6', fill: 'ring-fill-ch-6', fallbackTotal: 187 }
         ];
 
         chapterRings.forEach(ch => {
-            const matching = allMcqs.filter(ch.match);
+            const matching = allMcqs.filter(m => m && m.chapter && matchesChapter(m.chapter, ch.id));
             const total = matching.length > 0 ? matching.length : ch.fallbackTotal;
             const read = matching.filter((m, idx) => isMcqRead(m, idx)).length;
             updateRingUI(ch.ratio, ch.pct, ch.fill, read, total);
+
+            const statEl = document.getElementById(ch.statId);
+            if (statEl) {
+                const cqMatch = (statEl.textContent || '').match(/\|\s*[\d০-৯]+\s*CQ/i);
+                const cqSuffix = cqMatch ? ' ' + cqMatch[0].trim() : '';
+                statEl.innerHTML = `<i class="fa-regular fa-circle-question"></i> ${toBnNum(total)} MCQ${cqSuffix}`;
+            }
         });
 
         // 2. Board Rings (প্রতিটি বোর্ডে স্ট্যান্ডার্ড ২৫টি MCQ প্রশ্ন)

@@ -967,41 +967,6 @@
     "__v": 0
   },
   {
-    "_id": "6aef4900541019a0004afc1a",
-    "serialNo": 5,
-    "categoryTypes": [
-      "Chapter Practice",
-      "Live Exam",
-      "Model Test"
-    ],
-    "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
-    "collegeName": "",
-    "boardName": "",
-    "examYear": "2025",
-    "testPaperName": "",
-    "modelTestNo": "Model Test 48",
-    "question": "সুমেরিয়ান-ব্যবিলিয়ান সংখ্যা পদ্ধতি ছিল",
-    "image": "",
-    "options": [
-      "১০ ভিত্তিক",
-      "১৬ ভিত্তিক",
-      "২০ ভিত্তিক",
-      "৬০ ভিত্তিক"
-    ],
-    "correctAnswer": "৬০ ভিত্তিক",
-    "explanation": "",
-    "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0,
-    "liveExamNo": "Live Exam 48",
-    "modelTestNos": [
-      "Model Test 03",
-      "Live Exam 03",
-      "Model Test 48",
-      "Live Exam 48"
-    ]
-  },
-  {
     "_id": "6aef4900541019a0004afc1b",
     "serialNo": 5,
     "categoryTypes": [
@@ -1036,6 +1001,41 @@
       "Live Exam 48",
       "Model Test 51",
       "Live Exam 51"
+    ]
+  },
+  {
+    "_id": "6aef4900541019a0004afc1a",
+    "serialNo": 5,
+    "categoryTypes": [
+      "Chapter Practice",
+      "Live Exam",
+      "Model Test"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "collegeName": "",
+    "boardName": "",
+    "examYear": "2025",
+    "testPaperName": "",
+    "modelTestNo": "Model Test 48",
+    "question": "সুমেরিয়ান-ব্যবিলিয়ান সংখ্যা পদ্ধতি ছিল",
+    "image": "",
+    "options": [
+      "১০ ভিত্তিক",
+      "১৬ ভিত্তিক",
+      "২০ ভিত্তিক",
+      "৬০ ভিত্তিক"
+    ],
+    "correctAnswer": "৬০ ভিত্তিক",
+    "explanation": "",
+    "createdAt": "2026-11-07T15:51:28.435Z",
+    "__v": 0,
+    "liveExamNo": "Live Exam 48",
+    "modelTestNos": [
+      "Model Test 03",
+      "Live Exam 03",
+      "Model Test 48",
+      "Live Exam 48"
     ]
   },
   {
@@ -3637,8 +3637,8 @@
     "createdAt": "2026-11-04T13:27:53.312Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_001",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac727f",
@@ -3841,9 +3841,9 @@
     "createdAt": "2026-11-04T13:27:53.317Z",
     "liveExamNo": "Live Exam 49",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: সিনথি HTML ব্যবহার করে ওয়েবপেইজ তৈরি করে এবং এক পেইজ থেকে অন্য পেইজ সংযুক্তির জন্য কাজ করে।",
+    "uddipokGroup": "grp_ch4_001",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7280",
@@ -5098,8 +5098,8 @@
     ],
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_002",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7286",
@@ -5307,9 +5307,9 @@
     "createdAt": "2026-11-04T13:27:53.368Z",
     "liveExamNo": "Live Exam 09",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: সুভাষ HTML কোড দিয়ে HSC.jpg নামের একটি ফাইলযুক্ত করে ওয়েবপেজ তৈরি করে। পরবর্তীতে ওয়েবপেজটি সবাইকে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করে।",
+    "uddipokGroup": "grp_ch4_002",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7287",
@@ -6757,8 +6757,8 @@
     "createdAt": "2026-11-04T13:27:53.418Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_003",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac728e",
@@ -6961,9 +6961,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.429Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: <font color = \"Red\" face = \"Arial\" > ICT </font>",
+    "uddipokGroup": "grp_ch4_003",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac728f",
@@ -7604,8 +7604,8 @@
     "createdAt": "2026-11-04T13:27:53.441Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_004",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7292",
@@ -7804,9 +7804,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.446Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: কামাল একজন ওয়েব ডেভেলপার। সে ক্লায়েন্টের জন্য www.allNews.com ওয়েবসাইট তৈরি করেন। ওয়েব সাইটটি ব্যবহার করে দেশ-বিদেশের খবর জানা যায়।",
+    "uddipokGroup": "grp_ch4_004",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7293",
@@ -9881,8 +9881,8 @@
     "createdAt": "2026-11-04T13:27:53.524Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_005",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac729d",
@@ -10090,9 +10090,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.535Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: রফিক ICT ল্যাব ক্লাসে একটি টেবিল তৈরির HTML কোড লিখে ওয়েবসাইট তৈরি করে। ব্রাউজারে প্রদর্শন করে দেখালো টেবিলের লাইন দেখাচ্ছে না। রফিক তার ওয়েবপেজটিকে পাবলিশ করার চিন্তা করলো।",
+    "uddipokGroup": "grp_ch4_005",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac729e",
@@ -10488,7 +10488,7 @@
     "examYear": "2024",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড় এবং ১ ও ২ নং প্রশ্নের উত্তর দাও:\n<P><U><del> HSC Exam </del></U></P>\nউদ্দীপকের আউপুট কোনটি?",
+    "question": "উদ্দীপকটি পড় এবং ১ ও ২ নং প্রশ্নের উত্তর দাও:\n<P><U><del> HSC Exam </del></U></P>\nউদ্দীপকের আউটপুট কোনটি?",
     "image": "",
     "options": [
       "HSC Exam",
@@ -10501,8 +10501,8 @@
     "createdAt": "2026-11-04T13:27:53.544Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_006",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72a0",
@@ -10694,7 +10694,7 @@
     "examYear": "2024",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোডটিতে HSC Exam এর স্থলে Pen.jpg ছবিকে Link Text আকারে উপস্থান করতে নিচের কোন কোডটি ব্যবহৃত হবে?",
+    "question": "কোডটিতে HSC Exam এর স্থলে Pen.jpg ছবিকে Link Text আকারে উপস্থাপন করতে নিচের কোন কোডটি ব্যবহৃত হবে?",
     "image": "",
     "options": [
       "<a href = “www.Pen.Com”> Pen.Jpg </a>",
@@ -10706,9 +10706,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.552Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: <P><U><del> HSC Exam </del></U></P>",
+    "uddipokGroup": "grp_ch4_006",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac72a1",
@@ -12960,8 +12960,8 @@
     "createdAt": "2026-11-04T13:27:53.612Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_007",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ac",
@@ -13158,9 +13158,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.623Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: হাসি HTML ভাষা শিখেছে। বর্তমানে যে ওয়েব পেজে ছবি যুক্ত করা শিখছে।",
+    "uddipokGroup": "grp_ch4_007",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ad",
@@ -15232,8 +15232,8 @@
     ],
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_008",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b7",
@@ -15434,9 +15434,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.690Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: রাসেল html ব্যবহারিক ক্লাসে লিখ <p> <img src = “Picture.jpg” width = “300” height = “200”> </p> কিন্তু আউটপুট তার ফলাফল আসেনি।",
+    "uddipokGroup": "grp_ch4_008",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b8",
@@ -15622,7 +15622,7 @@
     "examYear": "2024",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং ১৫ ও ১৬ নং প্রশ্নের উত্তর দাও:\nদৃশ্যকল্প-১: রুমি কলেজে ভর্তিও আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প-২:\n< html >\n< body >\nCricket board\n< /body >\n</ html >\nদৃশ্যকল্প-১ এ তথ্য প্রযুক্তির কোন সেবাটি গ্রহণ করা হয়েছে?",
+    "question": "নিচের উদ্দীপকটি পড় এবং ১৫ ও ১৬ নং প্রশ্নের উত্তর দাও:\nদৃশ্যকল্প-১: রুমি কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প-২:\n< html >\n< body >\nCricket board\n< /body >\n</ html >\nদৃশ্যকল্প-১ এ তথ্য প্রযুক্তির কোন সেবাটি গ্রহণ করা হয়েছে?",
     "image": "",
     "options": [
       "ওয়েব হোস্টিং",
@@ -15635,8 +15635,8 @@
     "createdAt": "2026-11-04T13:27:53.695Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_009",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac72b9",
@@ -15839,9 +15839,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.706Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: দৃশ্যকল্প-১: রুমি কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প-২:\n< html >\n< body >\nCricket board\n< /body >\n</ html >",
+    "uddipokGroup": "grp_ch4_009",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac72ba",
@@ -21635,7 +21635,7 @@
     "examYear": "2016",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ওপেনিং ট্যাগ থেকে ক্লোজিং ট্যাগ পযর্ন্ত সকল কিছুকে বলে–",
+    "question": "ওপেনিং ট্যাগ থেকে ক্লোজিং ট্যাগ পর্যন্ত সকল কিছুকে বলে–",
     "image": "",
     "options": [
       "টাইটেল",
@@ -21829,7 +21829,7 @@
     "examYear": "2016",
     "testPaperName": "",
     "modelTestNo": "Model Test 52",
-    "question": "ওপেনিং ট্যাগ থেকে ক্লোজিং ট্যাগ পযর্ন্ত সকল কিছুকে কি বলে?",
+    "question": "ওপেনিং ট্যাগ থেকে ক্লোজিং ট্যাগ পর্যন্ত সকল কিছুকে কি বলে?",
     "image": "",
     "options": [
       "ট্যাগ",
@@ -23627,7 +23627,7 @@
     "examYear": "2023",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "HTML কোড <P align = ''center''>ICT</P> এ অ্যাট্রিউিট ভ্যালু কোনটি?",
+    "question": "HTML কোড <P align = ''center''>ICT</P> এ অ্যাট্রিবিউট ভ্যালু কোনটি?",
     "image": "",
     "options": [
       "P",
@@ -24664,14 +24664,18 @@
     "question": "নিচের উদ্দীপকটি দেখ এবং ৩৯ নং প্রশ্নের উত্তর দাও:\n<ul type=''dise''><li>Book</li></ul>\nউদ্দীপকটির আউটপুট হবে–",
     "image": "",
     "options": [
-      "Book",
-      "Book",
-      "Book",
-      "Book"
+      "■ Book",
+      "○ Book",
+      "□ Book",
+      "● Book"
     ],
-    "correctAnswer": "Book",
+    "correctAnswer": "● Book",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:53.926Z"
+    "createdAt": "2026-11-04T13:27:53.926Z",
+    "context_image": "",
+    "context_stem": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0
   },
   {
     "_id": "6ae9741b8dfcb51410ac72e5",
@@ -27440,7 +27444,7 @@
     "examYear": "2019",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "টেবিল সেলের ব্যাকগ্রাউন্ট কালার সুবজ হবে কোন ট্যাগে?",
+    "question": "টেবিল সেলের ব্যাকগ্রাউন্ড কালার সবুজ হবে কোন ট্যাগে?",
     "image": "",
     "options": [
       "<table bgcolor = ''green''>",
@@ -35692,8 +35696,8 @@
     "createdAt": "2026-11-04T13:27:54.496Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_010",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac731c",
@@ -35906,7 +35910,11 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.577Z"
+    "createdAt": "2026-11-04T13:27:54.577Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: কেয়া ও দিয়া প্রায়ই পরস্পরের ওয়েবসাইটে ঢুকে প্রয়োজনীয় তথ্য সংগ্রহ করে। বিষয়টি তাদের কাছে বেশ সময়-সাপেক্ষে বলে মনে হয়। তারা সমস্যাটির কথা তাদের ICT শিক্ষককে জানালে তিনি তাদেরকে এক বিশেষ ধরনের ট্যাগ ব্যবহারের পরামর্শ দেন।",
+    "uddipokGroup": "grp_ch4_010",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac731d",
@@ -36300,7 +36308,11 @@
     "correctAnswer": "Text",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.597Z",
-    "liveExamNo": "Live Exam 49"
+    "liveExamNo": "Live Exam 49",
+    "context_image": "",
+    "context_stem": "",
+    "uddipokGroup": "grp_ch4_011",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac731f",
@@ -36497,7 +36509,11 @@
     ],
     "correctAnswer": "Style",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.604Z"
+    "createdAt": "2026-11-04T13:27:54.604Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: <span style = ''color : red'' > Text </span> []",
+    "uddipokGroup": "grp_ch4_011",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7320",
@@ -36697,8 +36713,8 @@
     "createdAt": "2026-11-04T13:27:54.616Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_012",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7321",
@@ -36894,7 +36910,11 @@
     ],
     "correctAnswer": "ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.634Z"
+    "createdAt": "2026-11-04T13:27:54.634Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: রাজু ইন্টারনেট হতে ছবি ও ফাইল নিজের কম্পিউটারে সংরক্ষণ করে আবার মাঝে মাঝে প্রিন্টও করে।",
+    "uddipokGroup": "grp_ch4_012",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7322",
@@ -37090,8 +37110,8 @@
     "createdAt": "2026-11-04T13:27:54.640Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_013",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7323",
@@ -37292,9 +37312,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.658Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: তমালের তৈরিকৃত ওয়েব পেজটি লোডিং করার পরও ডেটার মান পরিবর্তন করতে পারছে না। এ সমস্যা সমাধানের জন্য তার শিক্ষক তাকে কয়েকটি ভাষা ব্যবহারের পরামর্শ দিলেন।",
+    "uddipokGroup": "grp_ch4_013",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7324",
@@ -37486,8 +37506,8 @@
     "createdAt": "2026-11-04T13:27:54.669Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_014",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7325",
@@ -37680,7 +37700,11 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.685Z"
+    "createdAt": "2026-11-04T13:27:54.685Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: মি. কামাল তার ওয়েব পেজে ইমেজ সংযোজন করলেন। কিন্তু কোনভাবেই ব্রাউজারে তার সংযোজিত ইমেজটি প্রদর্শিত হচ্ছে না।",
+    "uddipokGroup": "grp_ch4_014",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7326",
@@ -37872,8 +37896,8 @@
     "createdAt": "2026-11-04T13:27:54.690Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_015",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7327",
@@ -38068,7 +38092,11 @@
     ],
     "correctAnswer": "center",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.694Z"
+    "createdAt": "2026-11-04T13:27:54.694Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: <p align = ''center'' > Bangladesh </P>",
+    "uddipokGroup": "grp_ch4_015",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7328",
@@ -38265,8 +38293,8 @@
     "createdAt": "2026-11-04T13:27:54.703Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_016",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7329",
@@ -38431,9 +38459,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.715Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: <html><body><font color = ''red'' > HSC Exam </font><body><html>",
+    "uddipokGroup": "grp_ch4_016",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac732a",
@@ -38599,8 +38627,8 @@
     "createdAt": "2026-11-04T13:27:54.720Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_017",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac732b",
@@ -38788,7 +38816,11 @@
     ],
     "correctAnswer": "i ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.733Z"
+    "createdAt": "2026-11-04T13:27:54.733Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: দিদার ও তার বন্ধুরা মিলে একটি ওয়েবসাইট তৈরি করল, যেখানে ওয়েব পেইজসমূহ বহুস্তরে বিন্যস্ত। পরবতীের্ত ওয়েবসাইটটিকে ইন্টারনেটে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করল।",
+    "uddipokGroup": "grp_ch4_017",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac732c",
@@ -38954,8 +38986,8 @@
     "createdAt": "2026-11-04T13:27:54.739Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_018",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac732d",
@@ -39118,7 +39150,11 @@
     ],
     "correctAnswer": "i, ii ও iii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.752Z"
+    "createdAt": "2026-11-04T13:27:54.752Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: নীরব নতুন ওয়েব ডেভেলপারসে HTML ব্যবহার করে ওয়েব পেজ তৈরি করে এবং হাইপারলিঙ্ক এর কাজ করে।",
+    "uddipokGroup": "grp_ch4_018",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac732e",
@@ -39232,37 +39268,6 @@
     "__v": 0
   },
   {
-    "_id": "6aef4900541019a0004afcd7",
-    "serialNo": 193,
-    "categoryTypes": [
-      "Chapter Practice"
-    ],
-    "categoryType": "Chapter Practice",
-    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
-    "collegeName": "",
-    "boardName": "",
-    "examYear": "2025",
-    "testPaperName": "",
-    "modelTestNo": "",
-    "question": "A ও B এর বুলিয়ান যোগফল সিগন্যাল-",
-    "image": "",
-    "options": [
-      "<img src=\"/uploads/images/mcq_ch3_opt_k.png\" style=\"vertical-align:middle; max-height:28px;\">",
-      "<img src=\"/uploads/images/mcq_ch3_opt_l.png\" style=\"vertical-align:middle; max-height:28px;\">",
-      "<img src=\"/uploads/images/mcq_ch3_opt_m.png\" style=\"vertical-align:middle; max-height:28px;\">",
-      "<img src=\"/uploads/images/mcq_ch3_opt_n.png\" style=\"vertical-align:middle; max-height:28px;\">"
-    ],
-    "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_opt_k.png\" style=\"vertical-align:middle; max-height:28px;\">",
-    "explanation": "",
-    "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0,
-    "liveExamNo": "",
-    "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "grp_ch4_extra_001",
-    "uddipokOrder": 1
-  },
-  {
     "_id": "6aeb32daf84660475440e10a",
     "serialNo": 193,
     "categoryTypes": [
@@ -39289,8 +39294,8 @@
     "createdAt": "2026-11-04T13:27:54.759Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_019",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac732f",
@@ -39468,8 +39473,8 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.766Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "grp_ch4_extra_001",
+    "context_stem": "উদ্দীপক: একটি ওয়েবসাইটের ৪ নম্বর পেইজে 300 × 300 সাইজের Pic.jpg নামের একটি ছবি সংযুক্ত রয়েছে। তবে সমস্যা হলো সাইটটির এক পেইজ হতে অন্য পেইজে যাওয়া যাচ্ছে না।",
+    "uddipokGroup": "grp_ch4_019",
     "uddipokOrder": 2
   },
   {
@@ -39817,8 +39822,8 @@
     "createdAt": "2026-11-04T13:27:54.775Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_020",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7332",
@@ -39992,7 +39997,7 @@
     "examYear": "2016",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "দৃশ্যকল্প ২ এর জন্য ব্যবহৃত হতে পারে–\ni. HTML সিনটেক্স\nii. টেক্ট এডিটর\niii. ব্রাউজার সফটওয়্যার\nনিচের কোনটি সঠিক?",
+    "question": "দৃশ্যকল্প ২ এর জন্য ব্যবহৃত হতে পারে–\ni. HTML সিনটেক্স\nii. টেক্সট এডিটর\niii. ব্রাউজার সফটওয়্যার\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -40004,9 +40009,9 @@
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.789Z",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: দৃশ্যকল্প ১ : শুভ কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।\nদৃশ্যকল্প ২ :\n```html\n<html><body>This is first website</body></html>\n```",
+    "uddipokGroup": "grp_ch4_020",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7333",
@@ -40163,7 +40168,7 @@
     "examYear": "2016",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ে ১১৮ ও ১১৯ নং প্রশ্নের উত্তর দাও:\neq \\x(Page–1)→eq \\x(Page–2)→eq \\x(Page–3)  eq \\x(Page–4) eq \\x(Page–5)\nউদ্দীপকের চিত্রটি ওয়েবসাইটের কোন কাঠামোর সাথে মিল রয়েছে?",
+    "question": "উদ্দীপকটি পড়ে ১১৮ ও ১১৯ নং প্রশ্নের উত্তর দাও:\nPage–1→Page–2→Page–3  Page–4 Page–5\nউদ্দীপকের চিত্রটি ওয়েবসাইটের কোন কাঠামোর সাথে মিল রয়েছে?",
     "image": "",
     "options": [
       "হায়ারারকিক্যাল",
@@ -40176,8 +40181,8 @@
     "createdAt": "2026-11-04T13:27:54.793Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_021",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7334",
@@ -40340,7 +40345,7 @@
     "examYear": "2016",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "Page–4 ও Page–5 কে Page–2 এর সাথে যুক্ত করলে–\ni. ওয়েবসাইটের কাঠামো পরিবতীর্ত হবে\nii. নতুন করে HTML কোড লিখতে হবে\niii. মেমোরি স্পেস কম লাগবে\nনিচের কোনটি সঠিক?",
+    "question": "Page–4 ও Page–5 কে Page–2 এর সাথে যুক্ত করলে–\ni. ওয়েবসাইটের কাঠামো পরিবর্তিত হবে\nii. নতুন করে HTML কোড লিখতে হবে\niii. মেমোরি স্পেস কম লাগবে\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -40350,7 +40355,11 @@
     ],
     "correctAnswer": "i ও ii",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.813Z"
+    "createdAt": "2026-11-04T13:27:54.813Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: Page–1→Page–2→Page–3  Page–4 Page–5",
+    "uddipokGroup": "grp_ch4_021",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7335",
@@ -40884,8 +40893,8 @@
     "createdAt": "2026-11-04T13:27:54.836Z",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch4_023",
+    "uddipokOrder": 1
   },
   {
     "_id": "6ae9741b8dfcb51410ac7338",
@@ -41055,7 +41064,11 @@
     ],
     "correctAnswer": "<a> ....... </a>",
     "explanation": "",
-    "createdAt": "2026-11-04T13:27:54.840Z"
+    "createdAt": "2026-11-04T13:27:54.840Z",
+    "context_image": "",
+    "context_stem": "উদ্দীপক: <html><head><title> This is My First Web page <\\title></head><body><h1> This is My Website </h1><P><U> This is My Personal Website</U></P></body></html>",
+    "uddipokGroup": "grp_ch4_023",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae9741b8dfcb51410ac7339",
@@ -41115,6 +41128,38 @@
     "context_stem": "উদ্দীপক: চার বন্ধু ভিন্ন ভিন্ন কোম্পানিতে কর্মকর্তা হিসেবে কর্মরত। এদের অফিসের প্রবেশ পথে কাউকে হাতের আঙুল বা কাউকে সম্পূর্ণ হাত একটি যন্ত্রের ওপর রেখে অফিসে ঢুকতে হয়। কাউকে একটি ক্যামেরার সামনে কয়েক মুহূর্ত রাখতে হয়। এদের প্রত্যেকের দাবি হচ্ছে, অফিসের উপস্থিতি ও নিরাপত্তা নিশ্চিতকরণে স্ব-স্ব অফিসে ব্যবহৃহ পদ্ধতি অধিক কার্যকর।",
     "uddipokGroup": "grp_ch1_031",
     "uddipokOrder": 2
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3445",
+    "serialNo": 204,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব পেজের এড্রেসকে কী বলে?",
+    "options": [
+      "URL",
+      "HTTP",
+      "HTML",
+      "WWW"
+    ],
+    "correctAnswer": "URL",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.850Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3020",
@@ -41252,6 +41297,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_032",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3446",
+    "serialNo": 205,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "IPV6 অ্যাড্রেস কত বিটের?",
+    "options": [
+      "8",
+      "16",
+      "32",
+      "128"
+    ],
+    "correctAnswer": "128",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3021",
@@ -41393,6 +41470,38 @@
     "context_stem": "উদ্দীপক: মিজান বুয়েটে ভর্তির সুযোগ পাওয়ার বিষয়টি ও কলেজের ছবি 3G প্রযুক্তির মাধ্যেমে অতি দ্রুত তার বন্ধু-বান্ধব ও আত্মীয়-স্বজনকে জানায়। তাদের কেউ কেউ ভিডিও কল করে অথবা ফেসবুকে তাকে অভিনন্দন জানায়।",
     "uddipokGroup": "grp_ch1_032",
     "uddipokOrder": 2
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3447",
+    "serialNo": 206,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "https:// এখানে s কী নির্দেশ করে?",
+    "options": [
+      "server",
+      "service",
+      "source",
+      "secure"
+    ],
+    "correctAnswer": "secure",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3022",
@@ -41537,6 +41646,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_033",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3448",
+    "serialNo": 207,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব পেজ আপলোড করার জন্য প্রয়োজন কোনটি?",
+    "options": [
+      "Programming Language সফটওয়্যার",
+      "FTP সফটওয়্যার",
+      "HTTP সফটওয়্যার",
+      "PHP সফটওয়্যার"
+    ],
+    "correctAnswer": "FTP সফটওয়্যার",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3023",
@@ -41688,6 +41829,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3449",
+    "serialNo": 208,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Webpage কি?",
+    "options": [
+      "ওয়েব ডকুমেন্ট",
+      "সফটওয়্যার",
+      "অ্যাপ্লিকেশন",
+      "ইন্টারনেট"
+    ],
+    "correctAnswer": "ওয়েব ডকুমেন্ট",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3024",
     "serialNo": 208,
     "categoryTypes": [
@@ -41829,6 +42002,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_034",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc344a",
+    "serialNo": 209,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "W3C ওয়ার্ল্ড ওয়াইড কনসোর্টিয়াম কত সালে প্রতিষ্ঠিত হয়?",
+    "options": [
+      "১৯৮৯",
+      "১৯৯০",
+      "১৯৯৩",
+      "১৯৯৪"
+    ],
+    "correctAnswer": "১৯৮৯",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3025",
@@ -41980,6 +42185,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc344b",
+    "serialNo": 210,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "www.banbeis.gov.bd এর .gov অংশটির নাম কি?",
+    "options": [
+      "প্রটোকল",
+      "ডোমেইন নেইম",
+      "জেনেরিক ডোমেইন",
+      "কান্ট্রি ডোমেইন"
+    ],
+    "correctAnswer": "জেনেরিক ডোমেইন",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3026",
     "serialNo": 210,
     "categoryTypes": [
@@ -42120,6 +42357,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_035",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc344c",
+    "serialNo": 211,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব পেজ ব্রাউজিং-এর জন্য প্রটোকল কোনটি?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "TCP",
+      "URL"
+    ],
+    "correctAnswer": "HTTP",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.851Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3027",
@@ -42269,6 +42538,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc344d",
+    "serialNo": 212,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "একটি ওয়েবসাইটের বিভিন্ন পেইজে যাওয়ার জন্য, First, Last, Next, Previous এই শব্দগুলোর ব্যবহার করা হয়। ওয়েবসাইটটির গঠন হলো–",
+    "options": [
+      "ওয়েবলিংকড",
+      "সিকুয়েন্সিয়াল",
+      "ট্রি",
+      "হাইব্রিড"
+    ],
+    "correctAnswer": "সিকুয়েন্সিয়াল",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3028",
     "serialNo": 212,
     "categoryTypes": [
@@ -42408,6 +42709,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc344e",
+    "serialNo": 213,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব পেইজে কত ধরনের বিন্যাস ব্যবহৃত হয়?",
+    "options": [
+      "৩",
+      "৪",
+      "৫",
+      "৬"
+    ],
+    "correctAnswer": "৪",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3029",
@@ -42551,6 +42884,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc344f",
+    "serialNo": 214,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোন ওয়েব স্ট্রাকচারে ওয়েব পেইজগুলো পরস্পরের সাথে যুক্ত থাকে?",
+    "options": [
+      "ট্রি",
+      "লিনিয়ার",
+      "ওয়েব লিংকড",
+      "হাইব্রিড"
+    ],
+    "correctAnswer": "ওয়েব লিংকড",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb302a",
     "serialNo": 214,
     "categoryTypes": [
@@ -42691,6 +43056,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3450",
+    "serialNo": 215,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "URL এর প্রথম অংশের নাম কী?",
+    "options": [
+      "হোস্টনেম",
+      "প্রোটোকল",
+      "পাথ",
+      "প্যারামিটার"
+    ],
+    "correctAnswer": "প্রোটোকল",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb302b",
@@ -42838,6 +43235,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3451",
+    "serialNo": 216,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "জেনেরিক ডোমেইন–",
+    "options": [
+      "৩ প্রকার",
+      "৫ প্রকার",
+      "৬ প্রকার",
+      "৭ প্রকার"
+    ],
+    "correctAnswer": "৭ প্রকার",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb302c",
@@ -42990,6 +43419,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3452",
+    "serialNo": 217,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনটি বেসিক ট্যাগ?",
+    "options": [
+      "<img>",
+      "<tr>",
+      "<br>",
+      "<body>"
+    ],
+    "correctAnswer": "<body>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb302d",
     "serialNo": 217,
     "categoryTypes": [
@@ -43134,6 +43595,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3453",
+    "serialNo": 218,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "লাইন ব্রেক এর ট্যাগ–",
+    "options": [
+      "<b>",
+      "<&nbsp>",
+      "<br>",
+      "<p>"
+    ],
+    "correctAnswer": "<br>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb302e",
     "serialNo": 218,
     "categoryTypes": [
@@ -43247,6 +43740,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3454",
+    "serialNo": 219,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "<p>H2O<sup>2</sup></P> কোডটির ফলাফল কেমন হবে?",
+    "options": [
+      "H2O2",
+      "H₂O₂",
+      "H2O₂",
+      "H2O²"
+    ],
+    "correctAnswer": "H2O²",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb302f",
@@ -43367,6 +43892,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3455",
+    "serialNo": 220,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "<link> ট্যাগের কাজ কী?",
+    "options": [
+      "স্টাইল ডেফিনিশন বর্ণনা করা",
+      "ডকুমেন্ট সেকশন নির্ধারণ করা",
+      "রিসোর্স রেফারেন্স নির্ধারণ করা",
+      "পুশ বাটন নির্ধারণ করা"
+    ],
+    "correctAnswer": "রিসোর্স রেফারেন্স নির্ধারণ করা",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3030",
     "serialNo": 220,
     "categoryTypes": [
@@ -43481,6 +44038,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3456",
+    "serialNo": 221,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Behavior = “Scroll” কোনটি তৈরির জন্য ব্যবহৃত হয়?",
+    "options": [
+      "<form>",
+      "<marquee>",
+      "<table>",
+      "<href>"
+    ],
+    "correctAnswer": "<form>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3031",
@@ -43603,6 +44192,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3457",
+    "serialNo": 222,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "aᵇᶜ এর html কোড কোনটি?",
+    "options": [
+      "<sub> a <sup> b <sup> c </sup> </sup> </sup>",
+      "<p> a <sup> b </sup> c </p>",
+      "<p> a <sup> b <sup> c </sup> </sup> </p>",
+      "<a> b <sup> c </sup> </a>"
+    ],
+    "correctAnswer": "<p> a <sup> b <sup> c </sup> </sup> </p>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3032",
     "serialNo": 222,
     "categoryTypes": [
@@ -43717,6 +44338,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3458",
+    "serialNo": 223,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "X=a²+b² সমীকরণটি HTML-এ লেখার জন্য কোন Tag প্রয়োজন?",
+    "options": [
+      "<sup>",
+      "<sub>",
+      "<li>",
+      "<h2>"
+    ],
+    "correctAnswer": "<sup>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3033",
@@ -43843,6 +44496,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3459",
+    "serialNo": 224,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনটি Empty Tag?",
+    "options": [
+      "<b>",
+      "<big>",
+      "<img>",
+      "<ol>"
+    ],
+    "correctAnswer": "<img>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3034",
     "serialNo": 224,
     "categoryTypes": [
@@ -43963,6 +44648,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc345a",
+    "serialNo": 225,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এর মৌলিক ট্যাগ কয়টি?",
+    "options": [
+      "2 টি",
+      "4 টি",
+      "6 টি",
+      "8 টি"
+    ],
+    "correctAnswer": "4 টি",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3035",
     "serialNo": 225,
     "categoryTypes": [
@@ -44073,6 +44790,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc345b",
+    "serialNo": 226,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ট্যাগ কী?",
+    "options": [
+      "এক ধরনের প্রোগ্রাম",
+      "বিশেষ সিনটেক্স",
+      "ওয়েবভিত্তিক সার্ভার",
+      "বিশেষ ডকুমেন্ট"
+    ],
+    "correctAnswer": "বিশেষ সিনটেক্স",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3036",
@@ -44191,6 +44940,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc345c",
+    "serialNo": 227,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "আনুভূমিক লাইন তৈরির ক্ষেত্রে কোনটি সঠিক?",
+    "options": [
+      "<tr>",
+      "<td>",
+      "<li>",
+      "<hr>"
+    ],
+    "correctAnswer": "<hr>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3037",
     "serialNo": 227,
     "categoryTypes": [
@@ -44307,6 +45088,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc345d",
+    "serialNo": 228,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "H₂O এর HTML কোড কোনটি?",
+    "options": [
+      "<H sub>2</sub>O",
+      "H<sub>2</sub>O",
+      "H</sub>2<sub>O",
+      "<H sub2></sub>O"
+    ],
+    "correctAnswer": "H<sub>2</sub>O",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3038",
     "serialNo": 228,
     "categoryTypes": [
@@ -44416,6 +45229,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc345e",
+    "serialNo": 229,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "নতুন প্যারাগ্রাফ ব্যতীত একটি নতুন লাইন লেখার জন্য ব্যবহার করা হয়-",
+    "options": [
+      "<br>",
+      "<break>",
+      "<new-line>",
+      "<return>"
+    ],
+    "correctAnswer": "<br>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3039",
@@ -44554,6 +45399,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc345f",
+    "serialNo": 230,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "A₄ লিখার জন্য HTML ট্যাগ কোনটি?",
+    "options": [
+      "<sup>",
+      "<sub>",
+      "<upper>",
+      "<lower>"
+    ],
+    "correctAnswer": "<sub>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb303a",
     "serialNo": 230,
     "categoryTypes": [
@@ -44666,6 +45543,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3460",
+    "serialNo": 231,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML ফর্মে ড্রপডাউন বক্স তৈরির জন্য নিচের কোন ট্যাগ ব্যবহৃত হয়?",
+    "options": [
+      "<dropdown/>",
+      "<option/>",
+      "<dropbos/>",
+      "<inptdropdown/>"
+    ],
+    "correctAnswer": "<option/>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb303b",
@@ -44781,6 +45690,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3461",
+    "serialNo": 232,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Submit button টি আউটপুট হিসেবে পাওয়ার জন্য সঠিক HTML কোড কোনটি?",
+    "options": [
+      "<input type=“submit”value=“submit”>",
+      "<input type=“text”value=“submit”>",
+      "<input type=“submit”value=“checkbox”>",
+      "<input type=“radio”value=“submit”>"
+    ],
+    "correctAnswer": "<input type=“submit”value=“submit”>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb303c",
@@ -44906,6 +45847,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3462",
+    "serialNo": 233,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "a²+5a³ HTML ভাষায় কি হবে?",
+    "options": [
+      "<sup>a2</sup>+<sup>5a³</sup>",
+      "a<sup>2</sup>+<sup>5a³</sup>",
+      "<sub>a2</sub>+<sub>5a³</sub>",
+      "a<sup>2</sup>+5a<sup>3</sup>"
+    ],
+    "correctAnswer": "a<sup>2</sup>+5a<sup>3</sup>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb303d",
     "serialNo": 233,
     "categoryTypes": [
@@ -45029,6 +46002,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3463",
+    "serialNo": 234,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ডকুমেন্টকে বিভিন্ন সেকশনে বিভক্ত করার জন্য কোন এলিমেন্টটি ব্যবহার করা হয়?",
+    "options": [
+      "<big>",
+      "<div>",
+      "<Sub>",
+      "<Sup>"
+    ],
+    "correctAnswer": "<div>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb303e",
     "serialNo": 234,
     "categoryTypes": [
@@ -45141,6 +46146,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3464",
+    "serialNo": 235,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনটি সাদা রং নির্দেশ করে?",
+    "options": [
+      "#000000",
+      "#FF00FF",
+      "#F0F0F0",
+      "#FFFFFF"
+    ],
+    "correctAnswer": "#FFFFFF",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb303f",
     "serialNo": 235,
     "categoryTypes": [
@@ -45250,6 +46287,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3465",
+    "serialNo": 236,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Start অ্যাট্রিবিউটের মান সব সময় কেমন হবে?",
+    "options": [
+      "অক্ষর",
+      "সংখ্যা",
+      "রোমান সংখ্যা",
+      "যতি চিহ্ন"
+    ],
+    "correctAnswer": "সংখ্যা",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.852Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3040",
@@ -45370,6 +46439,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3466",
+    "serialNo": 237,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "পেইজটি প্রদর্শনের জন্য প্রয়োজনীয় ট্যাগ কোনটি?",
+    "options": [
+      "<ol>",
+      "<ul>",
+      "<dl>",
+      "<dd>"
+    ],
+    "correctAnswer": "<ul>",
+    "explanation": "",
+    "image": "/uploads/images/mcq_ch4_image2.png",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3041",
     "serialNo": 237,
     "categoryTypes": [
@@ -45488,6 +46589,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3467",
+    "serialNo": 238,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এ কালো রঙের কালার কোড কী?",
+    "options": [
+      "# FFFFFF",
+      "# 000000",
+      "# 0FFFF0",
+      "# FF00FF"
+    ],
+    "correctAnswer": "# 000000",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3042",
     "serialNo": 238,
     "categoryTypes": [
@@ -45603,6 +46736,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3468",
+    "serialNo": 239,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML-এ সবুজ রঙের জন্য ব্যবহৃত হেক্সাডেসিমেল কোড কোনটি?",
+    "options": [
+      "#FF0000",
+      "#00FF00",
+      "#FFFFWW",
+      "#FFFFFF"
+    ],
+    "correctAnswer": "#00FF00",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3043",
@@ -45731,6 +46896,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3469",
+    "serialNo": 240,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনো ওয়েব পেজকে একাধিক ভাগে ভাগ করার জন্য কোন ট্যাগ ব্যবহার করা হয়?",
+    "options": [
+      "<frame>",
+      "<frameset>",
+      "<from>",
+      "<framci>"
+    ],
+    "correctAnswer": "<frameset>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3044",
     "serialNo": 240,
     "categoryTypes": [
@@ -45840,6 +47037,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc346a",
+    "serialNo": 241,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এ List সাধারণত কত প্রকার?",
+    "options": [
+      "২",
+      "৩",
+      "৪",
+      "৫"
+    ],
+    "correctAnswer": "৩",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3045",
@@ -45958,6 +47187,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc346b",
+    "serialNo": 242,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ফন্ট ট্যাগের অ্যাট্রিবিউট কয়টি?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6af015f629f22f72f1eb3046",
     "serialNo": 242,
     "categoryTypes": [
@@ -46067,6 +47328,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc346c",
+    "serialNo": 243,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Source এর সংক্ষিপ্ত রূপ কোনটি?",
+    "options": [
+      "Sourc",
+      "Srce",
+      "Src",
+      "Sr"
+    ],
+    "correctAnswer": "Src",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6af015f629f22f72f1eb3047",
@@ -46184,6 +47477,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc346d",
+    "serialNo": 244,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ইমেজের উৎস বর্ণনা করে নিচের কোনটি?",
+    "options": [
+      "alt",
+      "img",
+      "src",
+      "align"
+    ],
+    "correctAnswer": "src",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba0f",
     "serialNo": 244,
     "categoryTypes": [
@@ -46296,6 +47621,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc346e",
+    "serialNo": 245,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোন ট্যাগ দ্বারা ছবি সংযোজন করা হয়?",
+    "options": [
+      "<p>",
+      "<pic>",
+      "<img>",
+      "<a>"
+    ],
+    "correctAnswer": "<img>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba10",
@@ -46412,6 +47769,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc346f",
+    "serialNo": 246,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোন ধরনের ফাইল ওয়েবসাইটে বেশি ব্যবহৃত হয়?",
+    "options": [
+      "jpeg",
+      "pdf",
+      "docx",
+      "pmg"
+    ],
+    "correctAnswer": "jpeg",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba11",
     "serialNo": 246,
     "categoryTypes": [
@@ -46524,6 +47913,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3470",
+    "serialNo": 247,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনটি সঠিক অ্যাট্রিবিউট?",
+    "options": [
+      "<src=abc.jpg>",
+      "<img>",
+      "<src=“abc.jpg”>",
+      "<width=300>"
+    ],
+    "correctAnswer": "<src=“abc.jpg”>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba12",
@@ -46640,6 +48061,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3471",
+    "serialNo": 248,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ইমেজকে পেজের মাঝখানে স্থাপনের জন্য কোন অ্যাট্রিবিউট ব্যবহৃত হয়?",
+    "options": [
+      "src",
+      "alt",
+      "align",
+      "color"
+    ],
+    "correctAnswer": "align",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba13",
     "serialNo": 248,
     "categoryTypes": [
@@ -46752,6 +48205,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3472",
+    "serialNo": 249,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "bing.com ওয়েবসাইটটি ভিজিট করার জন্য কোন ধরনের হাইপারলিংক প্রয়োজন?",
+    "options": [
+      "Internal",
+      "External",
+      "Global",
+      "General"
+    ],
+    "correctAnswer": "External",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba14",
@@ -46873,6 +48358,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3473",
+    "serialNo": 250,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "হাইপারলিংকের জন্য নিচের কোন html কোডটি সঠিক?",
+    "options": [
+      "<a href=“http://yahoo.com”>ICT Quiz</a>",
+      "<a name=“http://yahoo.com”>ICT Quiz</a>",
+      "<http://yahoo.com></a>",
+      "url=“http://yahoo.com”>ICT Quiz"
+    ],
+    "correctAnswer": "<a href=“http://yahoo.com”>ICT Quiz</a>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba15",
     "serialNo": 250,
     "categoryTypes": [
@@ -46992,6 +48509,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3474",
+    "serialNo": 251,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Hyperlink-এ কোন অ্যাট্রিবিউটটি ব্যবহৃত হয়?",
+    "options": [
+      "ref",
+      "href",
+      "a",
+      "link"
+    ],
+    "correctAnswer": "href",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba16",
     "serialNo": 251,
     "categoryTypes": [
@@ -47106,6 +48655,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3475",
+    "serialNo": 252,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "দুই বা ততোধিক HTML এর ডকুমেন্টকে একত্রিত করাকে কী বলে?",
+    "options": [
+      "হাইপারলিংক",
+      "অ্যাট্রিবিউট",
+      "সিনটেক্স",
+      "ইমেজিং"
+    ],
+    "correctAnswer": "হাইপারলিংক",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba17",
     "serialNo": 252,
     "categoryTypes": [
@@ -47218,6 +48799,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3476",
+    "serialNo": 253,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "টেবিলে সেল তৈরি করার জন্য নিচের কোনটি ব্যবহৃত হয়?",
+    "options": [
+      "td",
+      "tr",
+      "tc",
+      "th"
+    ],
+    "correctAnswer": "td",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba18",
@@ -47338,6 +48951,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3477",
+    "serialNo": 254,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "টেবিলে ক্যাপশন দিতে কোন এলিমেন্ট ব্যবহার করা হয়?",
+    "options": [
+      "td",
+      "th",
+      "thead",
+      "Caption"
+    ],
+    "correctAnswer": "Caption",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba19",
     "serialNo": 254,
     "categoryTypes": [
@@ -47450,6 +49095,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3478",
+    "serialNo": 255,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML টেবিলে এক সেল থেকে অন্য সেলে ফাঁকা জায়গা নির্ধারণে ব্যবহার করা হয় কোনটি?",
+    "options": [
+      "rowspan",
+      "cellspan",
+      "cellspacing",
+      "cellpadding"
+    ],
+    "correctAnswer": "cellspacing",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba1a",
@@ -47567,6 +49244,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3479",
+    "serialNo": 256,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোনটি টেবিল তৈরির সঠিক এইচটিএমএল ট্যাগ?",
+    "options": [
+      "<b>………</b>",
+      "<tr>………</tr>",
+      "<br>………</br>",
+      "</u>………<u>"
+    ],
+    "correctAnswer": "<tr>………</tr>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba1b",
     "serialNo": 256,
     "categoryTypes": [
@@ -47681,6 +49390,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc347a",
+    "serialNo": 257,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML টেবিল সেল-এর অভ্যন্তরে সেলের মাঝে ইচ্ছানুযায়ী পরিমাণমতো জায়গা রাখা যায় কোনটি ব্যবহার করে?",
+    "options": [
+      "Cell Spacing",
+      "Cell Padding",
+      "Cell Span",
+      "Rowspan"
+    ],
+    "correctAnswer": "Cell Padding",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba1c",
     "serialNo": 257,
     "categoryTypes": [
@@ -47793,6 +49534,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc347b",
+    "serialNo": 258,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "html এ টেবিলের সারি তৈরিতে ব্যবহার করা হয় কোনটি?",
+    "options": [
+      "<td>",
+      "<tr>",
+      "<tt>",
+      "<br>"
+    ],
+    "correctAnswer": "<tr>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba1d",
@@ -47914,6 +49687,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc347c",
+    "serialNo": 259,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এ টেবিলকে বড় করার জন্য কোন অ্যাট্রিবিউটটি ব্যবহৃত হয়?",
+    "options": [
+      "width",
+      "align",
+      "border",
+      "Cell padding"
+    ],
+    "correctAnswer": "width",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba1e",
     "serialNo": 259,
     "categoryTypes": [
@@ -48033,6 +49838,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc347d",
+    "serialNo": 260,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "নিচের কোনটি টেবিল ট্যাগের অ্যাট্রিবিউট নয়?",
+    "options": [
+      "Border",
+      "bgcolor",
+      "cellpadding",
+      "height"
+    ],
+    "correctAnswer": "bgcolor",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba1f",
     "serialNo": 260,
     "categoryTypes": [
@@ -48145,6 +49982,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc347e",
+    "serialNo": 261,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "http://www.shikha.org এর চতুর্থ অংশ দ্বারা কি বুঝানো হয়েছে?",
+    "options": [
+      "প্রোটোকল নেম",
+      "ডোমেইন নেম",
+      "অলাভজনক প্রতিষ্ঠান",
+      "শিক্ষা প্রতিষ্ঠান"
+    ],
+    "correctAnswer": "অলাভজনক প্রতিষ্ঠান",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.853Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba20",
@@ -48268,6 +50137,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc347f",
+    "serialNo": 262,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML ভাষাকে সার্বজনীন মার্কাপ ভাষা বলার কারণ-\ni. এটি স্ক্রিপ্টিং ভাষা\nii. এটি সকল ব্রাউজার সাপোর্টেড\niii. এটি প্লাটফর্ম স্বনির্ভর ভাষা\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.854Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba21",
     "serialNo": 262,
     "categoryTypes": [
@@ -48380,6 +50281,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3480",
+    "serialNo": 263,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব পোর্টালে থাকে–\ni. কনটেন্ট\nii. লিংক\niii. সার্ভিস\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i, ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.854Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba22",
@@ -48496,6 +50429,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3481",
+    "serialNo": 264,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML ভাষা হচ্ছে–\ni. প্লাটফর্ম স্বনির্ভর সমন্বয়\nii. ভারচেটাইল ভাষা\niii. কেস সেনসেটিভ ভাষা\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i ও ii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.854Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba23",
     "serialNo": 264,
     "categoryTypes": [
@@ -48608,6 +50573,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3482",
+    "serialNo": 265,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "Attribute হচ্ছে–\ni. a\nii. src\niii. href\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba24",
@@ -48733,6 +50730,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3483",
+    "serialNo": 266,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে ৭৩ ও ৭৪ নং প্রশ্নের উত্তর দাও:\nসাহিদা তার ওয়েব পেজ এ fruits.jpg নামের একটি ছবি সংযুক্ত করে দেখল ছবিটি ব্রাউজারে লোড হচ্ছে না। পরবর্তিতে ছবিটি প্রদর্শিত না হওয়ায় একটি এট্রিবিউট ব্যবহার করে তার পরিবর্তে নির্দিষ্ট টেক্সট প্রদর্শনের ব্যবস্থা করলেন।\nসাহিদা টেক্সট প্রদর্শনের জন্য যে অ্যাট্রিবিউট ব্যবহার করলেন তা হলো?",
+    "options": [
+      "src",
+      "alt",
+      "vspace",
+      "align"
+    ],
+    "correctAnswer": "alt",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_024",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba25",
     "serialNo": 266,
     "categoryTypes": [
@@ -48850,6 +50879,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3484",
+    "serialNo": 267,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকের সমস্যা যে কারণে তৈরি হচ্ছে তা হলো–\ni. সোর্স লোকেশন ব্রাউজার ইমেজটি খুঁজে পাচ্ছে না\nii. ব্রাউজার ইমেজ সাপোর্ট করে না\niii. Closing ট্যাগ ব্যবহার না করায়\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i ও ii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_024",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: সাহিদা তার ওয়েব পেজ এ fruits.jpg নামের একটি ছবি সংযুক্ত করে দেখল ছবিটি ব্রাউজারে লোড হচ্ছে না। পরবর্তিতে ছবিটি প্রদর্শিত না হওয়ায় একটি এট্রিবিউট ব্যবহার করে তার পরিবর্তে নির্দিষ্ট টেক্সট প্রদর্শনের ব্যবস্থা করলেন।",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba26",
@@ -48971,6 +51032,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3485",
+    "serialNo": 268,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:\nআরিফ ওয়েব পেজে স্থির চিত্র যোগ করতে চায়। এজন্য সে তার শিক্ষকের সাহায্য চাইলে শিক্ষক তাকে বিষয়টি বুঝিয়ে দিলেন।\nআরিফ উক্ত কাজের জন্য কোন ট্যাগ ব্যবহার করবে?",
+    "options": [
+      "image",
+      "img",
+      "photo",
+      "igm"
+    ],
+    "correctAnswer": "img",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_025",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba27",
     "serialNo": 268,
     "categoryTypes": [
@@ -49083,6 +51176,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3486",
+    "serialNo": 269,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উক্ত ট্যাগটির টাইপ কী হবে?",
+    "options": [
+      "Container",
+      "Empty",
+      "Blank",
+      "Title"
+    ],
+    "correctAnswer": "Empty",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_025",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: আরিফ ওয়েব পেজে স্থির চিত্র যোগ করতে চায়। এজন্য সে তার শিক্ষকের সাহায্য চাইলে শিক্ষক তাকে বিষয়টি বুঝিয়ে দিলেন।",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba28",
@@ -49203,6 +51328,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3487",
+    "serialNo": 270,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:\n<table width=“400px” border=“1” align=“center” bgcolor=“red”></table>\nটেবিলটির রং নীল করার জন্য কোড কোনটি প্রয়োজন?",
+    "options": [
+      "<table face=“Arial Blue” color=“blue”></table>",
+      "<table color=“Blue”></table>",
+      "<table bgcolor=“Blu”></table>",
+      "<table bgcolor=“#0000FF”></table>"
+    ],
+    "correctAnswer": "<table bgcolor=“#0000FF”></table>",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_026",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba29",
     "serialNo": 270,
     "categoryTypes": [
@@ -49315,6 +51472,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3488",
+    "serialNo": 271,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকে ব্যবহৃত অ্যাট্রিবিউট হলো–\ni. table\nii. border\niii. width\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_026",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <table width=“400px” border=“1” align=“center” bgcolor=“red”></table>",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba2a",
@@ -49431,6 +51620,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3489",
+    "serialNo": 272,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "নিচের চিত্রটি লক্ষ কর এবং প্রশ্নের উত্তর দাও:\nhttp:www.e-librarybncollegekhulna.org\n(১ম অংশ: http: | ২য় অংশ: www.e-librarybncollegekhulna.org)\nউপরের চিত্রটি প্রথম অংশকে কী বলে?",
+    "options": [
+      "Protocol",
+      "Domain name",
+      "URL",
+      "Host name"
+    ],
+    "correctAnswer": "Protocol",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba2b",
     "serialNo": 272,
     "categoryTypes": [
@@ -49543,6 +51764,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc348a",
+    "serialNo": 273,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে ৮১ ও ৮২ নং প্রশ্নের উত্তর দাও:\n<html>\n<font color = #FF0000> First web page\n</font><a href=W3schoo html>\nGo to W3school page </a></body></html>\nweb page টিতে Font এর রূপ হবে–",
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "White"
+    ],
+    "correctAnswer": "Red",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_027",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba2c",
@@ -49660,6 +51913,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc348b",
+    "serialNo": 274,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "html কোডটিতে ব্যবহৃত হয়েছে–\ni. ফরমেটিং ট্যাগ\nii. ইমেজ ট্যাগ\niii. হাইপার লিংক ট্যাগ\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_027",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: <html>\n<font color = #FF0000> First web page\n</font><a href=W3schoo html>\nGo to W3school page </a></body></html>",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba2d",
     "serialNo": 274,
     "categoryTypes": [
@@ -49772,6 +52057,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc348c",
+    "serialNo": 275,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ইন্টারনেট ওয়েবপেজ ব্রাউজ করতে কোন প্রোটোকল ব্যবহার করা হয়",
+    "options": [
+      "FTP",
+      "IP",
+      "TCP",
+      "HTTP"
+    ],
+    "correctAnswer": "HTTP",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba2e",
@@ -49887,6 +52204,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc348d",
+    "serialNo": 276,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ক্রিকেটের লাইভ স্কোর পেতে আমরা কোন ধরনের ওয়েবসাইট ব্যবহার করি?",
+    "options": [
+      "স্ট্যাটিক",
+      "ডাইনামিক",
+      "রিমোট",
+      "সবগুলো"
+    ],
+    "correctAnswer": "ডাইনামিক",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba2f",
@@ -50009,6 +52358,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc348e",
+    "serialNo": 277,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "কোন ধরনের ওয়েবসাইট ডেটাবেসের সাথে সংযুক্ত থাকে?",
+    "options": [
+      "Static",
+      "Dynamic",
+      "Global",
+      "Local"
+    ],
+    "correctAnswer": "Dynamic",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba30",
     "serialNo": 277,
     "categoryTypes": [
@@ -50129,6 +52510,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc348f",
+    "serialNo": 278,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "192.168.0.254 কী নির্দেশ করে?",
+    "options": [
+      "URL",
+      "Broadcast address",
+      "IP address",
+      "Domain name"
+    ],
+    "correctAnswer": "IP address",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba31",
     "serialNo": 278,
     "categoryTypes": [
@@ -50242,6 +52655,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3490",
+    "serialNo": 279,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েবপেজে ব্যবহারকারীর সাথে অ্যানিমেশন এবং ইন্টারঅ্যাক্টিভিটি করা যায় কোন মাধ্যমে?",
+    "options": [
+      "Java Script",
+      "PHP",
+      "Visual Basic",
+      "Visual C+"
+    ],
+    "correctAnswer": "Java Script",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba32",
@@ -50359,6 +52804,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3491",
+    "serialNo": 280,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "গুগল কোন ওয়েব ব্রাউজার ডেভেলপ করেছে?",
+    "options": [
+      "IE",
+      "Firefox",
+      "Safari",
+      "Chrome"
+    ],
+    "correctAnswer": "Chrome",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba33",
     "serialNo": 280,
     "categoryTypes": [
@@ -50472,6 +52949,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3492",
+    "serialNo": 281,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ইন্টারনেটে ব্যবহৃত ডকুমেন্টের ঠিকানা হলো–",
+    "options": [
+      "URL",
+      "ISP",
+      "GH",
+      "Norton"
+    ],
+    "correctAnswer": "URL",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba34",
@@ -50591,6 +53100,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3493",
+    "serialNo": 282,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "URL এর কয়টি অংশ থাকে?",
+    "options": [
+      "১টি",
+      "২টি",
+      "৩টি",
+      "৪টি"
+    ],
+    "correctAnswer": "৩টি",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba35",
@@ -50713,6 +53254,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3494",
+    "serialNo": 283,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব ক্লায়েন্টরা ওয়েবপেইজ দেখার জন্য যে প্রোগ্রাম ব্যবহার করে তাকে কি বলে?",
+    "options": [
+      "Web Server",
+      "Web Browser",
+      "Protocol",
+      "Search"
+    ],
+    "correctAnswer": "Web Browser",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba36",
     "serialNo": 283,
     "categoryTypes": [
@@ -50833,6 +53406,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3495",
+    "serialNo": 284,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "প্রথম ওয়েবসাইট তৈরি হয় কত সালে?",
+    "options": [
+      "১৯৮৯",
+      "১৯৯০",
+      "১৯৯১",
+      "১৯৯২"
+    ],
+    "correctAnswer": "১৯৮৯",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba37",
     "serialNo": 284,
     "categoryTypes": [
@@ -50948,6 +53553,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3496",
+    "serialNo": 285,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "IP address কে প্রকাশের জন্য মোট কয়টি অকটেট প্রয়োজন?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "32"
+    ],
+    "correctAnswer": "4",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba38",
     "serialNo": 285,
     "categoryTypes": [
@@ -51061,6 +53698,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc3497",
+    "serialNo": 286,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "URL দ্বারা কোনটি প্রকাশ করা হয়?",
+    "options": [
+      "Domain name",
+      "Unsigned Register",
+      "USB location",
+      "Web address"
+    ],
+    "correctAnswer": "Web address",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.855Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba39",
@@ -51183,6 +53852,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3498",
+    "serialNo": 287,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "WWW এর পূর্ণরূপ কী?",
+    "options": [
+      "World Web Wide",
+      "World Wide Web",
+      "World Wire Web",
+      "Web World Wide"
+    ],
+    "correctAnswer": "World Wide Web",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba3a",
     "serialNo": 287,
     "categoryTypes": [
@@ -51298,6 +53999,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc3499",
+    "serialNo": 288,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "একটি IP address এ কয়টি অকটেট থাকে?",
+    "options": [
+      "32",
+      "2",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba3b",
     "serialNo": 288,
     "categoryTypes": [
@@ -51357,6 +54090,37 @@
     "__v": 0
   },
   {
+    "_id": "6aef4900541019a0004afcd7",
+    "serialNo": 288,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
+    "collegeName": "",
+    "boardName": "",
+    "examYear": "2025",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "question": "A ও B এর বুলিয়ান যোগফল সিগন্যাল-",
+    "image": "",
+    "options": [
+      "<img src=\"/uploads/images/mcq_ch3_opt_k.png\" style=\"vertical-align:middle; max-height:28px;\">",
+      "<img src=\"/uploads/images/mcq_ch3_opt_l.png\" style=\"vertical-align:middle; max-height:28px;\">",
+      "<img src=\"/uploads/images/mcq_ch3_opt_m.png\" style=\"vertical-align:middle; max-height:28px;\">",
+      "<img src=\"/uploads/images/mcq_ch3_opt_n.png\" style=\"vertical-align:middle; max-height:28px;\">"
+    ],
+    "correctAnswer": "<img src=\"/uploads/images/mcq_ch3_opt_k.png\" style=\"vertical-align:middle; max-height:28px;\">",
+    "explanation": "",
+    "createdAt": "2026-11-07T15:51:28.435Z",
+    "__v": 0,
+    "liveExamNo": "",
+    "context_image": "",
+    "context_stem": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0
+  },
+  {
     "_id": "6ae8b3fc04ce40b2c4ae9870",
     "serialNo": 288,
     "categoryTypes": [
@@ -51392,6 +54156,38 @@
     "context_stem": "",
     "uddipokGroup": "",
     "uddipokOrder": 0
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc349a",
+    "serialNo": 289,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এর পূর্ণরূপ কী?",
+    "options": [
+      "Hyper Text Markup Language",
+      "Hyper Text Make Language",
+      "Hyper Text Move Language",
+      "High Text Markup Language"
+    ],
+    "correctAnswer": "Hyper Text Markup Language",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba3c",
@@ -51490,6 +54286,38 @@
     "uddipokOrder": 0
   },
   {
+    "_id": "6b102e8cf8e76e948bdc349b",
+    "serialNo": 290,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েবসাইট তৈরিতে কোন ল্যাঙ্গুয়েজ ব্যবহৃত হয়?",
+    "options": [
+      "HTML",
+      "COBOL",
+      "FORTRAN",
+      "PROLOG"
+    ],
+    "correctAnswer": "HTML",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba3d",
     "serialNo": 290,
     "categoryTypes": [
@@ -51586,6 +54414,38 @@
     "uddipokOrder": 1
   },
   {
+    "_id": "6b102e8cf8e76e948bdc349c",
+    "serialNo": 291,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML এর উদ্ভাবক কে?",
+    "options": [
+      "Steve Jobs",
+      "Tim Burners Lee",
+      "Bill Gates",
+      "Mark Zuckerberg"
+    ],
+    "correctAnswer": "Tim Burners Lee",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba3e",
     "serialNo": 291,
     "categoryTypes": [
@@ -51675,6 +54535,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc349d",
+    "serialNo": 292,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML কোড <p>CH<sub>3</sub>CH</p> এর ফলাফল কোনটি?",
+    "options": [
+      "CH3CH",
+      "CH₃CH",
+      "CH³CH",
+      "CH–CH"
+    ],
+    "correctAnswer": "CH₃CH",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba3f",
     "serialNo": 292,
     "categoryTypes": [
@@ -51761,6 +54653,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_037",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc349e",
+    "serialNo": 293,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "RGB (255, 255, 0) কোন রং নির্দেশ করে?",
+    "options": [
+      "সাদা",
+      "লাল",
+      "হলুদ",
+      "মেজেন্টা"
+    ],
+    "correctAnswer": "হলুদ",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba40",
@@ -51852,6 +54776,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc349f",
+    "serialNo": 294,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ওয়েব অ্যাড্রেস-এ .ac ডোমেইন কোন ধরনের প্রতিষ্ঠানকে নির্দেশ করে?",
+    "options": [
+      "একাউন্টিং প্রতিষ্ঠান",
+      "এয়ারর্ক্যাফট্‌ প্রতিষ্ঠান",
+      "আর্মি কোর প্রতিষ্ঠান",
+      "শিক্ষা প্রতিষ্ঠান"
+    ],
+    "correctAnswer": "এয়ারর্ক্যাফট্‌ প্রতিষ্ঠান",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba41",
     "serialNo": 294,
     "categoryTypes": [
@@ -51938,6 +54894,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_038",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc34a0",
+    "serialNo": 295,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ডোমেইন নেম কী?",
+    "options": [
+      "ওয়েবপেইজের নাম",
+      "ক্লায়েন্ট কম্পিউটারের নাম",
+      "আইপি অ্যাড্রেসের অনুবাদ",
+      "ওয়েবপেইজের মালিকের নাম"
+    ],
+    "correctAnswer": "আইপি অ্যাড্রেসের অনুবাদ",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba42",
@@ -52034,6 +55022,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc34a1",
+    "serialNo": 296,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "gmail.com কী নির্দেশ করে?",
+    "options": [
+      "সার্চ ইঞ্জিন",
+      "ই-মেইল অ্যাড্রেস",
+      "মেইল সার্ভার",
+      "প্রটোকল"
+    ],
+    "correctAnswer": "মেইল সার্ভার",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba43",
     "serialNo": 296,
     "categoryTypes": [
@@ -52127,6 +55147,38 @@
     "uddipokOrder": 1
   },
   {
+    "_id": "6b102e8cf8e76e948bdc34a2",
+    "serialNo": 297,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ফ্রি ই-মেইল অ্যাড্রেস তৈরি করার জন্য ব্যবহৃত হয়–\ni. yahoo.com\nii. gmail.com\niii. bkash.com\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i ও ii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba44",
     "serialNo": 297,
     "categoryTypes": [
@@ -52216,6 +55268,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc34a3",
+    "serialNo": 298,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "হাইপারলিংক ট্যাগে টারগেট সেট না করলে–\ni. একই উইন্ডোতে ওপেন হয়\nii. নতুন উইন্ডোতে ওপেন হয়\niii. হাইপারলিংক ট্যাগ কাজ করে না\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i",
+      "i ও ii",
+      "i ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba45",
     "serialNo": 298,
     "categoryTypes": [
@@ -52302,6 +55386,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_040",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc34a4",
+    "serialNo": 299,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "আইপি অ্যাড্রেস প্রকাশ করা যায়–\ni. অকটাল\nii. বাইনারি\niii. ডেসিমেল\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba46",
@@ -52400,6 +55516,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc34a5",
+    "serialNo": 300,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "HTML ডকুমেন্টে কমেন্ট লেখার সিনট্যাক্স হলো–\ni. // চিহ্ন দিয়ে\nii. /*............*/ দিয়ে\niii. <! ...........> দিয়ে\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i ও ii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba47",
     "serialNo": 300,
     "categoryTypes": [
@@ -52487,6 +55635,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_041",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc34a6",
+    "serialNo": 301,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "ডাইনামিক ওয়েব পেজের সাথে সম্পর্কযুক্ত হলো–\ni. PHP\nii. JSP\niii. ASP\nনিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "i, ii ও iii",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba48",
@@ -52579,6 +55759,38 @@
     "uddipokOrder": 2
   },
   {
+    "_id": "6b102e8cf8e76e948bdc34a7",
+    "serialNo": 302,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:\nরহিম www.bdnews.com ওয়েবসাইটটিতে ভিজিট করে দেশ\nও বিদেশের খবর\nজানতে পারে।\nরহিমের ব্যবহৃত ওয়েবসাইটটি কোন প্রকৃতির?",
+    "options": [
+      "শিল্প প্রতিষ্ঠান",
+      "সরকারি প্রতিষ্ঠান",
+      "বাণিজ্যিক প্রতিষ্ঠান",
+      "নেটওয়ার্কিং প্রতিষ্ঠান"
+    ],
+    "correctAnswer": "বাণিজ্যিক প্রতিষ্ঠান",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_028",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
+  },
+  {
     "_id": "6b0fff6ce4d0faf3032eba49",
     "serialNo": 302,
     "categoryTypes": [
@@ -52666,6 +55878,38 @@
     "context_stem": "",
     "uddipokGroup": "grp_ch1_042",
     "uddipokOrder": 1
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc34a8",
+    "serialNo": 303,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "রহিম website টি ভিজিটের জন্য কোন protocol ব্যবহার করেছে?",
+    "options": [
+      "FTP",
+      "HTTP",
+      "SMTP",
+      "VOIP"
+    ],
+    "correctAnswer": "HTTP",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "grp_ch4_028",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: রহিম www.bdnews.com ওয়েবসাইটটিতে ভিজিট করে দেশ\nও বিদেশের খবর\nজানতে পারে।",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba4a",
@@ -52756,6 +56000,38 @@
     "context_stem": "উদ্দীপক: নাবিল সাহেবের একটি গাড়ি তৈরির কারখানা আছে। সম্প্রতি তিনি কর্মচারীদের উপস্থিতি নিশ্চিত করার জন্য কারখানাতে একটি বিশেষ ব্যবস্থা চালু করেন। গাড়ি তৈরির বিভিন্ন কাজে তিনি একটি নতুন যন্ত্র স্থাপন করেন।",
     "uddipokGroup": "grp_ch1_042",
     "uddipokOrder": 2
+  },
+  {
+    "_id": "6b102e8cf8e76e948bdc34a9",
+    "serialNo": 304,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 4: ওয়েব ডিজাইন পরিচিতি এবং HTML",
+    "boardName": "",
+    "collegeName": "",
+    "examYear": "",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "modelTestNos": [],
+    "liveExamNos": [],
+    "question": "উদ্দীপকটি পড়ে ২০৩ ও ২০৪ নং প্রশ্নের উত্তর দাও:\nফারহানা অনেক সময় নিয়ে একটি ওয়েবসাইট তৈরি করলেন। ওয়েবসাইটে তার ব্যক্তিগত সকল তথ্য বিন্যস্ত করলেন। ছবি কাটুর্ন তৈরির জন্য নতুন পেজ বানালেন।\nফারহানার কাজকে বলা যায়–",
+    "options": [
+      "ওয়েবহোস্টিং",
+      "ওয়েবলিংক",
+      "ওয়েবইনফো",
+      "ওয়েব ডিজাইন"
+    ],
+    "correctAnswer": "ওয়েব ডিজাইন",
+    "explanation": "",
+    "image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "context_stem": "",
+    "context_image": "",
+    "createdAt": "2026-12-02T14:43:24.856Z"
   },
   {
     "_id": "6b0fff6ce4d0faf3032eba4b",

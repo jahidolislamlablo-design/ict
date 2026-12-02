@@ -477,11 +477,11 @@ async function updateProfileChapterProgress() {
         }
 
         const chConfigs = [
-            { chNum: '১', match: m => m.chapter && (m.chapter.includes('Chapter 1') || m.chapter.includes('১ম') || m.chapter.includes('তথ্য ও যোগাযোগ')), totalFallback: 352 },
-            { chNum: '২', match: m => m.chapter && (m.chapter.includes('Chapter 2') || m.chapter.includes('২য়') || m.chapter.includes('কমিউনিকেশন')), totalFallback: 243 },
+            { chNum: '১', match: m => m.chapter && !m.chapter.includes('Chapter 3') && !m.chapter.includes('৩য়') && (m.chapter.includes('Chapter 1') || m.chapter.includes('১ম অধ্যায়') || m.chapter.includes('তথ্য ও যোগাযোগ')), totalFallback: 351 },
+            { chNum: '২', match: m => m.chapter && !m.chapter.includes('Chapter 3') && !m.chapter.includes('৩য়') && (m.chapter.includes('Chapter 2') || m.chapter.includes('২য় অধ্যায়') || m.chapter.includes('কমিউনিকেশন')), totalFallback: 408 },
             { chNum: '৩ (১ম)', match: m => m.chapter && (m.chapter.includes('Chapter 3 (১ম') || m.chapter.includes('সংখ্যা পদ্ধতি')), totalFallback: 219 },
-            { chNum: '৩ (২য়)', match: m => m.chapter && (m.chapter.includes('Chapter 3 (২য়') || m.chapter.includes('ডিজিটাল ডিভাইস')), totalFallback: 283 },
-            { chNum: '৪', match: m => m.chapter && (m.chapter.includes('Chapter 4') || m.chapter.includes('৪র্থ') || m.chapter.includes('HTML') || m.chapter.includes('ওয়েব')), totalFallback: 204 },
+            { chNum: '৩ (২য়)', match: m => m.chapter && (m.chapter.includes('Chapter 3 (২য়') || m.chapter.includes('ডিজিটাল ডিভাইস')), totalFallback: 284 },
+            { chNum: '৪', match: m => m.chapter && (m.chapter.includes('Chapter 4') || m.chapter.includes('৪র্থ') || m.chapter.includes('HTML') || m.chapter.includes('ওয়েব')), totalFallback: 305 },
             { chNum: '৫', match: m => m.chapter && (m.chapter.includes('Chapter 5') || m.chapter.includes('৫ম') || m.chapter.includes('প্রোগ্রামিং')), totalFallback: 402 },
             { chNum: '৬', match: m => m.chapter && (m.chapter.includes('Chapter 6') || m.chapter.includes('৬ষ্ঠ') || m.chapter.includes('ডেটাবেজ')), totalFallback: 187 }
         ];
