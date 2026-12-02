@@ -1625,7 +1625,7 @@ async function seedInitialMcqsIfEmpty() {
     const metaDoc = await metaCol.findOne({ _id: 'mcqs_json_sync' });
     const count = await Mcq.countDocuments();
 
-    if (count > 0 && metaDoc && metaDoc.hash === currentHash) {
+    if (count > 0 && metaDoc && metaDoc.hash === currentHash && metaDoc.syncSchema === 2) {
       return;
     }
 
@@ -1648,7 +1648,8 @@ async function seedInitialMcqsIfEmpty() {
       }
       console.log(`✅ [MCQ Seed] ${toInsert.length}টি MCQ সফলভাবে MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
     } else {
-      // mcqs.json আপডেট হলে লাইভ MongoDB-তে existing _id আপডেট ও নতুন _id যুক্ত করবে
+      // mcqs.json আপডেট হলে লাইভ MongoDB-তে existing _id আপডেট, নতুন _id যুক্ত এবং বাদ দেওয়া _id মুছে ফেলবে
+      const validOids = [];
       const ops = list.map(item => {
         const copy = { ...item };
         let oid;
@@ -1657,9 +1658,14 @@ async function seedInitialMcqsIfEmpty() {
         } else {
           oid = new mongoose.Types.ObjectId();
         }
+        validOids.push(oid);
         delete copy._id;
         delete copy.__v;
         if (copy.createdAt) copy.createdAt = new Date(copy.createdAt);
+        copy.uddipokGroup = copy.uddipokGroup || '';
+        copy.uddipokOrder = copy.uddipokOrder || 0;
+        copy.context_stem = copy.context_stem || '';
+        copy.context_image = copy.context_image || '';
         return {
           updateOne: {
             filter: { _id: oid },
@@ -1672,12 +1678,15 @@ async function seedInitialMcqsIfEmpty() {
       for (let i = 0; i < ops.length; i += chunkSize) {
         await Mcq.collection.bulkWrite(ops.slice(i, i + chunkSize), { ordered: false });
       }
+      if (validOids.length > 0) {
+        await Mcq.collection.deleteMany({ _id: { $nin: validOids } });
+      }
       console.log(`✅ [MCQ Sync] database/mcqs.json থেকে ${list.length}টি MCQ MongoDB-তে সিঙ্ক করা হয়েছে!`);
     }
 
     await metaCol.updateOne(
       { _id: 'mcqs_json_sync' },
-      { $set: { hash: currentHash, count: list.length, syncedAt: new Date() } },
+      { $set: { hash: currentHash, count: list.length, syncSchema: 2, syncedAt: new Date() } },
       { upsert: true }
     );
   } catch (err) {
