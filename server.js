@@ -1533,6 +1533,14 @@ async function syncDatabaseJson(type = 'all') {
           fs.writeFileSync(path.join(dir, 'mcqs.json'), jsonStr, 'utf8');
         } catch (e) {}
       });
+      try {
+        const hash = crypto.createHash('sha256').update(jsonStr).digest('hex');
+        await mongoose.connection.collection('system_meta').updateOne(
+          { _id: 'mcqs_json_sync' },
+          { $set: { hash, count: allMcqs.length, syncedAt: new Date() } },
+          { upsert: true }
+        );
+      } catch (e) {}
     }
 
     if (type === 'all' || type === 'cqs') {
@@ -1596,34 +1604,74 @@ async function syncDatabaseJson(type = 'all') {
 }
 
 
-// প্রাথমিক MCQ সিডিং (যদি ডাটাবেজে MCQ না থাকে)
+// প্রাথমিক MCQ সিডিং ও পরিবর্তিত database/mcqs.json সিঙ্ক (হ্যাশ ভিত্তিক)
 async function seedInitialMcqsIfEmpty() {
   try {
     if (!isConnected) return;
+    const jsonPath = path.join(__dirname, 'database', 'mcqs.json');
+    if (!fs.existsSync(jsonPath)) return;
+
+    const raw = fs.readFileSync(jsonPath, 'utf8');
+    const currentHash = crypto.createHash('sha256').update(raw).digest('hex');
+    const metaCol = mongoose.connection.collection('system_meta');
+    const metaDoc = await metaCol.findOne({ _id: 'mcqs_json_sync' });
     const count = await Mcq.countDocuments();
-    if (count === 0) {
-      const jsonPath = path.join(__dirname, 'database', 'mcqs.json');
-      if (fs.existsSync(jsonPath)) {
-        const raw = fs.readFileSync(jsonPath, 'utf8');
-        const list = JSON.parse(raw);
-        if (Array.isArray(list) && list.length > 0) {
-          const toInsert = list.map(item => {
-            const copy = { ...item };
-            if (copy._id && mongoose.Types.ObjectId.isValid(copy._id)) {
-              copy._id = new mongoose.Types.ObjectId(copy._id);
-            } else {
-              delete copy._id;
-            }
-            return copy;
-          });
-          const chunkSize = 500;
-          for (let i = 0; i < toInsert.length; i += chunkSize) {
-            await Mcq.insertMany(toInsert.slice(i, i + chunkSize), { ordered: false });
-          }
-          console.log(`✅ [MCQ Seed] ${toInsert.length}টি MCQ সফলভাবে MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
-        }
-      }
+
+    if (count > 0 && metaDoc && metaDoc.hash === currentHash) {
+      return;
     }
+
+    const list = JSON.parse(raw);
+    if (!Array.isArray(list) || list.length === 0) return;
+
+    if (count === 0) {
+      const toInsert = list.map(item => {
+        const copy = { ...item };
+        if (copy._id && mongoose.Types.ObjectId.isValid(copy._id)) {
+          copy._id = new mongoose.Types.ObjectId(copy._id);
+        } else {
+          delete copy._id;
+        }
+        return copy;
+      });
+      const chunkSize = 500;
+      for (let i = 0; i < toInsert.length; i += chunkSize) {
+        await Mcq.insertMany(toInsert.slice(i, i + chunkSize), { ordered: false });
+      }
+      console.log(`✅ [MCQ Seed] ${toInsert.length}টি MCQ সফলভাবে MongoDB ডাটাবেজে যুক্ত করা হয়েছে!`);
+    } else {
+      // mcqs.json আপডেট হলে লাইভ MongoDB-তে existing _id আপডেট ও নতুন _id যুক্ত করবে
+      const ops = list.map(item => {
+        const copy = { ...item };
+        let oid;
+        if (copy._id && mongoose.Types.ObjectId.isValid(copy._id)) {
+          oid = new mongoose.Types.ObjectId(copy._id);
+        } else {
+          oid = new mongoose.Types.ObjectId();
+        }
+        delete copy._id;
+        delete copy.__v;
+        if (copy.createdAt) copy.createdAt = new Date(copy.createdAt);
+        return {
+          updateOne: {
+            filter: { _id: oid },
+            update: { $set: copy },
+            upsert: true
+          }
+        };
+      });
+      const chunkSize = 500;
+      for (let i = 0; i < ops.length; i += chunkSize) {
+        await Mcq.collection.bulkWrite(ops.slice(i, i + chunkSize), { ordered: false });
+      }
+      console.log(`✅ [MCQ Sync] database/mcqs.json থেকে ${list.length}টি MCQ MongoDB-তে সিঙ্ক করা হয়েছে!`);
+    }
+
+    await metaCol.updateOne(
+      { _id: 'mcqs_json_sync' },
+      { $set: { hash: currentHash, count: list.length, syncedAt: new Date() } },
+      { upsert: true }
+    );
   } catch (err) {
     console.warn('seedInitialMcqsIfEmpty warning:', err.message);
   }
