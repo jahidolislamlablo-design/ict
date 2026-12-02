@@ -501,7 +501,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের টেবিল দুটি লক্ষ্য কর এবং ১৫ ও ১৬ নং প্রশ্নের উত্তর দাও:\n| ID | Name | City |\n| --- | --- | --- |\n| S01 | Mim | Dhaka |\n| S02 | Arif | Khulna |\n| S03 | Tinni | Sylhet |\nTable: Student              Table: Result\n| ID | Sub | Marks |\n| --- | --- | --- |\n| S01 | ICT | ৮৫ |\n| S02 | ICT | ৭৮ |\n| S03 | Math | ৯৫ |\n​ Result টেবিলে 'ID' ফিল্ডটি কোন ধরনের?",
+    "question": "নিচের টেবিল দুটি লক্ষ্য কর এবং ১৫ ও ১৬ নং প্রশ্নের উত্তর দাও:\n| ID | Name | City |\n| --- | --- | --- |\n| S01 | Mim | Dhaka |\n| S02 | Arif | Khulna |\n| S03 | Tinni | Sylhet |\nTable: Student              Table: Result\n| ID | Sub | Marks |\n| --- | --- | --- |\n| S01 | ICT | ৮৫ |\n| S02 | ICT | ৭৮ |\n| S03 | Math | ৯৫ |\n Result টেবিলে 'ID' ফিল্ডটি কোন ধরনের?",
     "image": "",
     "options": [
       "প্রাইমারী কি",
@@ -512,7 +512,11 @@
     "correctAnswer": "ফরেন কি",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.450Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_001",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2f57",
@@ -590,9 +594,9 @@
       "মায়ান",
       "চীন",
       "ভারতীয়",
-      "সুমেরিয়ান-ব্যবলিয়ান"
+      "সুমেরিয়ান-ব্যাবিলিয়ান"
     ],
-    "correctAnswer": "সুমেরিয়ান-ব্যবলিয়ান",
+    "correctAnswer": "সুমেরিয়ান-ব্যাবিলিয়ান",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0,
@@ -733,7 +737,11 @@
     "modelTestNos": [
       "Model Test 44",
       "Live Exam 44"
-    ]
+    ],
+    "uddipokGroup": "grp_ch6_001",
+    "uddipokOrder": 2,
+    "context_stem": "| ID | Name | City |\n| --- | --- | --- |\n| S01 | Mim | Dhaka |\n| S02 | Arif | Khulna |\n| S03 | Tinni | Sylhet |\nTable: Student              Table: Result\n| ID | Sub | Marks |\n| --- | --- | --- |\n| S01 | ICT | ৮৫ |\n| S02 | ICT | ৭৮ |\n| S03 | Math | ৯৫ |",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2f58",
@@ -1005,7 +1013,7 @@
   },
   {
     "_id": "6aef4900541019a0004afc1a",
-    "serialNo": 5,
+    "serialNo": 4,
     "categoryTypes": [
       "Chapter Practice",
       "Live Exam",
@@ -2127,7 +2135,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:\nআইসিটি শিক্ষক ক্লাসে দুইটি সংখ্যা লিখলেন যা নিম্নরূপ:\n1101.01₂ এবং 1111.11₂\n\nসংখ্যা দুইটির মধ্যে পাথর্ক্য হলো\ni. 5.5₁₀\nii. 5.4₈\niii. 15.4₁₆\nনিচের কোনটি সঠিক?",
+    "question": "নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:\nআইসিটি শিক্ষক ক্লাসে দুইটি সংখ্যা লিখলেন যা নিম্নরূপ:\n(1101.01)₂ এবং (111.11)₂\n\nসংখ্যা দুইটির মধ্যে পার্থক্য হলো\ni. (5.5)₁₀\nii. (5.4)₈\niii. (15.4)₁₆\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -2142,8 +2150,8 @@
     "liveExamNo": "",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "grp_ch3_1_extra_001",
-    "uddipokOrder": 1
+    "uddipokGroup": "",
+    "uddipokOrder": 0
   },
   {
     "_id": "6aeb32daf84660475440e053",
@@ -2377,7 +2385,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং  প্রশ্নের উত্তর দাও:\nআইসিটি শিক্ষক ক্লাসে দুইটি সংখ্যা লিখলেন যা নিম্নরূপ:\n1101.01₂ এবং 111.11₂\n\nBC₁₆ এর সমকক্ষ মান হবে\ni. 10111100₂\nii. 274₈\niii. 188₁₀\nনিচের কোনটি সঠিক?",
+    "question": "(BC)₁₆ এর সমকক্ষ মান হবে\ni. (10111100)₂\nii. (274)₈\niii. (188)₁₀\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -2392,8 +2400,8 @@
     "liveExamNo": "",
     "context_image": "",
     "context_stem": "",
-    "uddipokGroup": "grp_ch3_1_extra_001",
-    "uddipokOrder": 2
+    "uddipokGroup": "",
+    "uddipokOrder": 0
   },
   {
     "_id": "6aeb32daf84660475440e054",
@@ -2765,7 +2773,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 41",
-    "question": "নিচের উদ্দীপকটি পড় এবং  প্রশ্নের উত্তর দাও:\nদু'টি সংখ্যার পাথর্ক্য 52₁₀। তাদের মধ্যে বড় সংখ্যাটি 5E₁₆।\n\nউদ্দীপকের অপর সংখ্যাটি কত?",
+    "question": "নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:\nদু'টি সংখ্যার পার্থক্য 52₁₀। তাদের মধ্যে বড় সংখ্যাটি 5D₁₆।\n\nউদ্দীপকের অপর সংখ্যাটি কত?",
     "image": "",
     "options": [
       "101100₂",
@@ -2781,7 +2789,11 @@
     "modelTestNos": [
       "Model Test 41",
       "Live Exam 41"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_1_001",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e056",
@@ -2974,7 +2986,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড়  নং প্রশ্নের উত্তর দাও:\nদু'টি সংখ্যার পাথর্ক্য 52₁₀। তাদের মধ্যে বড় সংখ্যাটি 5D₁₆।\n\nসংখ্যা দু'টির যোগফল হতে পারে\ni. 10000110₂\nii. 134₁₀\niii. 206₁₆\nনিচের কোনটি সঠিক?",
+    "question": "সংখ্যা দু'টির যোগফল হতে পারে\ni. 10000110₂\nii. 134₁₀\niii. 206₁₆\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -2988,9 +3000,9 @@
     "__v": 0,
     "liveExamNo": "",
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: দু'টি সংখ্যার পার্থক্য 52₁₀। তাদের মধ্যে বড় সংখ্যাটি 5D₁₆।",
+    "uddipokGroup": "grp_ch3_1_001",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aeb32daf84660475440e057",
@@ -3799,7 +3811,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোড\n\nহায়ারোগ্লিফিক্স ভাষা হতে বর্তমানে ইমোজি পযর্ন্ত কোন কোডের অন্তভুর্ক্ত?",
+    "question": "হায়ারোগ্লিফিক্স ভাষা হতে বর্তমানে ইমোজি পর্যন্ত কোন কোডের অন্তর্ভুক্ত?",
     "image": "",
     "options": [
       "EBCDIC",
@@ -4404,7 +4416,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 02",
-    "question": "বংলা বর্ণমালা কোন কোডভুক্ত",
+    "question": "বাংলা বর্ণমালা কোন কোডভুক্ত",
     "image": "",
     "options": [
       "BCD",
@@ -5048,7 +5060,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 03",
-    "question": "10010₂-111.11011₂= ?",
+    "question": "(1101.10010)₂ - (111.11011)₂ = ?",
     "image": "",
     "options": [
       "100.10111₂",
@@ -5669,7 +5681,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "31₁₀ সংখ্যাটির 2 is complement কত?",
+    "question": "31₁₀ সংখ্যাটির 2's complement কত?",
     "image": "",
     "options": [
       "11000111",
@@ -7358,7 +7370,7 @@
       "বাইনারি",
       "প্রাচীন হায়ারোগ্লিফিক",
       "রোমান",
-      "AKUvj"
+      "অক্টাল"
     ],
     "correctAnswer": "রোমান",
     "explanation": "",
@@ -7770,7 +7782,7 @@
       "মুসলিম",
       "গ্রিক",
       "খ্রিষ্টীয়",
-      "মীশরিয়ো"
+      "মিশরীয়"
     ],
     "correctAnswer": "খ্রিষ্টীয়",
     "explanation": "",
@@ -9012,7 +9024,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "রামিসার রোল (77)₈\n\nক্লাসে ICT শিক্ষক (1011.11)₂ ও (1101.10)₂ এর যোগফল নির্ণয় করতে বললেন। আরিফ (11011.11)₂ লিখল। সে কত বেশি লিখল?",
+    "question": "ক্লাসে ICT শিক্ষক (1011.11)₂ ও (1101.10)₂ এর যোগফল নির্ণয় করতে বললেন। আরিফ (11011.11)₂ লিখল। সে কত বেশি লিখল?",
     "image": "",
     "options": [
       "101.10",
@@ -10460,7 +10472,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 02",
-    "question": "সংখ্যা পদ্ধতি\n\nঅকট্যাল সংখ্যা পদ্ধতিতে  77 এর পরের সংখ্যাটি কত?",
+    "question": "অকট্যাল সংখ্যা পদ্ধতিতে  77 এর পরের সংখ্যাটি কত?",
     "image": "",
     "options": [
       "78",
@@ -11276,7 +11288,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 42",
-    "question": "(1F)₁₆ এর আগের সংখ্যা এবং পরের সংখ্যার যোগফল কত?",
+    "question": "BC এর পূর্বের মান কত?",
     "image": "",
     "options": [
       "(230)₁₆",
@@ -11901,7 +11913,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৩ঊঋ এর পরের সংখ্যাটি কোনটি?",
+    "question": "3EF এর পরের সংখ্যাটি কোনটি?",
     "image": "",
     "options": [
       "3F0",
@@ -12100,7 +12112,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 42",
-    "question": "১,৭, উ ধারাটির পরবর্তী মান কত?",
+    "question": "1, 7, D ধারাটির পরবর্তী মান কত?",
     "image": "",
     "options": [
       "A",
@@ -12307,7 +12319,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ঋঋ- এর পরের মান কত?",
+    "question": "FF- এর পরের মান কত?",
     "image": "",
     "options": [
       "FF0",
@@ -12510,7 +12522,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "২,৭, ঈ ধারাটির পরবর্তী সংখ্যা কোনটি?",
+    "question": "2, 7, C ধারাটির পরবর্তী সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "13",
@@ -12924,7 +12936,7 @@
     "image": "",
     "options": [
       "বাইনারি",
-      "`kwgK",
+      "দশমিক",
       "ষোড়শ",
       "অষ্টক"
     ],
@@ -13119,7 +13131,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "হেক্সাডেসিমাল সংখ্যা পদ্ধতিতে ১ঋঋ এর পূর্ববর্তী সংখ্যা কোনটি?",
+    "question": "হেক্সাডেসিমাল সংখ্যা পদ্ধতিতে 1FF এর পূর্ববর্তী সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "2FF",
@@ -13944,7 +13956,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "হেক্সাডেসিমাল পদ্ধতিতে ৮, অ, ঈ, ঊ ... পরের সংখ্যা নিচের কোনটি?",
+    "question": "হেক্সাডেসিমাল পদ্ধতিতে 8, A, C, E ... পরের সংখ্যা নিচের কোনটি?",
     "image": "",
     "options": [
       "F",
@@ -14147,12 +14159,12 @@
     "question": "১৬ ভিত্তিক সংখ্যায় ইংরেজি বর্ণমালার কয়টি প্রতীক রয়েছে?",
     "image": "",
     "options": [
-      "PviwU",
-      "QqwU",
-      "AvUwU",
-      "`kwU"
+      "চারটি",
+      "ছয়টি",
+      "আটটি",
+      "দশটি"
     ],
-    "correctAnswer": "QqwU",
+    "correctAnswer": "ছয়টি",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -14338,7 +14350,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 43",
-    "question": "ঙী ১২৩ দশভিত্তিক সমান?",
+    "question": "0x 123 দশভিত্তিক সমান?",
     "image": "",
     "options": [
       "91",
@@ -14973,7 +14985,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "78₁₀ = ?",
+    "question": "31.78₁₀ = ?",
     "image": "",
     "options": [
       "A1.D7₁₆",
@@ -15800,7 +15812,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ইঅ এর সমকক্ষ কোনটি?",
+    "question": "BA এর সমকক্ষ কোনটি?",
     "image": "",
     "options": [
       "01011010",
@@ -17452,7 +17464,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "হেক্সাডেসিমেল সংখ্যা ৩উ এর সমতুল্য বাইনারি মান কত হবে?",
+    "question": "হেক্সাডেসিমেল সংখ্যা 3D এর সমতুল্য বাইনারি মান কত হবে?",
     "image": "",
     "options": [
       "111011",
@@ -17874,7 +17886,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "12A7C₁₆ = X₈ হলে ঢ = ?",
+    "question": "12A7C₁₆ = X₈ হলে X = ?",
     "image": "",
     "options": [
       "225714",
@@ -18215,7 +18227,11 @@
     "modelTestNos": [
       "Model Test 44",
       "Live Exam 44"
-    ]
+    ],
+    "uddipokGroup": "grp_ch6_002",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fac",
@@ -18422,7 +18438,11 @@
     "correctAnswer": "8",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.455Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_002",
+    "uddipokOrder": 2,
+    "context_stem": "| Name | Designation | J-Date |\n| --- | --- | --- |\n| Mr. X | Manager | 10/18/2012 |\n| Mr. Y | S-Officer | 12/12/2014 |\n| Mr. Z | S-Officer | 12/15/2014 |\n| Mr. S | Manager | 05/25/2016 |\n| Mr. T | Manager | 05/25/2016 |\n| Mr. P | Manager | 11/20/2018 |",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fad",
@@ -18632,7 +18652,11 @@
     "correctAnswer": "কুয়েরি",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.455Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_003",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fae",
@@ -18840,9 +18864,9 @@
     "createdAt": "2026-11-08T06:54:55.455Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "| E-ID | NAME | ADDRESS | MOBILE NO. | SALARY(TK.) |\n| --- | --- | --- | --- | --- |\n| 1001 | BIR | SYLHET | 01712673 | 20,000 |\n| 1002 | RAJ | DHAKA | 0152390 | 30,000 |\n| 1003 | RICHI | SYLHET | 0182341 | 35,000 |\n| 1004 | ARJUN | SUNAMGANJ | 0192311 | 40,000 |",
+    "uddipokGroup": "grp_ch6_003",
+    "uddipokOrder": 2
   },
   {
     "_id": "6af015f629f22f72f1eb2faf",
@@ -19465,7 +19489,11 @@
     "correctAnswer": "One to one",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_004",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fb2",
@@ -19536,7 +19564,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৭₈ ও 9.A₁₆ -এর যোগফল কোনটি?",
+    "question": "3.7₈ ও 9.A₁₆ -এর যোগফল কোনটি?",
     "image": "",
     "options": [
       "4.8₈",
@@ -19667,9 +19695,9 @@
     "createdAt": "2026-11-08T06:54:55.456Z",
     "__v": 0,
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "| Em-ID | Salary |  | Em-ID | Address | DOB |\n| --- | --- | --- | --- | --- | --- |\n| E-101 | 40000 |  | E-101 | Ctg | 01/10/88 |\n| E-102 | 50000 |  | E-102 | Dha | 01/02/88 |\n| E-103 | 35000 |  | E-103 | Com | 02/03/89 |\n| E-104 | 30000 |  | E-104 | Raj | 05/10/87 |\n| Table-1 |  | Table-2 |  |  |  |",
+    "uddipokGroup": "grp_ch6_004",
+    "uddipokOrder": 2
   },
   {
     "_id": "6af015f629f22f72f1eb2fb3",
@@ -19749,7 +19777,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "দশমিক পদ্ধতির '২' লিখতে হলে বাইনারিতে লিখতে হবেু",
+    "question": "দশমিক পদ্ধতির '২' লিখতে হলে বাইনারিতে লিখতে হবে–",
     "image": "",
     "options": [
       "00",
@@ -19885,7 +19913,11 @@
     "correctAnswer": "Roll",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_005",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fb4",
@@ -19960,7 +19992,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "[২-এর পরিপূরক]\n\n7₈ ও F₁₆ এর বাইনারি যোগফল কত?",
+    "question": "7₈ ও F₁₆ এর বাইনারি যোগফল কত?",
     "image": "",
     "options": [
       "10111",
@@ -20080,7 +20112,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উপরের ডেটাবেজ Name ফিলে ডেটাটাইম কোনটি?",
+    "question": "উপরের ডেটাবেজ Name ফিল্ডে ডেটাটাইপ কোনটি?",
     "image": "",
     "options": [
       "টেক্সট",
@@ -20091,7 +20123,11 @@
     "correctAnswer": "টেক্সট",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_005",
+    "uddipokOrder": 2,
+    "context_stem": "| Name | Roll | Section | GPA |\n| --- | --- | --- | --- |\n| Atik | 1001 | A | 5.00 |\n| Abir | 1002 | B | 4.83 |\n| Asif | 1003 | C | 4.50 |",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fb5",
@@ -20300,7 +20336,11 @@
     "correctAnswer": "টেবিলের সব ফিল্ডকে",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_006",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fb6",
@@ -20497,7 +20537,11 @@
     "correctAnswer": "i ও iii",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.456Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch6_006",
+    "uddipokOrder": 2,
+    "context_stem": "SELECT*\nFROM emp\nWHERE Job = ‘Clerk’",
+    "context_image": ""
   },
   {
     "_id": "6af015f629f22f72f1eb2fb7",
@@ -21151,18 +21195,18 @@
   },
   {
     "_id": "6aef62db441e8a8634d0c967",
-    "serialNo": 102,
+    "serialNo": 289,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "অভিন্ন তথ্যভিত্তিক বহুনির্বাচনি প্রশ্ন ও উত্তর\nসত্যক সারণিটি দেখে প্রশ্নের উত্তর দাও:\n| ইনপুট | আউটপুট |  |\n| :---: | :---: | :---: |\n| P | Q | R |\n| ০ | ০ | ০ |\n| ০ | ১ | ১ |\n| ১ | ০ | ১ |\n| ১ | ১ | ১ |\nউদ্দীপকে কোন গেইটটির আউটপুট দেওয়া আছে?",
+    "question": "সত্যক সারণিটি দেখে প্রশ্নের উত্তর দাও:\n| ইনপুট | আউটপুট |  |\n| :---: | :---: | :---: |\n| P | Q | R |\n| ০ | ০ | ০ |\n| ০ | ১ | ১ |\n| ১ | ০ | ১ |\n| ১ | ১ | ১ |\nউদ্দীপকে কোন গেইটটির আউটপুট দেওয়া আছে?",
     "image": "",
     "options": [
       "OR",
@@ -21357,12 +21401,12 @@
   },
   {
     "_id": "6aef62db441e8a8634d0c968",
-    "serialNo": 103,
+    "serialNo": 290,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
@@ -21612,11 +21656,11 @@
     "image": "",
     "options": [
       "+ 127",
-      "ু ১২৭",
-      "ু ১২৮",
+      "- 127",
+      "- 128",
       "+ 128"
     ],
-    "correctAnswer": "+ 128",
+    "correctAnswer": "- 128",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -21802,7 +21846,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোড\n\nকোনটি নিউম্যারিক কোড?",
+    "question": "কোনটি নিউম্যারিক কোড?",
     "image": "",
     "options": [
       "BCD",
@@ -22990,7 +23034,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উ এর আসকি কোড এর ডেসিমেল ৬৮ হলে ম এর আসকি কোড এর ডেসিমেল কত?",
+    "question": "D এর অ্যাসকি কোড এর ডেসিমেল 68 হলে g এর অ্যাসকি কোড এর ডেসিমেল কত?",
     "image": "",
     "options": [
       "102",
@@ -23392,7 +23436,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "\"ধ\" বর্ণটির ASCII-৪ মান কোনটি?",
+    "question": "\"a\" বর্ণটির ASCII-4 মান কোনটি?",
     "image": "",
     "options": [
       "01000001",
@@ -23596,7 +23640,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বহুপদী সমাপ্তিসূচক বহুনির্বাচনি প্রশ্ন ও উত্তর\n\n৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তভুর্ক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
+    "question": "৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তর্ভুক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -23756,12 +23800,12 @@
   },
   {
     "_id": "6aef62db441e8a8634d0c974",
-    "serialNo": 115,
+    "serialNo": 291,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
@@ -24421,7 +24465,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 44",
-    "question": "২৫₁₀ এর সমতুল্য মান হবে-\ni. 113.2₈\nii. 4B.4₁₆\niii. 110101.11₂\nনিচের কোনটি সঠিক?",
+    "question": "75.25₁₀ এর সমতুল্য মান হবে-\ni. 113.2₈\nii. 4B.4₁₆\niii. 110101.11₂\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -25034,10 +25078,10 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোন সংখা পদ্ধতি ব্যবহার করে কম্পিউটার অভ্যন্তরীণ কাজ করে?",
+    "question": "কোন সংখ্যা পদ্ধতি ব্যবহার করে কম্পিউটার অভ্যন্তরীণ কাজ করে?",
     "image": "",
     "options": [
-      "`kwgK",
+      "দশমিক",
       "বাইনারি",
       "অক্টাল",
       "হেক্সাডেসিমাল"
@@ -25190,12 +25234,12 @@
   },
   {
     "_id": "6aef62db441e8a8634d0c97b",
-    "serialNo": 122,
+    "serialNo": 292,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
@@ -25828,7 +25872,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৭৫₁₀-এর সমতুল্য বাইনারি সংখ্যা কোনটি?",
+    "question": "(75.75)₁₀-এর সমতুল্য বাইনারি সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "100100.11",
@@ -26026,7 +26070,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "০১₂-এর সমকক্ষ অক্টাল সংখ্যা কোনটি?",
+    "question": "(10101.01)₂-এর সমকক্ষ অক্টাল সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "52.1₈",
@@ -26223,7 +26267,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "৪, ৮, ঈ, অনুক্রমটির পরের মান কত?",
+    "question": "4, 8, C, অনুক্রমটির পরের মান কত?",
     "image": "",
     "options": [
       "D",
@@ -26626,7 +26670,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "১১₂ এবং ১০১.১₂ এর বিয়োগফল কত হবে?",
+    "question": "(1011.11)₂ এবং (101.1)₂ এর বিয়োগফল কত হবে?",
     "image": "",
     "options": [
       "110.01₂",
@@ -27625,9 +27669,9 @@
     "question": "কোনটি জটিল ও অবৈজ্ঞানিক সংখ্যা যা এখনও ব্যবহার করা হয়?",
     "image": "",
     "options": [
-      "wgkixq",
-      "ব্যবলিয়ান",
-      "gvqvb",
+      "মিশরীয়",
+      "ব্যাবিলিয়ান",
+      "মায়ান",
       "রোমান"
     ],
     "correctAnswer": "রোমান",
@@ -27818,7 +27862,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(৫অ)₁₆ এর পরের সংখ্যাটি কত",
+    "question": "(5A)₁₆ এর পরের সংখ্যাটি কত",
     "image": "",
     "options": [
       "(6A)₁₆",
@@ -28219,7 +28263,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "দুটি সংখ্যার পাথর্ক্য (১ঋ)₁₆। ১ম সংখ্যাটি (৫৮)₁₀ হলে ২য় সংখ্যাটি কত?",
+    "question": "দুটি সংখ্যার পার্থক্য (1F)₁₆। ১ম সংখ্যাটি (৫৮)₁₀ হলে ২য় সংখ্যাটি কত?",
     "image": "",
     "options": [
       "(11011)₂",
@@ -28419,15 +28463,15 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(১০০)₂ এবং (১অ)₁₆ এর যোগফল কত?",
+    "question": "(১০০)₂ এবং (1A)₁₆ এর যোগফল কত?",
     "image": "",
     "options": [
       "1AA",
       "1B",
       "AF",
-      "lE"
+      "1E"
     ],
-    "correctAnswer": "lE",
+    "correctAnswer": "1E",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -29213,7 +29257,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(অ + ই + ঈ)₁₆ এর সমতুল্য মান কোনটি?",
+    "question": "(A + B + C)₁₆ এর সমতুল্য মান কোনটি?",
     "image": "",
     "options": [
       "(33)₈",
@@ -29605,7 +29649,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "ক্লাশে শিক্ষক (১০১১.১১)₂ ও (১১০১.১০)₂ এর যোগফল নির্ণয় করতে বললেন। একজন শিক্ষাথীর্ (১১০১১.১১)₂ লিখল। সে কত বেশি লিখল?",
+    "question": "ক্লাশে শিক্ষক (১০১১.১১)₂ ও (১১০১.১০)₂ এর যোগফল নির্ণয় করতে বললেন। একজন শিক্ষার্থী (১১০১১.১১)₂ লিখল। সে কত বেশি লিখল?",
     "image": "",
     "options": [
       "10.10",
@@ -29812,12 +29856,12 @@
     "question": "(১১০১১.১১০১১১)₂ এর সমতুল্য হেক্সাডেসিমেল সংখ্যা কত?",
     "image": "",
     "options": [
-      "lB.37",
-      "lB.DC",
+      "1B.37",
+      "1B.DC",
       "D8.DC",
       "D8.37"
     ],
-    "correctAnswer": "lB.DC",
+    "correctAnswer": "1B.DC",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -30012,7 +30056,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ঊঋঋ এর পরের সংখ্যাটি কত?",
+    "question": "EFF এর পরের সংখ্যাটি কত?",
     "image": "",
     "options": [
       "100",
@@ -30211,12 +30255,12 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 03",
-    "question": "২ ইঅউ.৮ঈ কোন ধরনের সংখ্যা?",
+    "question": "2 BAD.8C কোন ধরনের সংখ্যা?",
     "image": "",
     "options": [
-      "`kwgK",
+      "দশমিক",
       "বাইনারি",
-      "AKUvj",
+      "অক্টাল",
       "হেক্সাডেসিমেল"
     ],
     "correctAnswer": "হেক্সাডেসিমেল",
@@ -30745,12 +30789,12 @@
     "question": "একজন শিক্ষক অনেক শিক্ষার্থীকে পড়ান—এটি কোন ধরনের রিলেশনশিপ?",
     "image": "",
     "options": [
-      "One-to-One\t(",
-      ") One-to-Many",
+      "One-to-One",
+      "One-to-Many",
       "Many-to-One",
       "Many-to-Many"
     ],
-    "correctAnswer": ") One-to-Many",
+    "correctAnswer": "One-to-Many",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.457Z",
     "__v": 0
@@ -31227,7 +31271,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(১০০)₂ এবং (অঅ)₁₆ এর যোগফল কত?",
+    "question": "(১০০)₂ এবং (AA)₁₆ এর যোগফল কত?",
     "image": "",
     "options": [
       "1 AA",
@@ -33249,7 +33293,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(ইঋঊ)₁₆ এর সমতুল্য অকটাল মান কত?",
+    "question": "(BFE)₁₆ এর সমতুল্য অকটাল মান কত?",
     "image": "",
     "options": [
       "(5774)₈",
@@ -33443,7 +33487,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বাইনারি যোগ বিয়োগ\n\n(1010.1101)₂ + (101.101)₂ = ?",
+    "question": "(1010.1101)₂ + (101.101)₂ = ?",
     "image": "",
     "options": [
       "(10000.0111)₂",
@@ -33651,7 +33695,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(১০০০.১১১০০)₂থ ু (১০১.০১০০১)₂ = ?",
+    "question": "(1000.11100)₂ - (১০১.০১০০১)₂ = ?",
     "image": "",
     "options": [
       "0011.10011",
@@ -34047,7 +34091,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 42",
-    "question": "[২-এর পরিপূরক]\n\n২ এর পরিপূরক পদ্ধতিতে কোনটি ব্যবহার করা হয়?",
+    "question": "২ এর পরিপূরক পদ্ধতিতে কোনটি ব্যবহার করা হয়?",
     "image": "",
     "options": [
       "যোগ করে",
@@ -34451,7 +34495,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "প্যারিটি বিটযুক্ত কোড কত বির্টের?",
+    "question": "প্যারিটি বিটযুক্ত কোড কত বিটের?",
     "image": "",
     "options": [
       "3",
@@ -34575,11 +34619,11 @@
     "image": "",
     "options": [
       "UNIQUE",
-      "DISTINCT(",
-      ") DIFFERENT",
+      "DISTINCT",
+      "DIFFERENT",
       "SINGLE"
     ],
-    "correctAnswer": "DISTINCT(",
+    "correctAnswer": "DISTINCT",
     "explanation": "",
     "createdAt": "2026-11-08T06:54:55.458Z",
     "__v": 0
@@ -34852,7 +34896,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 41",
-    "question": "ু ৫ এর ২ এর পরিপূরক মান কত?",
+    "question": "- 5 এর ২ এর পরিপূরক মান কত?",
     "image": "",
     "options": [
       "1101",
@@ -35056,7 +35100,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোড\n\nঅ্যাসকিতে প্রতীক নির্দেশক কোড কয়টি?",
+    "question": "অ্যাসকিতে প্রতীক নির্দেশক কোড কয়টি?",
     "image": "",
     "options": [
       "16",
@@ -35449,7 +35493,7 @@
     "question": "নিচের কোনটি ১৬ বিটের কোড?",
     "image": "",
     "options": [
-      "ASCll",
+      "ASCII",
       "BCD",
       "EBCDIC",
       "UNICODE"
@@ -36071,11 +36115,11 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বাংলা ভাষাকে কম্পিউটারে অন্তভুর্ক্ত করার জন্য বর্তমানে কোন ধরনের কোড ব্যবহৃত হয়?",
+    "question": "বাংলা ভাষাকে কম্পিউটারে অন্তর্ভুক্ত করার জন্য বর্তমানে কোন ধরনের কোড ব্যবহৃত হয়?",
     "image": "",
     "options": [
       "BCD",
-      "ASCll",
+      "ASCII",
       "EBCDIC",
       "UNICODE"
     ],
@@ -36471,7 +36515,7 @@
     "question": "কোন কোড দশমিক সংখ্যাকে বাইনারি সংখ্যায় রূপান্তর করে?",
     "image": "",
     "options": [
-      "ASCll",
+      "ASCII",
       "EBCDIC",
       "UNICODE",
       "BCD"
@@ -36669,7 +36713,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(- ৪২)₁₀ সংখ্যাটি উপস্থাপনায় ব্যবহৃত গঠন হলো—\ni. প্রকৃত মান গঠন\nii. ১-এর পরিপূরক গঠন\niii. [২-এর পরিপূরক] MVb\nনিচের কোনটি সঠিক?",
+    "question": "(- ৪২)₁₀ সংখ্যাটি উপস্থাপনায় ব্যবহৃত গঠন হলো—\ni. প্রকৃত মান গঠন\nii. ১-এর পরিপূরক গঠন\niii. ২-এর পরিপূরক মান\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -36866,7 +36910,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "অভিন্ন তথ্যভিত্তিক প্রশ্নোত্তর\nউদ্দীপকটি পড়ে ১৮০ ও ১৮১ নং প্রশ্নের উত্তর দাও:\nক্লাসে শিক্ষক আতিককে তার বয়স জিজ্ঞেস করেন। আতিক বলল, তার বয়স (১০১০০)₂।\n\nআতিকের বয়সের সমকক্ষ সংখ্যা হলো—ু",
+    "question": "উদ্দীপকটি পড়ে ১৮০ ও ১৮১ নং প্রশ্নের উত্তর দাও:\nক্লাসে শিক্ষক আতিককে তার বয়স জিজ্ঞেস করেন। আতিক বলল, তার বয়স (১০১০০)₂।\n\nআতিকের বয়সের সমকক্ষ সংখ্যা হলো—",
     "image": "",
     "options": [
       "(20)₈",
@@ -36884,7 +36928,11 @@
       "Live Exam 03",
       "Model Test 48",
       "Live Exam 48"
-    ]
+    ],
+    "uddipokGroup": "grp_ch3_1_002",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e0fd",
@@ -37073,15 +37121,19 @@
     "question": "দশ বছর পর আতিকের বয়স হেক্সাডেসিমালে কত হবে?",
     "image": "",
     "options": [
-      "(lD)₁₆",
-      "(lE)₁₆",
-      "(lF)₁₆",
+      "(1D)₁₆",
+      "(1E)₁₆",
+      "(1F)₁₆",
       "(2D)₁₆"
     ],
-    "correctAnswer": "(lE)₁₆",
+    "correctAnswer": "(1E)₁₆",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_002",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: ক্লাসে শিক্ষক আতিককে তার বয়স জিজ্ঞেস করেন। আতিক বলল, তার বয়স (১০১০০)₂।",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e0fe",
@@ -37273,7 +37325,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ে ১৮২ ও ১৮৩ নং প্রশ্নের উত্তর দাও:\nশিক্ষক করিমকে জিজ্ঞেস করলেন তোমার ক্লাস রোল কত? করিম উত্তর দিল ৩উ.\n\nউদ্দীপকের সংখ্যাটির সমকক্ষ সংখ্যা কত?",
+    "question": "উদ্দীপকটি পড়ে ১৮২ ও ১৮৩ নং প্রশ্নের উত্তর দাও:\nশিক্ষক করিমকে জিজ্ঞেস করলেন তোমার ক্লাস রোল কত? করিম উত্তর দিল 3D.\n\nউদ্দীপকের সংখ্যাটির সমকক্ষ সংখ্যা কত?",
     "image": "",
     "options": [
       "61",
@@ -37284,7 +37336,11 @@
     "correctAnswer": "61",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_003",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e0ff",
@@ -37466,7 +37522,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ে ১৮২ ও ১৮৩ নং প্রশ্নের উত্তর দাও:\nশিক্ষক করিমকে জিজ্ঞেস করলেন তোমার ক্লাস রোল কত? করিম উত্তর দিল ৩উ.\n\nউদ্দীপকে করিমের রোলের সাথে (৫)₁₀ যোগ করলে সংখ্যাটি কত হবে",
+    "question": "উদ্দীপকে করিমের রোলের সাথে (৫)₁₀ যোগ করলে সংখ্যাটি কত হবে?",
     "image": "",
     "options": [
       "(28)₈",
@@ -37477,7 +37533,11 @@
     "correctAnswer": "(66)₁₀",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_003",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: শিক্ষক করিমকে জিজ্ঞেস করলেন তোমার ক্লাস রোল কত? করিম উত্তর দিল 3D.",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e100",
@@ -37663,7 +37723,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "নিচের উদ্দীপকটি পড় এবং ১৮৪ ও ১৮৫ নং প্রশ্নের উত্তর দাও:\nএকজন ফল বিক্রেতা (৫অ)₁₆ টাকার আপেল ও (৫০)₈ টাকার কমলা বিক্রয় করে সর্বমোট (২০)₈ টাকা লাভ করে।\n\nদশমিক পদ্ধতি বিক্রেতার লাভের পরিমাণ কত?",
+    "question": "নিচের উদ্দীপকটি পড় এবং ১৮৪ ও ১৮৫ নং প্রশ্নের উত্তর দাও:\nএকজন ফল বিক্রেতা (5A)₁₆ টাকার আপেল ও (৫০)₈ টাকার কমলা বিক্রয় করে সর্বমোট (২০)₈ টাকা লাভ করে।\n\nদশমিক পদ্ধতি বিক্রেতার লাভের পরিমাণ কত?",
     "image": "",
     "options": [
       "10",
@@ -37674,7 +37734,11 @@
     "correctAnswer": "16",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_004",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e101",
@@ -37867,7 +37931,11 @@
     "correctAnswer": "202",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_004",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: একজন ফল বিক্রেতা (5A)₁₆ টাকার আপেল ও (৫০)₈ টাকার কমলা বিক্রয় করে সর্বমোট (২০)₈ টাকা লাভ করে।",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e102",
@@ -37983,7 +38051,7 @@
       "CREATE TABLE table_name (column_name datatype);",
       "MAKE TABLE table_name;",
       "NEW TABLE table_name;",
-      "ADD TABLE table_name;​"
+      "ADD TABLE table_name;"
     ],
     "correctAnswer": "CREATE TABLE table_name (column_name datatype);",
     "explanation": "",
@@ -38066,7 +38134,11 @@
     "correctAnswer": "(55)₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_005",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e103",
@@ -38181,7 +38253,7 @@
       "রিলেশনাল মডেল (Relational Model)",
       "হায়ারার্কিকাল মডেল",
       "নেটওয়ার্ক মডেল",
-      "ফ্ল্যাট ফাইল মডেল​"
+      "ফ্ল্যাট ফাইল মডেল"
     ],
     "correctAnswer": "রিলেশনাল মডেল (Relational Model)",
     "explanation": "",
@@ -38264,7 +38336,11 @@
     "correctAnswer": "(110111)₂",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_005",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: মি. আতিক কামালকে বলল, \"তোমার বয়স কত\" কামাল বলল যে তার বয়স (১০১১০১)₂।",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e104",
@@ -38431,7 +38507,11 @@
     "correctAnswer": "(10110)₂",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_006",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e105",
@@ -38587,7 +38667,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড় এবং ১৮৮ ও ১৮৯ নং প্রশ্নের উত্তর দাও:\nশিক্ষক ছাত্রকে রোল নং জিজ্ঞাসা করল। ছাত্রটি বাইনারি পদ্ধতিতে রোল নং ১১০১ বলল।\n\n(১১১১১)₂ এর সমতুল্য দশমিক মান কত?",
+    "question": "(১১১১১)₂ এর সমতুল্য দশমিক মান কত?",
     "image": "",
     "options": [
       "31",
@@ -38598,7 +38678,11 @@
     "correctAnswer": "31",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "context_stem": "",
+    "context_image": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0
   },
   {
     "_id": "6aeb32daf84660475440e106",
@@ -38788,9 +38872,9 @@
       "Live Exam 48"
     ],
     "context_image": "",
-    "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "context_stem": "উদ্দীপক: শিক্ষক ছাত্রকে রোল নং জিজ্ঞাসা করল। ছাত্রটি বাইনারি পদ্ধতিতে রোল নং ১১০১ বলল।",
+    "uddipokGroup": "grp_ch3_1_006",
+    "uddipokOrder": 2
   },
   {
     "_id": "6aeb32daf84660475440e107",
@@ -38946,7 +39030,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "\"ধ\" বর্ণটির ASCII-৪ মান কোনটি?",
+    "question": "\"a\" বর্ণটির ASCII-4 মান কোনটি?",
     "image": "",
     "options": [
       "01000001",
@@ -39124,7 +39208,11 @@
     "correctAnswer": "0111",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_007",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": "/uploads/images/mcq_ch3_stimulus_signals.png"
   },
   {
     "_id": "6aeb32daf84660475440e109",
@@ -39601,7 +39689,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(অই)₁₆ এর সমতুল্যু\ni. (10101011)₂\nii. (253)₈\niii. (73)₁₀\nনিচের কোনটি সঠিক?",
+    "question": "(AB)₁₆ এর সমতুল্য–\ni. (10101011)₂\nii. (253)₈\niii. (73)₁₀\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -39777,7 +39865,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 42",
-    "question": "(ু ২৯৩)₁₀ সংখ্যাটি রেজিস্টারে স্টোর করতে কমপক্ষে কত বিটের প্রয়োজন",
+    "question": "(- 293)₁₀ সংখ্যাটি রেজিস্টারে স্টোর করতে কমপক্ষে কত বিটের প্রয়োজন",
     "image": "",
     "options": [
       "8",
@@ -39957,7 +40045,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 48",
-    "question": "কোনটি ৮ বিটের কোড?\ni. ASCll Code\nii. EBCDIC Code\niii. BCD Code\nনিচের কোনটি সঠিক?",
+    "question": "কোনটি ৮ বিটের কোড?\ni. ASCII Code\nii. EBCDIC Code\niii. BCD Code\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -40137,7 +40225,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(অ)₁₆ + (১০)₂ + (৭)₈ এর মান হতে পারেু\ni. (13)₁₆\nii. (23)₈\niii. (10011)₂\nনিচের কোনটি সঠিক?",
+    "question": "(A)₁₆ + (১০)₂ + (৭)₈ এর মান হতে পারে–\ni. (13)₁₆\nii. (23)₈\niii. (10011)₂\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -40314,7 +40402,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(১০১০)₂ এর সমতুল্য মানুু\ni. (10)₁₀\nii. (12)₈\niii. (14)₁₆\nনিচের কোনটি সঠিক?",
+    "question": "(১০১০)₂ এর সমতুল্য মান–\ni. (10)₁₀\nii. (12)₈\niii. (14)₁₆\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -40674,7 +40762,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 03",
-    "question": "১১১ সংখ্যাটি হতে পারেুু\ni. বাইনারি\nii. অকটাল\niii. ডেসিমেল\nনিচের কোনটি সঠিক?",
+    "question": "১১১ সংখ্যাটি হতে পারে–\ni. বাইনারি\nii. অকটাল\niii. ডেসিমেল\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i",
@@ -40853,7 +40941,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৭৬২ সংখ্যাটি হতে পারেু\ni. `kwgKii. AKUvj\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
+    "question": "৭৬২ সংখ্যাটি হতে পারে–\ni. দশমিক\nii. অক্টাল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -41027,7 +41115,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ে ১৫৯ ও ১৬০ নং প্রশ্নের উত্তর দাও:\n'ছ' নির্বাচনী পরীক্ষায় ICT বিষয়ে (১০০)₈ নম্বর পেয়েছে।\n\nউদ্দঈপকে বর্ণিত সংখ্যাটির হেক্সােেডসিমাল সংখ্যা হলো—",
+    "question": "উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:\n'Q' নির্বাচনী পরীক্ষায় ICT বিষয়ে (১০০)₈ নম্বর পেয়েছে।\n\nউদ্দীপকে বর্ণিত সংখ্যাটির হেক্সাডেসিমাল সংখ্যা হলো—",
     "image": "",
     "options": [
       "40",
@@ -41038,7 +41126,11 @@
     "correctAnswer": "40",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_008",
+    "uddipokOrder": 1,
+    "context_stem": "",
+    "context_image": ""
   },
   {
     "_id": "6aeb32daf84660475440e114",
@@ -41237,7 +41329,11 @@
     "correctAnswer": "(77)₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
-    "__v": 0
+    "__v": 0,
+    "uddipokGroup": "grp_ch3_1_008",
+    "uddipokOrder": 2,
+    "context_stem": "উদ্দীপক: 'Q' নির্বাচনী পরীক্ষায় ICT বিষয়ে (১০০)₈ নম্বর পেয়েছে।",
+    "context_image": ""
   },
   {
     "_id": "6ae9741b8dfcb51410ac733a",
@@ -41395,7 +41491,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তভুর্ক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
+    "question": "৩০৮ নিচের যে সংখ্যা পদ্ধতির অন্তর্ভুক্ত তা হলো-\ni. অক্টাল\nii. ডেসিমেল\niii. হেক্সাডেসিমেল\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -41568,15 +41664,15 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "কোন সংখা পদ্ধতি ব্যবহার করে কম্পিউটার অভ্যন্তরীণ কাজ করে?",
+    "question": "কোন সংখ্যা পদ্ধতি ব্যবহার করে কম্পিউটার অভ্যন্তরীণ কাজ করে?",
     "image": "",
     "options": [
-      "`kwgK",
+      "দশমিক",
       "বাইনারি",
       "অক্টাল",
       "হেক্সাডেসিমাল"
     ],
-    "correctAnswer": "`kwgK",
+    "correctAnswer": "বাইনারি",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -41933,7 +42029,7 @@
       "হেক্সাডেসিমাল",
       "সবগুলো"
     ],
-    "correctAnswer": "অক্টাল",
+    "correctAnswer": "সবগুলো",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -42281,7 +42377,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "৭৫₁₀-এর সমতুল্য বাইনারি সংখ্যা কোনটি?",
+    "question": "(75.75)₁₀-এর সমতুল্য বাইনারি সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "100100.11",
@@ -42289,7 +42385,7 @@
       "1001010.11",
       "1001011.11"
     ],
-    "correctAnswer": "100100.11",
+    "correctAnswer": "1001011.11",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0,
@@ -42460,7 +42556,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "০১₂-এর সমকক্ষ অক্টাল সংখ্যা কোনটি?",
+    "question": "(10101.01)₂-এর সমকক্ষ অক্টাল সংখ্যা কোনটি?",
     "image": "",
     "options": [
       "52.1₈",
@@ -42468,7 +42564,7 @@
       "25.2₈",
       "25.1₈"
     ],
-    "correctAnswer": "52.1₈",
+    "correctAnswer": "25.2₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -42646,7 +42742,7 @@
       "257₈",
       "255₈"
     ],
-    "correctAnswer": "256₈",
+    "correctAnswer": "257₈",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -42811,7 +42907,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "৪, ৮, ঈ, অনুক্রমটির পরের মান কত?",
+    "question": "4, 8, C, অনুক্রমটির পরের মান কত?",
     "image": "",
     "options": [
       "D",
@@ -42819,7 +42915,7 @@
       "10",
       "22"
     ],
-    "correctAnswer": "D",
+    "correctAnswer": "10",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0
@@ -42984,7 +43080,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "১১₂ এবং ১০১.১₂ এর বিয়োগফল কত হবে?",
+    "question": "(1011.11)₂ এবং (101.1)₂ এর বিয়োগফল কত হবে?",
     "image": "",
     "options": [
       "110.01₂",
@@ -43166,7 +43262,7 @@
       "100110₂",
       "100.11₂"
     ],
-    "correctAnswer": "10010₂",
+    "correctAnswer": "10011₂",
     "explanation": "",
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0,
@@ -53346,12 +53442,12 @@
   },
   {
     "_id": "6aef62db441e8a8634d0ca1c",
-    "serialNo": 283,
+    "serialNo": 293,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
@@ -54091,19 +54187,19 @@
   },
   {
     "_id": "6aef4900541019a0004afcd7",
-    "serialNo": 288,
+    "serialNo": 193,
     "categoryTypes": [
       "Chapter Practice"
     ],
     "categoryType": "Chapter Practice",
-    "chapter": "Chapter 3 (২য় অংশ): ডিজিটাল ডিভাইস ও লজিক গেট",
+    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
     "collegeName": "",
     "boardName": "",
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
     "question": "A ও B এর বুলিয়ান যোগফল সিগন্যাল-",
-    "image": "",
+    "image": "/uploads/images/mcq_ch3_stimulus_signals.png",
     "options": [
       "<img src=\"/uploads/images/mcq_ch3_opt_k.png\" style=\"vertical-align:middle; max-height:28px;\">",
       "<img src=\"/uploads/images/mcq_ch3_opt_l.png\" style=\"vertical-align:middle; max-height:28px;\">",
@@ -54115,10 +54211,10 @@
     "createdAt": "2026-11-07T15:51:28.435Z",
     "__v": 0,
     "liveExamNo": "",
-    "context_image": "",
+    "context_image": "/uploads/images/mcq_ch3_stimulus_signals.png",
     "context_stem": "",
-    "uddipokGroup": "",
-    "uddipokOrder": 0
+    "uddipokGroup": "grp_ch3_1_007",
+    "uddipokOrder": 2
   },
   {
     "_id": "6ae8b3fc04ce40b2c4ae9870",
@@ -63484,5 +63580,67 @@
     "context_stem": "উদ্দীপক: শুধুমাত্র তার দিয়ে ১০টি কম্পিউটার নিয়ে একটি ল্যাব নেটওয়ার্ক তৈরি করা হলো। একদিন একটি কম্পিউটার নষ্ট হওয়ায় সম্পূর্ণ নেটওয়ার্ক অচল হয়ে যায়।",
     "context_image": "",
     "createdAt": "2026-12-02T11:22:20.487Z"
+  },
+  {
+    "_id": "6aef4900541019a0004afcf1",
+    "serialNo": 15,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "collegeName": "",
+    "boardName": "",
+    "examYear": "2025",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "question": "এক বাইটের অর্ধেককে কী বলা হয়?",
+    "image": "",
+    "options": [
+      "নিবল",
+      "কম্পিউটার শব্দ",
+      "ডেসিমাল",
+      "ক্যারেক্টার"
+    ],
+    "correctAnswer": "নিবল",
+    "explanation": "",
+    "context_image": "",
+    "context_stem": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "createdAt": "2026-12-02T15:44:44.747Z",
+    "__v": 0
+  },
+  {
+    "_id": "6aef4900541019a0004afcf2",
+    "serialNo": 39,
+    "categoryTypes": [
+      "Chapter Practice"
+    ],
+    "categoryType": "Chapter Practice",
+    "chapter": "Chapter 3 (১ম অংশ): সংখ্যা পদ্ধতি (Number Systems)",
+    "collegeName": "",
+    "boardName": "",
+    "examYear": "2025",
+    "testPaperName": "",
+    "modelTestNo": "",
+    "liveExamNo": "",
+    "question": "তথ্য ও উপাত্ত সংরক্ষণের সাথে জড়িত-\ni. অ্যাডার\nii. ফ্লিপফ্লপ\niii. রেজিস্টার\nনিচের কোনটি সঠিক?",
+    "image": "",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctAnswer": "ii ও iii",
+    "explanation": "",
+    "context_image": "",
+    "context_stem": "",
+    "uddipokGroup": "",
+    "uddipokOrder": 0,
+    "createdAt": "2026-12-02T15:44:44.749Z",
+    "__v": 0
   }
 ]
