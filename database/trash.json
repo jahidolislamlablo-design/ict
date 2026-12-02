@@ -1,149 +1,5 @@
 [
   {
-    "_id": "6b0ac0747e2a74d1e904f2c6",
-    "itemType": "mcq",
-    "originalId": "6ae8b3fc04ce40b2c4ae9778",
-    "title": "ডাঃ শেফার পরীক্ষা-নিরীক্ষার বিষয়টির বৈশিষ্ট্য হলো-",
-    "details": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-    "data": {
-      "chapters": [],
-      "collegeNames": [],
-      "boardNames": [],
-      "examYears": [],
-      "testPaperNames": [],
-      "liveExamNos": [],
-      "image": "",
-      "_id": "6ae8b3fc04ce40b2c4ae9778",
-      "serialNo": 40,
-      "categoryTypes": [
-        "Chapter Practice"
-      ],
-      "categoryType": "Chapter Practice",
-      "chapter": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-      "collegeName": "",
-      "boardName": "",
-      "examYear": "2025",
-      "testPaperName": "",
-      "modelTestNo": "Model Test 51",
-      "question": "ডাঃ শেফার পরীক্ষা-নিরীক্ষার বিষয়টির বৈশিষ্ট্য হলো-",
-      "options": [
-        "নিম্ন তাপমাত্রার প্রয়োগ",
-        "শীতল আর্গন গ্যাসের ব্যবহার",
-        "টেলিপ্রেজেন্সের প্রয়োগ",
-        "সূক্ষ্ণ সুচযুক্ত নলের ব্যবহার"
-      ],
-      "correctAnswer": "টেলিপ্রেজেন্সের প্রয়োগ",
-      "explanation": "",
-      "createdAt": "2026-11-02T16:02:03.432Z",
-      "__v": 1,
-      "liveExamNo": "Live Exam 51",
-      "modelTestNos": [
-        "Model Test 51",
-        "Live Exam 51"
-      ]
-    },
-    "deletedAt": "2026-11-28T11:52:20.956Z"
-  },
-  {
-    "_id": "6b0ac0707e2a74d1e904f2c5",
-    "itemType": "mcq",
-    "originalId": "6ae8b3fc04ce40b2c4ae9772",
-    "title": "উদ্দীপকের আলোকে মি. ফরিদ সাহেবের লক্ষ্য হলো-\ni. \tপ্রতিকূল পরিবেশে উৎপাদন নিশ্চিত করা\nii. \tউৎপাদনের পরিমাণ বাড়ানো\niii. \tরোগ প্রতিরোধ ক্ষমতা বৃদ্ধি করা\nনিচের কোনটি সঠিক?",
-    "details": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-    "data": {
-      "chapters": [],
-      "collegeNames": [],
-      "boardNames": [],
-      "examYears": [],
-      "testPaperNames": [],
-      "liveExamNos": [],
-      "image": "",
-      "_id": "6ae8b3fc04ce40b2c4ae9772",
-      "serialNo": 34,
-      "categoryTypes": [
-        "Board Question",
-        "College Test Paper",
-        "Chapter Practice",
-        "Live Exam",
-        "Model Test"
-      ],
-      "categoryType": "Board Question",
-      "chapter": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-      "collegeName": "Chittagong College, Chittagong",
-      "boardName": "Rajshahi Board",
-      "examYear": "2025",
-      "testPaperName": "টেস্ট পেপার ২০২৬",
-      "modelTestNo": "Model Test 51",
-      "question": "উদ্দীপকের আলোকে মি. ফরিদ সাহেবের লক্ষ্য হলো-\ni. \tপ্রতিকূল পরিবেশে উৎপাদন নিশ্চিত করা\nii. \tউৎপাদনের পরিমাণ বাড়ানো\niii. \tরোগ প্রতিরোধ ক্ষমতা বৃদ্ধি করা\nনিচের কোনটি সঠিক?",
-      "options": [
-        "i ও ii",
-        "ii ও iii",
-        "i ও iii",
-        "i, ii ও iii"
-      ],
-      "correctAnswer": "i, ii ও iii",
-      "explanation": "",
-      "createdAt": "2026-11-02T16:02:03.411Z",
-      "__v": 1,
-      "liveExamNo": "Live Exam 51",
-      "modelTestNos": [
-        "Model Test 41",
-        "Live Exam 41",
-        "Model Test 51",
-        "Live Exam 51"
-      ]
-    },
-    "deletedAt": "2026-11-28T11:52:16.370Z"
-  },
-  {
-    "_id": "6b0ac06a7e2a74d1e904f2c4",
-    "itemType": "mcq",
-    "originalId": "6ae8b3fc04ce40b2c4ae975b",
-    "title": "কৃত্রিম বুদ্ধিমত্তার ক্ষেত্র হলো-\t[রা. বো. '২৫]\ni. \tমেশিন লার্নিং\t\nii. \tই-লার্নিং\niii. \tডিপ লার্নিং\nনিচের কোনটি সঠিক?",
-    "details": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-    "data": {
-      "chapters": [],
-      "collegeNames": [],
-      "boardNames": [],
-      "examYears": [],
-      "testPaperNames": [],
-      "liveExamNos": [],
-      "image": "",
-      "_id": "6ae8b3fc04ce40b2c4ae975b",
-      "serialNo": 11,
-      "categoryTypes": [
-        "Board Question",
-        "College Test Paper",
-        "Model Test",
-        "Chapter Practice"
-      ],
-      "categoryType": "Board Question",
-      "chapter": "Chapter 1: তথ্য ও যোগাযোগ প্রযুক্তি (বিশ্ব ও বাংলাদেশ)",
-      "collegeName": "Dhaka Residential Model College",
-      "boardName": "Rajshahi Board",
-      "examYear": "2025",
-      "testPaperName": "টেস্ট পেপার ২০২৬",
-      "modelTestNo": "Model Test 51",
-      "question": "কৃত্রিম বুদ্ধিমত্তার ক্ষেত্র হলো-\t[রা. বো. '২৫]\ni. \tমেশিন লার্নিং\t\nii. \tই-লার্নিং\niii. \tডিপ লার্নিং\nনিচের কোনটি সঠিক?",
-      "options": [
-        "i ও ii",
-        "i ও iii",
-        "ii ও iii",
-        "i, ii ও iii"
-      ],
-      "correctAnswer": "i ও iii",
-      "explanation": "",
-      "createdAt": "2026-11-02T16:02:03.319Z",
-      "__v": 1,
-      "liveExamNo": "Live Exam 51",
-      "modelTestNos": [
-        "Model Test 51",
-        "Live Exam 51"
-      ]
-    },
-    "deletedAt": "2026-11-28T11:52:10.196Z"
-  },
-  {
     "_id": "6b0abfe17e2a74d1e904f2c3",
     "itemType": "modelTest",
     "originalId": "6af1d14cab67463556e2c336",
@@ -168,7 +24,8 @@
       "createdAt": "2026-11-09T13:57:32.449Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:49:53.856Z"
+    "deletedAt": "2026-11-28T11:49:53.856Z",
+    "__v": 0
   },
   {
     "_id": "6b0abeca7e2a74d1e904f2c1",
@@ -195,7 +52,8 @@
       "createdAt": "2026-11-08T07:44:20.033Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:45:14.182Z"
+    "deletedAt": "2026-11-28T11:45:14.182Z",
+    "__v": 0
   },
   {
     "_id": "6b0abec57e2a74d1e904f2c0",
@@ -222,7 +80,8 @@
       "createdAt": "2026-11-08T07:44:20.032Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:45:09.547Z"
+    "deletedAt": "2026-11-28T11:45:09.547Z",
+    "__v": 0
   },
   {
     "_id": "6b0abec17e2a74d1e904f2bf",
@@ -249,7 +108,8 @@
       "createdAt": "2026-11-08T07:44:20.032Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:45:05.996Z"
+    "deletedAt": "2026-11-28T11:45:05.996Z",
+    "__v": 0
   },
   {
     "_id": "6b0abebe7e2a74d1e904f2be",
@@ -276,7 +136,8 @@
       "createdAt": "2026-11-11T05:25:56.358Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:45:02.433Z"
+    "deletedAt": "2026-11-28T11:45:02.433Z",
+    "__v": 0
   },
   {
     "_id": "6b0abebb7e2a74d1e904f2bd",
@@ -303,7 +164,8 @@
       "createdAt": "2026-11-11T12:30:29.047Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:44:59.000Z"
+    "deletedAt": "2026-11-28T11:44:59.000Z",
+    "__v": 0
   },
   {
     "_id": "6b0abeb67e2a74d1e904f2bc",
@@ -330,7 +192,8 @@
       "createdAt": "2026-11-11T05:25:25.447Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:44:54.767Z"
+    "deletedAt": "2026-11-28T11:44:54.767Z",
+    "__v": 0
   },
   {
     "_id": "6b0abeb37e2a74d1e904f2bb",
@@ -357,7 +220,8 @@
       "createdAt": "2026-11-11T05:22:53.370Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:44:51.815Z"
+    "deletedAt": "2026-11-28T11:44:51.815Z",
+    "__v": 0
   },
   {
     "_id": "6b0abeb07e2a74d1e904f2ba",
@@ -384,7 +248,8 @@
       "createdAt": "2026-11-11T05:22:11.682Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:44:48.384Z"
+    "deletedAt": "2026-11-28T11:44:48.384Z",
+    "__v": 0
   },
   {
     "_id": "6b0abe7d7e2a74d1e904f2b9",
@@ -411,7 +276,8 @@
       "createdAt": "2026-11-14T07:46:44.723Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:43:57.528Z"
+    "deletedAt": "2026-11-28T11:43:57.528Z",
+    "__v": 0
   },
   {
     "_id": "6b0abe707e2a74d1e904f2b8",
@@ -438,6 +304,7 @@
       "createdAt": "2026-11-11T05:16:53.218Z",
       "__v": 0
     },
-    "deletedAt": "2026-11-28T11:43:44.747Z"
+    "deletedAt": "2026-11-28T11:43:44.747Z",
+    "__v": 0
   }
 ]
