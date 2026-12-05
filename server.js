@@ -3678,12 +3678,13 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
 
     if (isConnected && typeof Mcq !== 'undefined') {
       try {
-        // First clear previous assignments for this model test / live exam
-        await Mcq.updateMany({ modelTestNo: modelTestTag }, { $set: { modelTestNo: '' } });
-        await Mcq.updateMany({ liveExamNo: liveExamTag }, { $set: { liveExamNo: '' } });
+        // First clear previous assignments for this model test / live exam (both padded '05' and unpadded '5')
+        const tagRegex = new RegExp(`(Model Test|Live Exam)\\s*0?${rawNum}(?!\\d)`, 'i');
+        await Mcq.updateMany({ modelTestNo: tagRegex }, { $set: { modelTestNo: '' } });
+        await Mcq.updateMany({ liveExamNo: tagRegex }, { $set: { liveExamNo: '' } });
         await Mcq.updateMany(
-          { modelTestNos: { $in: [modelTestTag, liveExamTag] } },
-          { $pull: { modelTestNos: { $in: [modelTestTag, liveExamTag] } } }
+          { modelTestNos: tagRegex },
+          { $pull: { modelTestNos: tagRegex } }
         );
 
         for (const m of finalSelected) {
