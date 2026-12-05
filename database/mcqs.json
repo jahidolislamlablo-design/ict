@@ -118,7 +118,7 @@
       "০",
       "১",
       "AB",
-      "A̅"
+      "$\\\\overline{}$"
     ],
     "correctAnswer": "১",
     "explanation": "",
@@ -571,7 +571,7 @@
       "(ঘ)"
     ],
     "correctAnswer": "(গ)",
-    "explanation": "উপরের সার্কিটের সমীকরণ F = ((A+B)̅ · (B+C)̅)̅ = (A+B) + (B+C) = A + B + C, যা ৩-ইনপুট বিশিষ্ট OR গেট (গ) নির্দেশ করে।",
+    "explanation": "উপরের সার্কিটের সমীকরণ $F = (\\\\overline{()}$ · $\\\\overline{()}) = (A+B) + (B+C) = A + B + C$, যা ৩-ইনপুট বিশিষ্ট OR গেট (গ) নির্দেশ করে।",
     "createdAt": "2026-11-07T17:41:47.489Z",
     "__v": 0
   },
@@ -786,12 +786,12 @@
     "question": "ডি-মরগানের উপপাদ্য কোনটি?",
     "image": "",
     "options": [
-      "A ⨁ B=A̅B+AB̅",
-      "(AB)̅=A̅+B̅",
-      "(A+B)̅=A. B̅",
+      "$A ⨁ B=\\\\overline{}B+A\\\\overline{}$",
+      "$\\\\overline{()}=\\\\overline{}+\\\\overline{}$",
+      "$\\\\overline{()}=A. \\\\overline{}$",
       "A+AB=A"
     ],
-    "correctAnswer": "(AB)̅=A̅+B̅",
+    "correctAnswer": "$\\\\overline{()}=\\\\overline{}+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.489Z",
     "__v": 0
@@ -2109,13 +2109,13 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(AB)̅(A+B) এর সরলীকৃত মান কত?",
+    "question": "$\\\\overline{()}(A+B)$ এর সরলীকৃত মান কত?",
     "image": "",
     "options": [
       "A+B",
       "A ⨁ B",
-      "(A+B)̅",
-      "(A ⨁ B)̅"
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "A ⨁ B",
     "explanation": "",
@@ -2359,15 +2359,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "Y=(A̅+B)(A̅+B̅) এর সরলীকৃত মান কত?",
+    "question": "$Y=(\\\\overline{}+B)(\\\\overline{}+\\\\overline{})$ এর সরলীকৃত মান কত?",
     "image": "",
     "options": [
-      "A̅ B̅+B",
-      "A̅",
-      "B̅",
+      "$\\\\overline{} \\\\overline{}+B$",
+      "$\\\\overline{}$",
+      "$\\\\overline{}$",
       "A"
     ],
-    "correctAnswer": "A̅",
+    "correctAnswer": "$\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -2531,15 +2531,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "yz̅+y̅ z̅+yz বুলিয়ান ফাংশনটি সরল করলে পাওয়া যায়-",
+    "question": "$y\\\\overline{}+\\\\overline{} \\\\overline{}+yz$ বুলিয়ান ফাংশনটি সরল করলে পাওয়া যায়-",
     "image": "",
     "options": [
-      "y+z̅",
-      "y̅+z",
+      "$y+\\\\overline{}$",
+      "$\\\\overline{}+z$",
       "y+z",
-      "y̅+z̅"
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "y+z̅",
+    "correctAnswer": "$y+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -2745,11 +2745,11 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "(A̅+B̅+(AB)̅)̅ এর সরলীকৃত মান কত?",
+    "question": "$(\\\\overline{}+\\\\overline{}+\\\\overline{()})$ এর সরলীকৃত মান কত?",
     "image": "",
     "options": [
       "AB",
-      "(AB)̅",
+      "$\\\\overline{()}$",
       "1",
       "0"
     ],
@@ -2964,9 +2964,9 @@
     "image": "/uploads/images/mcq_ch3_p2_image5.png",
     "options": [
       "AB",
-      "(AB)̅",
+      "$\\\\overline{()}$",
       "A+B",
-      "(A+B)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "AB",
     "explanation": "",
@@ -4383,13 +4383,13 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "বুলিয়ান ফাংশন F=(A+B)(A+B̅) হলে F এর সরলীকৃত মান কোনটি?",
+    "question": "বুলিয়ান ফাংশন $F=(A+B)(A+\\\\overline{})$ হলে F এর সরলীকৃত মান কোনটি?",
     "image": "",
     "options": [
       "A",
-      "A̅",
+      "$\\\\overline{}$",
       "B",
-      "B̅"
+      "$\\\\overline{}$"
     ],
     "correctAnswer": "A",
     "explanation": "",
@@ -4815,13 +4815,13 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "A+A̅= নিচের কোনটি?",
+    "question": "$A+\\\\overline{}=$ নিচের কোনটি?",
     "image": "",
     "options": [
       "0",
       "1",
       "A",
-      "A̅"
+      "$\\\\overline{}$"
     ],
     "correctAnswer": "1",
     "explanation": "",
@@ -5031,7 +5031,7 @@
     "image": "",
     "options": [
       "A.A=A",
-      "A̅.A=A",
+      "$\\\\overline{}.A=A$",
       "A.A=1",
       "উপরের সবকটি"
     ],
@@ -5247,12 +5247,12 @@
     "question": "নিচের চিত্র অনুসারে Q এর লজিক সমীকরণ কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image6.png",
     "options": [
-      "(AB+CD)̅",
-      "(AB+(CD)̅)̅",
-      "(AB .C̅ D̅)̅",
-      "(A̅ B̅ .C̅ D̅)̅"
+      "$\\\\overline{()}$",
+      "$(AB+\\\\overline{()})$",
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "(AB+(CD)̅)̅",
+    "correctAnswer": "$(AB+\\\\overline{()})$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -5457,13 +5457,13 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F=((AB)̅)̅ . ((BC)̅)̅ এর সরলীকৃত মান কোনটি?",
+    "question": "$F=(\\\\overline{()}) . (\\\\overline{()})$ এর সরলীকৃত মান কোনটি?",
     "image": "",
     "options": [
       "AB.BC",
       "ABC",
       "AB+BC",
-      "(ABC)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "ABC",
     "explanation": "",
@@ -5655,15 +5655,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "A̅+AB̅ এর সরলীকৃত মান কত?",
+    "question": "$\\\\overline{}+A\\\\overline{}$ এর সরলীকৃত মান কত?",
     "image": "",
     "options": [
       "0",
       "1",
-      "B̅",
-      "A̅+B̅"
+      "$\\\\overline{}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "A̅+B̅",
+    "correctAnswer": "$\\\\overline{}+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -5860,9 +5860,9 @@
     "question": "বুলিয়ান অ্যালজেবরার মৌলিক উপপাদ্য কোনটি?",
     "image": "",
     "options": [
-      "(A̅)̅=A",
+      "$\\\\overline{()}=A$",
       "A.B=B.A",
-      "A+A̅B=A+B",
+      "$A+\\\\overline{}B=A+B$",
       "A.A=A"
     ],
     "correctAnswer": "A.A=A",
@@ -6488,12 +6488,12 @@
     "question": "ডি-মরগ্যানর উপপাদ্য কোনটি?",
     "image": "",
     "options": [
-      "(xy)̅=x̅+y̅",
-      "(x ⨁ y)̅=(xy)̅+xy",
-      "(x ⨁ y)̅=x̅y+xy̅",
-      "((x+y)̅)̅=x+y"
+      "$\\\\overline{()}=\\\\overline{}+\\\\overline{}$",
+      "$\\\\overline{()}=\\\\overline{()}+xy$",
+      "$\\\\overline{()}=\\\\overline{}y+x\\\\overline{}$",
+      "$(\\\\overline{()})=x+y$"
     ],
-    "correctAnswer": "(xy)̅=x̅+y̅",
+    "correctAnswer": "$\\\\overline{()}=\\\\overline{}+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -6694,15 +6694,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ডি-মরগানের উপপাদ্য অনুযায়ী (AB)̅= নিচের কোনটি?",
+    "question": "ডি-মরগানের উপপাদ্য অনুযায়ী $\\\\overline{()}=$ নিচের কোনটি?",
     "image": "",
     "options": [
-      "A̅+B̅",
-      "A.B̅",
+      "$\\\\overline{}+\\\\overline{}$",
+      "$A.\\\\overline{}$",
       "A+B",
       "A.B"
     ],
-    "correctAnswer": "A̅+B̅",
+    "correctAnswer": "$\\\\overline{}+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -9595,7 +9595,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উপরিউক্ত লজিক সার্কিটে AND গেইটের পরিবর্তে কোনটি ব্যবহার করলে আউটপুট A̅+B হবে?",
+    "question": "উপরিউক্ত লজিক সার্কিটে AND গেইটের পরিবর্তে কোনটি ব্যবহার করলে আউটপুট $\\\\overline{}+B$ হবে?",
     "image": "/uploads/images/mcq_ch3_p2_image10.png",
     "options": [
       "NAND",
@@ -9796,7 +9796,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "X=A+A̅B+A̅ B̅ হলে X এর মান কত হতে পারে-",
+    "question": "$X=A+\\\\overline{}B+\\\\overline{} \\\\overline{}$ হলে X এর মান কত হতে পারে-",
     "image": "",
     "options": [
       "A+B",
@@ -11028,9 +11028,9 @@
     "image": "/uploads/images/mcq_ch3_p2_image14.png",
     "options": [
       "A+B",
-      "(A+B)̅",
+      "$\\\\overline{()}$",
       "AB",
-      "(AB)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "AB",
     "explanation": "",
@@ -11231,7 +11231,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F=RS+R̅ S̅ সমীকরণটি কোন গেইট নির্দেশ করে?",
+    "question": "$F=RS+\\\\overline{} \\\\overline{}$ সমীকরণটি কোন গেইট নির্দেশ করে?",
     "image": "",
     "options": [
       "NOR",
@@ -12058,12 +12058,12 @@
     "question": "XOR গেটের ক্ষেত্রে প্রযোজ্য-",
     "image": "",
     "options": [
-      "A̅B+A̅ B̅",
-      "A̅B+A B̅",
-      "A̅ B̅+AB",
-      "AB+A̅ B̅"
+      "$\\\\overline{}B+\\\\overline{} \\\\overline{}$",
+      "$\\\\overline{}B+A \\\\overline{}$",
+      "$\\\\overline{} \\\\overline{}+AB$",
+      "$AB+\\\\overline{} \\\\overline{}$"
     ],
-    "correctAnswer": "A̅B+A B̅",
+    "correctAnswer": "$\\\\overline{}B+A \\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.490Z",
     "__v": 0
@@ -13902,10 +13902,10 @@
     "question": "হাফ অ্যাডারে S এর মান কী?",
     "image": "",
     "options": [
-      "(A⨁B)̅",
+      "$\\\\overline{()}$",
       "A⨁B",
       "AB",
-      "A̅ B̅"
+      "$\\\\overline{} \\\\overline{}$"
     ],
     "correctAnswer": "A⨁B",
     "explanation": "",
@@ -18670,7 +18670,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "এক্স-নর গেইটের আউটপুটের সমীকরণ-\ni. (A⨁B)̅\nii. A̅B+AB̅\niii. AB+A̅ B̅\nনিচের কোনটি সঠিক?",
+    "question": "এক্স-নর গেইটের আউটপুটের সমীকরণ-\n$i. \\\\overline{()}\nii. \\\\overline{}B+A\\\\overline{}\niii. AB+\\\\overline{} \\\\overline{}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -19297,7 +19297,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "A ও B দুটি X-NOR গেইট এর ইনপুট হলে ঐ গেইটের আউটপুট হবে-\ni. Y=A̅B+AB̅\nii. Y=(A ⨁ B)̅\niii. Y=AB+A̅ B̅\nনিচের কোনটি সঠিক?",
+    "question": "A ও B দুটি X-NOR গেইট এর ইনপুট হলে ঐ গেইটের আউটপুট হবে-\n$i. Y=\\\\overline{}B+A\\\\overline{}\nii. Y=\\\\overline{()}\niii. Y=AB+\\\\overline{} \\\\overline{}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -19503,7 +19503,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "x=((A̅B)̅)((AB̅)̅) হলে x=1 হবে, যখন-\ni. A=0,B=0 হয়\nii. A=1,B=0 হয়\niii. A=1,B=1 হয়\nনিচের কোনটি সঠিক?",
+    "question": "$x=(\\\\overline{()})(\\\\overline{()})$ হলে x=1 হবে, যখন-\ni. A=0,B=0 হয়\nii. A=1,B=0 হয়\niii. A=1,B=1 হয়\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -20146,7 +20146,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "বুলিয়ান উপপাদ্যের নিয়ম অনুযায়ী-\ni. A+BC=(A+B)(A+C)\nii. A+A̅=1\niii. (A.B)̅=A̅+B̅\nনিচের কোনটি সঠিক?",
+    "question": "বুলিয়ান উপপাদ্যের নিয়ম অনুযায়ী-\n$i. A+BC=(A+B)(A+C)\nii. A+\\\\overline{}=1\niii. \\\\overline{()}=\\\\overline{}+\\\\overline{}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -20974,7 +20974,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "ডি-মরগানের উপপাদ্য কোনটি?\ni. (A+B)̅=A̅ B̅\nii. (AB)̅=AB+BA\niii. (AB)̅=A̅+B̅\nনিচের কোনটি সঠিক?",
+    "question": "ডি-মরগানের উপপাদ্য কোনটি?\n$i. \\\\overline{()}=\\\\overline{} \\\\overline{}\nii. \\\\overline{()}=AB+BA\niii. \\\\overline{()}=\\\\overline{}+\\\\overline{}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -21804,7 +21804,7 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nY এর মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image22.png",
     "options": [
-      "(AB)̅",
+      "$\\\\overline{()}$",
       "A+AB",
       "B+AB",
       "AB"
@@ -22216,10 +22216,10 @@
     "options": [
       "AB",
       "A+B",
-      "(A̅+B̅)̅",
-      "A̅+B̅"
+      "$\\\\overline{()}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "A̅+B̅",
+    "correctAnswer": "$\\\\overline{}+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -22823,12 +22823,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকে X এর মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image24.png",
     "options": [
-      "A+B̅",
-      "A̅+B",
-      "A̅+B̅",
+      "$A+\\\\overline{}$",
+      "$\\\\overline{}+B$",
+      "$\\\\overline{}+\\\\overline{}$",
       "AB"
     ],
-    "correctAnswer": "A+B̅",
+    "correctAnswer": "$A+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -24273,12 +24273,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nচিত্রে D= ?",
     "image": "/uploads/images/mcq_ch3_p2_image26.png",
     "options": [
-      "(((ABC)̅) .(B⨁C)+A) ⨁ (A+(B⨁C))̅",
-      "(((ABC)̅) .(B⨁C)+A) ⨁ (A+(B⨁C))",
-      "(ABC(B⨁C).A)⨁ A+(B⨁C))̅",
-      "(((ABC)̅) .(B⨁C).A) ⨁ (A+(B⨁C))̅"
+      "$((\\\\overline{()}) .(B⨁C)+A) ⨁ (A+(B⨁C))$",
+      "$((\\\\overline{()}) .(B⨁C)+A) ⨁ (A+(B⨁C))$",
+      "(ABC(B⨁C).A)⨁ A+(B⨁C))",
+      "$((\\\\overline{()}) .(B⨁C).A) ⨁ (A+(B⨁C))$"
     ],
-    "correctAnswer": "(((ABC)̅) .(B⨁C)+A) ⨁ (A+(B⨁C))̅",
+    "correctAnswer": "$((\\\\overline{()}) .(B⨁C)+A) ⨁ (A+(B⨁C))$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -24701,12 +24701,12 @@
     "question": "চিত্রের ১নং অংশে NOR gate বসালে কি পরিবর্তন আসবে?",
     "image": "/uploads/images/mcq_ch3_p2_image26.png",
     "options": [
-      "((((A+B+C)̅) .(B⨁C)+A)) ⨁ (A+B⨁C)))̅",
-      "((A⨁B⨁C).(A⨁(B⨁C)̅) ⨁ ((A+B+C)̅))",
-      "((((A+B+C)̅) .(B⨁C)+A) ⨁ (A+(B⨁C)))̅",
-      "((ABC)̅. (B⨁C.A)⨁ (A+(B⨁C)))̅"
+      "$(((\\\\overline{()}) .(B⨁C)+A)) ⨁ (A+B⨁C)))$",
+      "$((A⨁B⨁C).(A⨁\\\\overline{()}) ⨁ (\\\\overline{()}))$",
+      "$(((\\\\overline{()}) .(B⨁C)+A) ⨁ (A+(B⨁C)))$",
+      "$(\\\\overline{()}. (B⨁C.A)⨁ (A+(B⨁C)))$"
     ],
-    "correctAnswer": "((((A+B+C)̅) .(B⨁C)+A) ⨁ (A+(B⨁C)))̅",
+    "correctAnswer": "$(((\\\\overline{()}) .(B⨁C)+A) ⨁ (A+(B⨁C)))$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -24900,7 +24900,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nসার্কিটের Output হবে-\ni. A̅\nii. ((AB)̅) (A̅+B)\niii. (1+B+B̅)A̅\nনিচের কোনটি সঠিক?",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nসার্কিটের Output হবে-\n$i. \\\\overline{}\nii. (\\\\overline{()}) (\\\\overline{}+B)\niii. (1+B+\\\\overline{})\\\\overline{}$\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image27.png",
     "options": [
       "i",
@@ -25108,9 +25108,9 @@
     "question": "A ইনপুটের সাথে সংযুক্ত NOT Gate টি বাদ দিলে সরলীকৃত সমীকরণ হবে?",
     "image": "/uploads/images/mcq_ch3_p2_image27.png",
     "options": [
-      "X=(A⨁B)̅",
+      "$X=\\\\overline{()}$",
       "X=A⨁B",
-      "X=A̅",
+      "$X=\\\\overline{}$",
       "X=AB+A"
     ],
     "correctAnswer": "X=A⨁B",
@@ -25309,15 +25309,15 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 51",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nX=((A+B+C̅)̅).A̅C\nউদ্দীপকের সমীকরণের সরল রূপ কোনটি?",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n$X=(\\\\overline{()}).\\\\overline{}C$\nউদ্দীপকের সমীকরণের সরল রূপ কোনটি?",
     "image": "",
     "options": [
-      "X=A̅BC",
-      "X=A̅ B̅C",
-      "X=A̅ B C̅",
-      "X=A B̅ C̅"
+      "$X=\\\\overline{}BC$",
+      "$X=\\\\overline{} \\\\overline{}C$",
+      "$X=\\\\overline{} B \\\\overline{}$",
+      "$X=A \\\\overline{} \\\\overline{}$"
     ],
-    "correctAnswer": "X=A̅ B̅C",
+    "correctAnswer": "$X=\\\\overline{} \\\\overline{}C$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -25515,7 +25515,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "((A + B)̅)(((A̅ + B̅)̅)) এর সরলীকৃত মান–",
+    "question": "$(\\\\overline{()})((\\\\overline{()}))$ এর সরলীকৃত মান–",
     "image": "",
     "options": [
       "0",
@@ -25920,11 +25920,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image29.png",
     "options": [
       "A",
-      "A̅",
+      "$\\\\overline{}$",
       "B",
-      "B̅"
+      "$\\\\overline{}$"
     ],
-    "correctAnswer": "A̅",
+    "correctAnswer": "$\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -26532,8 +26532,8 @@
     "options": [
       "AB",
       "A+B",
-      "(A̅+B̅)̅",
-      "A̅+B̅"
+      "$\\\\overline{()}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
     "correctAnswer": "AB",
     "explanation": "",
@@ -26935,12 +26935,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকের Y এর সমীকরণ কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image31.png",
     "options": [
-      "A̅ B̅+AB",
-      "A̅B+AB̅",
-      "(A. B)̅",
-      "(A+B)̅"
+      "$\\\\overline{} \\\\overline{}+AB$",
+      "$\\\\overline{}B+A\\\\overline{}$",
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "A̅B+AB̅",
+    "correctAnswer": "$\\\\overline{}B+A\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -27334,11 +27334,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image32.png",
     "options": [
       "XY",
-      "X̅Y",
-      "X̅ Y̅",
-      "XY̅"
+      "$\\\\overline{}Y$",
+      "$\\\\overline{} \\\\overline{}$",
+      "$X\\\\overline{}$"
     ],
-    "correctAnswer": "X̅Y",
+    "correctAnswer": "$\\\\overline{}Y$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -27738,11 +27738,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image33.png",
     "options": [
       "A",
-      "A̅",
+      "$\\\\overline{}$",
       "A+B",
-      "(AB)̅"
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "A̅",
+    "correctAnswer": "$\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -28341,11 +28341,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image34.png",
     "options": [
       "A+B",
-      "A̅+B",
-      "A+B̅",
-      "A̅+B̅"
+      "$\\\\overline{}+B$",
+      "$A+\\\\overline{}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "A+B̅",
+    "correctAnswer": "$A+\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -29345,7 +29345,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকে উল্লিখিত সত্যক সারণি থেকে প্রাপ্ত সমীকরণ হলো\ni. X=A̅B+AB̅\nii. X=AB+A̅ B̅\niii. X=(A̅B+AB̅)̅\nনিচের কোনটি সঠিক?",
+    "question": "উদ্দীপকে উল্লিখিত সত্যক সারণি থেকে প্রাপ্ত সমীকরণ হলো\n$i. X=\\\\overline{}B+A\\\\overline{}\nii. X=AB+\\\\overline{} \\\\overline{}\niii. X=\\\\overline{()}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -29550,10 +29550,10 @@
     "options": [
       "ABC",
       "A+B+C",
-      "A̅BC̅",
-      "(A+B)̅+C"
+      "$\\\\overline{}B\\\\overline{}$",
+      "$\\\\overline{()}+C$"
     ],
-    "correctAnswer": "A̅BC̅",
+    "correctAnswer": "$\\\\overline{}B\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -29962,8 +29962,8 @@
     "options": [
       "x+y",
       "xy",
-      "x̅+y̅",
-      "x̅ y̅"
+      "$\\\\overline{}+\\\\overline{}$",
+      "$\\\\overline{} \\\\overline{}$"
     ],
     "correctAnswer": "xy",
     "explanation": "",
@@ -30981,11 +30981,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image39.png",
     "options": [
       "A+B",
-      "A̅+B",
-      "A+B̅",
-      "A̅+B̅"
+      "$\\\\overline{}+B$",
+      "$A+\\\\overline{}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "A̅+B",
+    "correctAnswer": "$\\\\overline{}+B$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -32194,12 +32194,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকে Y এর মান কত?",
     "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
-      "A̅",
+      "$\\\\overline{}$",
       "0",
       "1",
       "A"
     ],
-    "correctAnswer": "A̅",
+    "correctAnswer": "$\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -32398,12 +32398,12 @@
     "question": "উদ্দীপকের ইনপুট O এর পরিবর্তে B হলে বর্তনীয় আউটপুট কত হবে?",
     "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
-      "(A ⨁ B)̅",
+      "$\\\\overline{()}$",
       "A ⨁ B",
-      "A̅ B̅+AB̅",
-      "(AB)̅+AB"
+      "$\\\\overline{} \\\\overline{}+A\\\\overline{}$",
+      "$\\\\overline{()}+AB$"
     ],
-    "correctAnswer": "(A ⨁ B)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -32617,12 +32617,12 @@
     "question": "AB + BC এর দ্বৈত পরিপূরক কোনটি?",
     "image": "",
     "options": [
-      "((AB)̅)̅⨁((BC)̅)̅",
-      "(AB)̅+(BC)̅",
-      "((AB+BC)̅)̅",
-      "((AB)̅+(BC)̅)̅"
+      "$(\\\\overline{()})⨁(\\\\overline{()})$",
+      "$\\\\overline{()}+\\\\overline{()}$",
+      "$(\\\\overline{()})$",
+      "$(\\\\overline{()}+\\\\overline{()})$"
     ],
-    "correctAnswer": "((AB+BC)̅)̅",
+    "correctAnswer": "$(\\\\overline{()})$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0
@@ -32824,11 +32824,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image42.png",
     "options": [
       "AB",
-      "A̅B",
-      "AB̅",
-      "A̅ B̅"
+      "$\\\\overline{}B$",
+      "$A\\\\overline{}$",
+      "$\\\\overline{} \\\\overline{}$"
     ],
-    "correctAnswer": "AB̅",
+    "correctAnswer": "$A\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0,
@@ -34442,7 +34442,7 @@
       "A+B",
       "AB",
       "A⨁B",
-      "(A.B)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "A⨁B",
     "explanation": "",
@@ -36256,7 +36256,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "Model Test 47",
-    "question": "F = XY + X̅Y + X এর সরলীকৃত মান কত?",
+    "question": "$F = XY + \\\\overline{}Y + X$ এর সরলীকৃত মান কত?",
     "image": "",
     "options": [
       "XY",
@@ -36458,7 +36458,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "x = (c+b)̅(a + b c); x এর মান 1 হবে যখন––",
+    "question": "$x = \\\\overline{()}(a + b c)$; x এর মান 1 হবে যখন––",
     "image": "",
     "options": [
       "a = 0, b = 0, c = 0",
@@ -37060,11 +37060,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image45.png",
     "options": [
       "AB",
-      "A̅ B",
-      "A̅ B̅",
-      "A B̅"
+      "$\\\\overline{} B$",
+      "$\\\\overline{} \\\\overline{}$",
+      "$A \\\\overline{}$"
     ],
-    "correctAnswer": "A̅ B",
+    "correctAnswer": "$\\\\overline{} B$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.491Z",
     "__v": 0
@@ -38066,7 +38066,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F = R̅S + RS̅সমীকরণটির কোন গেইট নির্দেশ করে?",
+    "question": "$F = \\\\overline{}S + R\\\\overline{}$সমীকরণটির কোন গেইট নির্দেশ করে?",
     "image": "",
     "options": [
       "NOR",
@@ -38275,7 +38275,7 @@
       "a + 1 = a",
       "a + a = a",
       "a + 0 = 0",
-      "a + a̅ = 0"
+      "$a + \\\\overline{} = 0$"
     ],
     "correctAnswer": "a + a = a",
     "explanation": "",
@@ -38477,7 +38477,7 @@
       "1",
       "0",
       "A",
-      "A̅"
+      "$\\\\overline{}$"
     ],
     "correctAnswer": "1",
     "explanation": "",
@@ -38642,7 +38642,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "Y = A̅. B + C বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রয়োজন?",
+    "question": "$Y = \\\\overline{}. B + C$ বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রয়োজন?",
     "image": "",
     "options": [
       "2",
@@ -38813,13 +38813,13 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F = A(B̅)̅.(B̅)̅.C এর সরলীকৃত মান কোনটি?",
+    "question": "$F = A\\\\overline{()}.\\\\overline{()}.C$ এর সরলীকৃত মান কোনটি?",
     "image": "",
     "options": [
       "AB.BC",
       "ABC",
       "AB + AC",
-      "(ABC)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "ABC",
     "explanation": "",
@@ -40572,10 +40572,10 @@
     "question": "F এর মান নিচের কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image51.png",
     "options": [
-      "A̅ B̅ + AB",
+      "$\\\\overline{} \\\\overline{} + AB$",
       "A ⊕ B",
-      "(A ⊕ B)̅",
-      "A B̅ + A̅ B̅"
+      "$\\\\overline{()}$",
+      "$A \\\\overline{} + \\\\overline{} \\\\overline{}$"
     ],
     "correctAnswer": "A ⊕ B",
     "explanation": "",
@@ -40935,7 +40935,7 @@
     "options": [
       "A + 1 = A",
       "A + 0 = A",
-      "A + A̅ = 0",
+      "$A + \\\\overline{} = 0$",
       "A + A = 1"
     ],
     "correctAnswer": "A + 0 = A",
@@ -41121,11 +41121,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image52.png",
     "options": [
       "A ⊕ B",
-      "(A ⊕ B)̅",
-      "A̅ ⊕ B",
-      "A ⊕ B̅"
+      "$\\\\overline{()}$",
+      "$\\\\overline{} ⊕ B$",
+      "$A ⊕ \\\\overline{}$"
     ],
-    "correctAnswer": "(A ⊕ B)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0
@@ -41297,12 +41297,12 @@
     "question": "ডি-মরগ্যানের উপপাদ্য অনুযায়ী পাই––",
     "image": "",
     "options": [
-      "(AB)̅ = A̅ . B̅",
-      "(A+B)̅ = A̅ + B",
-      "(A̅B)̅ = A̅ + B̅",
-      "(A+B̅)̅ = A̅ . B"
+      "$\\\\overline{()} = \\\\overline{} . \\\\overline{}$",
+      "$\\\\overline{()} = \\\\overline{} + B$",
+      "$\\\\overline{()} = \\\\overline{} + \\\\overline{}$",
+      "$\\\\overline{()} = \\\\overline{} . B$"
     ],
-    "correctAnswer": "(A+B̅)̅ = A̅ . B",
+    "correctAnswer": "$\\\\overline{()} = \\\\overline{} . B$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0
@@ -42206,11 +42206,11 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "F = ((ABC)̅+(ACB)̅)̅এর সরলীকৃত মান কোনটি?",
+    "question": "$F = (\\\\overline{()}+\\\\overline{()})$এর সরলীকৃত মান কোনটি?",
     "image": "",
     "options": [
-      "(A+C+B)̅",
-      "(ACB)̅",
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$",
       "ABC",
       "A + B+ C"
     ],
@@ -42384,12 +42384,12 @@
     "question": "ডি-মরগ্যান এর উপপাদ্য কোনটি?",
     "image": "",
     "options": [
-      "A ⊕ B = A̅ B + AB̅",
-      "(AB)̅ = A̅ + B̅",
-      "(A ⊕ B)̅ = (AB)̅ + AB",
+      "$A ⊕ B = \\\\overline{} B + A\\\\overline{}$",
+      "$\\\\overline{()} = \\\\overline{} + \\\\overline{}$",
+      "$\\\\overline{()} = \\\\overline{()} + AB$",
       "A + AB = A"
     ],
-    "correctAnswer": "(AB)̅ = A̅ + B̅",
+    "correctAnswer": "$\\\\overline{()} = \\\\overline{} + \\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -42915,7 +42915,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "((A + B̅)(A̅ + B))̅ এই সমীকরণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে––\ni. A ⊕ B\nii. A̅ B + AB̅\niii. (A ⊕ B)̅\nনিচের কোনটি সঠিক?",
+    "question": "$((A + \\\\overline{})(\\\\overline{} + B))$ এই সমীকরণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে––\n$i. A ⊕ B\nii. \\\\overline{} B + A\\\\overline{}\niii. \\\\overline{()}$\nনিচের কোনটি সঠিক?",
     "image": "",
     "options": [
       "i ও ii",
@@ -44417,7 +44417,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উপরের চিত্রে আউটপুট হচ্ছে–\ni. (X+Y)̅\nii. X̅ + Y̅\niii. (XY)̅\nনিচের কোনটি সঠিক?",
+    "question": "উপরের চিত্রে আউটপুট হচ্ছে–\n$i. \\\\overline{()}\nii. \\\\overline{} + \\\\overline{}\niii. \\\\overline{()}$\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image56.png",
     "options": [
       "i ও ii",
@@ -44573,11 +44573,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image57.png",
     "options": [
       "A + B",
-      "(A B)̅",
-      "(A + B)̅",
-      "(A ⊕ B)̅"
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$",
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "(A + B)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -44879,7 +44879,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকের Y এর মান হতে পারে–\ni. P ⊕ Q\nii. P̅Q + PQ̅\niii. (P ⊕ Q)̅\nনিচের কোনটি সঠিক?",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকের Y এর মান হতে পারে–\n$i. P ⊕ Q\nii. \\\\overline{}Q + P\\\\overline{}\niii. \\\\overline{()}$\nনিচের কোনটি সঠিক?",
     "image": "/uploads/images/mcq_ch3_p2_image58.png",
     "options": [
       "i ও ii",
@@ -45483,12 +45483,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nY এর মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image60.png",
     "options": [
-      "A̅ + B",
-      "A B̅",
-      "A + B̅",
-      "A̅ B"
+      "$\\\\overline{} + B$",
+      "$A \\\\overline{}$",
+      "$A + \\\\overline{}$",
+      "$\\\\overline{} B$"
     ],
-    "correctAnswer": "A + B̅",
+    "correctAnswer": "$A + \\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -46410,9 +46410,9 @@
     "image": "/uploads/images/mcq_ch3_p2_image66.png",
     "options": [
       "P ⊕ Q",
-      "(P ⊕ Q)̅",
+      "$\\\\overline{()}$",
       "P + Q",
-      "P̅ + Q̅"
+      "$\\\\overline{} + \\\\overline{}$"
     ],
     "correctAnswer": "P ⊕ Q",
     "explanation": "",
@@ -46702,12 +46702,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nX এর মান হবে–",
     "image": "/uploads/images/mcq_ch3_p2_image67.png",
     "options": [
-      "A̅ + B̅ + C̅",
+      "$\\\\overline{} + \\\\overline{} + \\\\overline{}$",
       "A + B + C",
       "A + BC",
       "AB + C"
     ],
-    "correctAnswer": "A̅ + B̅ + C̅",
+    "correctAnswer": "$\\\\overline{} + \\\\overline{} + \\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -47013,9 +47013,9 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nY এর মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image68.png",
     "options": [
-      "(AB)̅",
-      "((AB)̅)̅",
-      "(A+B)̅",
+      "$\\\\overline{()}$",
+      "$(\\\\overline{()})$",
+      "$\\\\overline{()}$",
       "AB"
     ],
     "correctAnswer": "AB",
@@ -47941,12 +47941,12 @@
     "question": "x এর সমীকরণ কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image71.png",
     "options": [
-      "P̅QR + PQ̅R + PQR̅ + PQR",
-      "P̅Q̅R + PQ̅R̅ + P̅QR̅ + PQR",
+      "$\\\\overline{}QR + P\\\\overline{}R + PQ\\\\overline{} + PQR$",
+      "$\\\\overline{}\\\\overline{}R + P\\\\overline{}\\\\overline{} + \\\\overline{}Q\\\\overline{} + PQR$",
       "P ⊕ Q ⊕ R",
-      "(P ⊕ Q ⊕ R)̅"
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "(P ⊕ Q ⊕ R)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -48090,12 +48090,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nচিত্রের আউটপুট F এর মান কত?",
     "image": "/uploads/images/mcq_ch3_p2_image72.png",
     "options": [
-      "A̅B + AB̅",
-      "A̅B̅ +AB̅",
-      "A̅B + A̅B̅",
-      "AB + A̅B̅"
+      "$\\\\overline{}B + A\\\\overline{}$",
+      "$\\\\overline{}\\\\overline{} +A\\\\overline{}$",
+      "$\\\\overline{}B + \\\\overline{}\\\\overline{}$",
+      "$AB + \\\\overline{}\\\\overline{}$"
     ],
-    "correctAnswer": "A̅B + AB̅",
+    "correctAnswer": "$\\\\overline{}B + A\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -48389,11 +48389,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image73.png",
     "options": [
       "A + B",
-      "A̅ + B",
-      "A + B̅",
-      "A̅ + B̅"
+      "$\\\\overline{} + B$",
+      "$A + \\\\overline{}$",
+      "$\\\\overline{} + \\\\overline{}$"
     ],
-    "correctAnswer": "A̅ + B",
+    "correctAnswer": "$\\\\overline{} + B$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -48995,11 +48995,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image76.png",
     "options": [
       "AB",
-      "AB̅",
-      "A̅B",
-      "A̅B̅"
+      "$A\\\\overline{}$",
+      "$\\\\overline{}B$",
+      "$\\\\overline{}\\\\overline{}$"
     ],
-    "correctAnswer": "AB̅",
+    "correctAnswer": "$A\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -50947,12 +50947,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nচিত্রে Z এর সমীকরণ কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image85.png",
     "options": [
-      "X̅Y + XY̅",
-      "XY̅ + XY",
-      "X̅Y + XY",
-      "X̅Y̅ + XY"
+      "$\\\\overline{}Y + X\\\\overline{}$",
+      "$X\\\\overline{} + XY$",
+      "$\\\\overline{}Y + XY$",
+      "$\\\\overline{}\\\\overline{} + XY$"
     ],
-    "correctAnswer": "X̅Y + XY̅",
+    "correctAnswer": "$\\\\overline{}Y + X\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -51254,10 +51254,10 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকের আউটপুট এর সরলীকৃত মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image86.png",
     "options": [
-      "(A+B+C)̅",
-      "A̅ + B̅ + C̅",
+      "$\\\\overline{()}$",
+      "$\\\\overline{} + \\\\overline{} + \\\\overline{}$",
       "ABC",
-      "(A̅ + B̅ + C̅)̅"
+      "$\\\\overline{()}$"
     ],
     "correctAnswer": "ABC",
     "explanation": "",
@@ -51564,8 +51564,8 @@
     "options": [
       "S = M + N",
       "S = M ⊕ N",
-      "S = (M ⊕ N)̅",
-      "S = (M+N)̅"
+      "$S = \\\\overline{()}$",
+      "$S = \\\\overline{()}$"
     ],
     "correctAnswer": "S = M ⊕ N",
     "explanation": "",
@@ -51861,12 +51861,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nআউটপুট F এর মান কোনটি?",
     "image": "/uploads/images/mcq_ch3_p2_image90.png",
     "options": [
-      "(A+B+C)̅",
+      "$\\\\overline{()}$",
       "A ⊕ B ⊕ C",
       "A + B + C",
-      "(ABC)̅"
+      "$\\\\overline{()}$"
     ],
-    "correctAnswer": "(A+B+C)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -53215,11 +53215,11 @@
     "image": "/uploads/images/mcq_ch3_p2_image39.png",
     "options": [
       "A+B",
-      "A̅+B",
-      "A+B̅",
-      "A̅+B̅"
+      "$\\\\overline{}+B$",
+      "$A+\\\\overline{}$",
+      "$\\\\overline{}+\\\\overline{}$"
     ],
-    "correctAnswer": "A̅+B",
+    "correctAnswer": "$\\\\overline{}+B$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -53817,12 +53817,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\nউদ্দীপকে Y এর মান কত?",
     "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
-      "A̅",
+      "$\\\\overline{}$",
       "O",
       "1",
       "A"
     ],
-    "correctAnswer": "A̅",
+    "correctAnswer": "$\\\\overline{}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
@@ -53972,12 +53972,12 @@
     "question": "উদ্দীপকের ইনপুট O এর পরিবর্তে B হলে বর্তনীয় আউটপুট কত হবে?",
     "image": "/uploads/images/mcq_ch3_p2_image41.png",
     "options": [
-      "(A ⨁ B)̅",
+      "$\\\\overline{()}$",
       "A ⨁ B",
-      "A̅ B̅+AB̅",
-      "(AB)̅+AB"
+      "$\\\\overline{} \\\\overline{}+A\\\\overline{}$",
+      "$\\\\overline{()}+AB$"
     ],
-    "correctAnswer": "(A ⨁ B)̅",
+    "correctAnswer": "$\\\\overline{()}$",
     "explanation": "",
     "createdAt": "2026-11-07T17:41:47.492Z",
     "__v": 0,
