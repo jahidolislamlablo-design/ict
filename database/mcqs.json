@@ -12518,8 +12518,8 @@
     "examYear": "2024",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n১. Index/\n২. HSC (বড়)\n৩. HSC (মাঝারি)\n৪. HSC (ছোট)\nউদ্দীপকের ৩নং লাইনের লেখাটির জন্য সিনট্যাক্স কোনটি?",
-    "image": "",
+    "question": "উদ্দীপকের ৩নং লাইনের লেখাটির জন্য সিনট্যাক্স কোনটি?",
+    "image": "/uploads/q60_stem.png",
     "options": [
       "< h4 > HSC < /h4 >",
       "< h2 > HSC < /h2 >",
@@ -27793,12 +27793,12 @@
     "question": "<table> <tr> <td> A </td> <td> B </td> </tr> <tr> <td> C </td> <td> D </td> </tr> </table>\tউদ্দীপকের এ কোডের আউটপুট কোনটি?",
     "image": "/uploads/q134_table_options.png",
     "options": [
-      "চিত্র - K",
-      "চিত্র - L",
-      "চিত্র - M",
-      "চিত্র - N"
+      "চিত্র - ক",
+      "চিত্র - খ",
+      "চিত্র - গ",
+      "চিত্র - ঘ"
     ],
-    "correctAnswer": "চিত্র - N",
+    "correctAnswer": "চিত্র - ঘ",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:54.014Z",
     "context_image": "",
