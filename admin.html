@@ -3504,7 +3504,7 @@
       if (selectedModelTestFilter && selectedModelTestFilter !== 'all') {
         const query = selectedModelTestFilter.toLowerCase();
         const numMatch = query.match(/\d+/);
-        const queryNum = numMatch ? numMatch[0] : null;
+        const numRegex = numMatch ? new RegExp('(?:^|\\D)0?' + parseInt(numMatch[0], 10) + '(?!\\d)') : null;
         items = items.filter(item => {
           const mList = (Array.isArray(item.modelTestNos) && item.modelTestNos.length > 0)
             ? [...item.modelTestNos]
@@ -3514,7 +3514,7 @@
           return mList.some(m => {
             if (!m) return false;
             const s = String(m).toLowerCase();
-            return s.includes(query) || (queryNum && s.includes(queryNum));
+            return numRegex ? numRegex.test(s) : s.includes(query);
           });
         });
       }
