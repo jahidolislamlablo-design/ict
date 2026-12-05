@@ -6344,7 +6344,7 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n| X (colspan=\"4\") | | | |\n| :---: | :---: | :---: | :---: |\n| Y (rowspan=\"3\") | A | B | C |\n| | D | E | F |\n| | G | H | I |\nউদ্দীপকের টেবিলটি তৈরি করতে HTML কোডে colspan  ও rowspan এর মান হবে যথাক্রমে–",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n| X | | | |\n| :---: | :---: | :---: | :---: |\n| Y | A | B | C |\n| | D | E | F |\n| | G | H | I |\nউদ্দীপকের টেবিলটি তৈরি করতে HTML কোডে colspan ও rowspan এর মান হবে যথাক্রমে–",
     "image": "",
     "options": [
       "2, 3",
@@ -10472,12 +10472,12 @@
     "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n<P><U><del> HSC Exam </del></U></P>\nউদ্দীপকের আউটপুট কোনটি?",
     "image": "",
     "options": [
-      "HSC Exam",
-      "HSC Exam",
-      "HSC Exam",
+      "H̲S̲C̲ E̲x̲a̲m̲",
+      "H̶S̶C̶ E̶x̶a̶m̶",
+      "H̶̲S̶̲C̶̲ E̶̲x̶̲a̶̲m̶̲",
       "HSCExam"
     ],
-    "correctAnswer": "HSC Exam",
+    "correctAnswer": "H̶̲S̶̲C̶̲ E̶̲x̶̲a̶̲m̶̲",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.544Z",
     "context_image": "",
@@ -12518,7 +12518,7 @@
     "examYear": "2024",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n| Index/ |\n| :--- |\n| HSCHSCHSCHSC |\nউদ্দীপকের ৩নং লাইনের লেখাটির জন্য সিনট্যাক্স কোনটি?",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n১. Index/\n২. HSC (বড়)\n৩. HSC (মাঝারি)\n৪. HSC (ছোট)\nউদ্দীপকের ৩নং লাইনের লেখাটির জন্য সিনট্যাক্স কোনটি?",
     "image": "",
     "options": [
       "< h4 > HSC < /h4 >",
@@ -24124,12 +24124,12 @@
     "question": "এইচটিএমএল কোড < p > H < sup > 2 < /sup > O < / p > এর ফলাফল কোনটি?",
     "image": "",
     "options": [
-      "H2O",
-      "H2O",
+      "H²O",
+      "H₂O",
       "H2O",
       "HO2"
     ],
-    "correctAnswer": "H2O",
+    "correctAnswer": "H²O",
     "explanation": "",
     "createdAt": "2026-11-04T13:27:53.903Z",
     "liveExamNo": "Live Exam 3",
