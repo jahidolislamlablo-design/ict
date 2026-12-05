@@ -1625,7 +1625,7 @@ async function seedInitialMcqsIfEmpty() {
     const metaDoc = await metaCol.findOne({ _id: 'mcqs_json_sync' });
     const count = await Mcq.countDocuments();
 
-    if (count > 0) {
+    if (count > 0 && metaDoc && metaDoc.hash === currentHash && metaDoc.syncSchema === 2) {
       return;
     }
 
