@@ -3654,6 +3654,13 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
         if (!Array.isArray(m.modelTestNos)) m.modelTestNos = [];
         if (!m.modelTestNos.includes(modelTestTag)) m.modelTestNos.push(modelTestTag);
         if (!m.modelTestNos.includes(liveExamTag)) m.modelTestNos.push(liveExamTag);
+      } else {
+        // Remove old modelTestTag / liveExamTag from MCQs no longer selected for this test
+        if (m.modelTestNo === modelTestTag) m.modelTestNo = '';
+        if (m.liveExamNo === liveExamTag) m.liveExamNo = '';
+        if (Array.isArray(m.modelTestNos)) {
+          m.modelTestNos = m.modelTestNos.filter(t => t !== modelTestTag && t !== liveExamTag);
+        }
       }
       return m;
     });
@@ -3671,6 +3678,14 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
 
     if (isConnected && typeof Mcq !== 'undefined') {
       try {
+        // First clear previous assignments for this model test / live exam
+        await Mcq.updateMany({ modelTestNo: modelTestTag }, { $set: { modelTestNo: '' } });
+        await Mcq.updateMany({ liveExamNo: liveExamTag }, { $set: { liveExamNo: '' } });
+        await Mcq.updateMany(
+          { modelTestNos: { $in: [modelTestTag, liveExamTag] } },
+          { $pull: { modelTestNos: { $in: [modelTestTag, liveExamTag] } } }
+        );
+
         for (const m of finalSelected) {
           await Mcq.findByIdAndUpdate(m._id, {
             modelTestNo: modelTestTag,
@@ -3832,6 +3847,12 @@ app.put('/api/model-tests/:id', requireAdmin, async (req, res) => {
     }
 
     autoPushToGitHub(`Update Live Exam / Model Test: ${updateData.title || updateData.examNo || id}`);
+
+    if (req.body.autoSyncMCQ !== false && Array.isArray(req.body.selectedChapters) && req.body.selectedChapters.length > 0) {
+      const examNoForSync = (updated && updated.examNo) || updateData.examNo || id;
+      const totalQForSync = (updated && updated.totalQuestions) || updateData.totalQuestions || 25;
+      await syncModelTestMCQs(examNoForSync, req.body.selectedChapters, totalQForSync);
+    }
 
     res.status(200).json({
       success: true,
