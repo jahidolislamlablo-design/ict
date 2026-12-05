@@ -6344,8 +6344,8 @@
     "examYear": "2025",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n| X | | | |\n| :---: | :---: | :---: | :---: |\n| Y | A | B | C |\n| | D | E | F |\n| | G | H | I |\nউদ্দীপকের টেবিলটি তৈরি করতে HTML কোডে colspan ও rowspan এর মান হবে যথাক্রমে–",
-    "image": "",
+    "question": "উদ্দীপকের টেবিলটি তৈরি করতে HTML কোডে colspan ও rowspan এর মান হবে যথাক্রমে–",
+    "image": "/uploads/q30_table.png",
     "options": [
       "2, 3",
       "3, 2",
