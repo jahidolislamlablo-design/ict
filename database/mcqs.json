@@ -70026,7 +70026,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:<b> Bangladesh </b><p> Bangladesh </p><i> Bangladesh </i>\nপ্রোগ্রামটি ব্রাউজারে যেভাবে প্রদর্শিত হবে-",
+    "question": "প্রোগ্রামটি ব্রাউজারে যেভাবে প্রদর্শিত হবে-",
     "image": "",
     "options": [
       "Bangladesh Bangladesh Bangladesh",
@@ -70326,7 +70326,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:নিরব নতুন ওয়েব ডেভেলপার। সে HTML ব্যবহার করে ওয়েবপেইজ তৈরি করে এবং হাইপারলিংকের কাজ করে।\nনিরব উদ্দীপকের কাজ করতে নিচের কোন ট্যাগটি ব্যবহার করে?",
+    "question": "নিরব উদ্দীপকের কাজ করতে নিচের কোন ট্যাগটি ব্যবহার করে?",
     "image": "",
     "options": [
       "<a>",
@@ -70806,7 +70806,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:[টেবিল: X | A | B | C এবং Y | D | E | F]\nউদ্দীপকের টেবিলটি তৈরিতে ব্যবহৃত অ্যাট্রিবিউট কোনটি?",
+    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:\n<table border=\"1\" style=\"border-collapse:collapse;text-align:center;margin:6px 0;\"><tr><td rowspan=\"3\" style=\"padding:4px 10px;\">X</td><td style=\"padding:4px 10px;\">A</td></tr><tr><td style=\"padding:4px 10px;\">B</td></tr><tr><td style=\"padding:4px 10px;\">C</td></tr><tr><td rowspan=\"3\" style=\"padding:4px 10px;\">Y</td><td style=\"padding:4px 10px;\">D</td></tr><tr><td style=\"padding:4px 10px;\">E</td></tr><tr><td style=\"padding:4px 10px;\">F</td></tr></table>\nউদ্দীপকের টেবিলটি তৈরিতে ব্যবহৃত অ্যাট্রিবিউট কোনটি?",
     "image": "",
     "options": [
       "rowspan",
@@ -70836,7 +70836,7 @@
     "examYear": "",
     "testPaperName": "",
     "modelTestNo": "",
-    "question": "উদ্দীপকটি পড়ো এবং প্রশ্নের উত্তর দাও:আইসিটি শিক্ষক ইকবাল স্যার সুস্ময়কে একটি টেবিল তৈরি করতে বলায় সুস্ময় ৪ কলাম ও ৫ রো বিশিষ্ট একটি টেবিল তৈরি করেছে। টেবিলটিতে ক্যাপশন হিসেবে কলেজের নাম দিতে বলা হয়েছিল। কিন্তু সে কোন ক্যাপশন দেয়নি এবং টেবিলটিতে কোন বর্ডারও নেই।\nউদ্দীপকে উল্লিখিত টেবিলটিকে ডানদিকে অ্যালাইন করতে সুস্ময় নিচের কোন ট্যাগটি ব্যবহার করেছে?",
+    "question": "উদ্দীপকে উল্লিখিত টেবিলটিকে ডানদিকে অ্যালাইন করতে সুস্ময় নিচের কোন ট্যাগটি ব্যবহার করেছে?",
     "image": "",
     "options": [
       "<table align=\"right\">",
@@ -71109,12 +71109,12 @@
     "question": "<p> H<sup>2</sup>O </P> HTML কোড এর ফলাফল কোনটি?",
     "image": "",
     "options": [
-      "H2O",
-      "H2O",
-      "H2O",
-      "HO2"
+      "H²O",
+      "H₂O",
+      "²HO",
+      "HO₂"
     ],
-    "correctAnswer": "H2O",
+    "correctAnswer": "H²O",
     "explanation": "",
     "context_image": "",
     "context_stem": "",
@@ -71139,12 +71139,12 @@
     "question": "a<sub>2</sub>b<sup>2</sup> এর আউটপুট কোনটি?",
     "image": "",
     "options": [
-      "a2b2",
-      "a2b2",
-      "ab2",
-      "a2b2"
+      "a₂b²",
+      "a²b₂",
+      "ab²",
+      "a²b²"
     ],
-    "correctAnswer": "ab2",
+    "correctAnswer": "a₂b²",
     "explanation": "",
     "context_image": "",
     "context_stem": "",
