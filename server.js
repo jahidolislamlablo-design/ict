@@ -3769,8 +3769,8 @@ app.post('/api/model-tests/clear-mcqs', requireAdmin, async (req, res) => {
       await Mcq.updateMany({ modelTestNo: regex }, { $set: { modelTestNo: '' } });
       await Mcq.updateMany({ liveExamNo: regex }, { $set: { liveExamNo: '' } });
       await Mcq.updateMany(
-        { $or: [{ modelTestNos: modelTestTag }, { modelTestNos: liveExamTag }, { liveExamNos: modelTestTag }, { liveExamNos: liveExamTag }] },
-        { $pull: { modelTestNos: { $in: [modelTestTag, liveExamTag] }, liveExamNos: { $in: [modelTestTag, liveExamTag] } } }
+        { $or: [{ modelTestNos: regex }, { liveExamNos: regex }] },
+        { $pull: { modelTestNos: regex, liveExamNos: regex } }
       );
     }
 

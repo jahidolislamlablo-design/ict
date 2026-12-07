@@ -1947,7 +1947,7 @@ const ApiService = {
 
             const query = `/api/mcqs?` + params.join('&');
             const res = await fetchFromBackend(query);
-            if (res && res.success && Array.isArray(res.data) && res.data.length > 0) {
+            if (res && res.success && Array.isArray(res.data)) {
                 return res.data.map(mapBackendMcqToFrontend);
             }
         } catch (e) {
