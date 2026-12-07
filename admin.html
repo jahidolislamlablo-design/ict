@@ -4336,6 +4336,26 @@
       }).join('');
     }
 
+    async function clearModelTestMCQs(examNo) {
+      if (!examNo) return;
+      if (!confirm(`আপনি কি নিশ্চিত যে Model Test ${examNo}-এর সব প্রশ্ন খালি করতে চান?`)) return;
+      try {
+        const res = await fetch('/api/model-tests/clear-mcqs', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ examNo })
+        });
+        const data = await res.json();
+        if (data.success) {
+          showToast('সফল', data.message || `Model Test ${examNo} খালি করা হয়েছে`, 'success');
+        } else {
+          showToast('ত্রুটি', data.message || 'খালি করা যায়নি', 'error');
+        }
+      } catch (err) {
+        showToast('ত্রুটি', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে', 'error');
+      }
+    }
+
     function filterTrashTable() {
       const search = (document.getElementById('trashSearchInput')?.value || '').toLowerCase().trim();
       const type = document.getElementById('trashTypeFilter')?.value || 'all';
@@ -4864,6 +4884,9 @@
                 <button type="button" class="btn btn-secondary" onclick="editLiveExamItem('${itemKey}')" style="padding: 4px 8px; font-size: 0.8rem;" title="সম্পাদনা করুন">
                   ✏️
                 </button>
+                <button type="button" class="btn btn-secondary" onclick="clearModelTestMCQs('${examNoVal}')" style="padding: 4px 8px; font-size: 0.8rem; background: #fef3c7; color: #b45309; border-color: #fde68a;" title="প্রশ্ন খালি করুন">
+                  🧹
+                </button>
                 <button type="button" class="btn btn-danger" onclick="deleteLiveExamItem('${itemKey}')" style="padding: 4px 8px; font-size: 0.8rem;" title="মুছে ফেলুন">
                   🗑️
                 </button>
@@ -4872,6 +4895,26 @@
           </tr>
         `;
       }).join('');
+    }
+
+    async function clearModelTestMCQs(examNo) {
+      if (!examNo) return;
+      if (!confirm(`আপনি কি নিশ্চিত যে Model Test ${examNo}-এর সব প্রশ্ন খালি করতে চান?`)) return;
+      try {
+        const res = await fetch('/api/model-tests/clear-mcqs', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ examNo })
+        });
+        const data = await res.json();
+        if (data.success) {
+          showToast('সফল', data.message || `Model Test ${examNo} খালি করা হয়েছে`, 'success');
+        } else {
+          showToast('ত্রুটি', data.message || 'খালি করা যায়নি', 'error');
+        }
+      } catch (err) {
+        showToast('ত্রুটি', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে', 'error');
+      }
     }
 
     function filterLiveExamList() {
@@ -5417,6 +5460,26 @@
           </tr>
         `;
       }).join('');
+    }
+
+    async function clearModelTestMCQs(examNo) {
+      if (!examNo) return;
+      if (!confirm(`আপনি কি নিশ্চিত যে Model Test ${examNo}-এর সব প্রশ্ন খালি করতে চান?`)) return;
+      try {
+        const res = await fetch('/api/model-tests/clear-mcqs', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ examNo })
+        });
+        const data = await res.json();
+        if (data.success) {
+          showToast('সফল', data.message || `Model Test ${examNo} খালি করা হয়েছে`, 'success');
+        } else {
+          showToast('ত্রুটি', data.message || 'খালি করা যায়নি', 'error');
+        }
+      } catch (err) {
+        showToast('ত্রুটি', 'সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে', 'error');
+      }
     }
 
     function filterUserList() {

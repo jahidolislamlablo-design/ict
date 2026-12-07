@@ -3730,6 +3730,56 @@ app.post('/api/model-tests/sync-mcqs', requireAdmin, async (req, res) => {
   }
 });
 
+// ৫.১ একটি নির্দিষ্ট মডেল টেস্টের সব MCQ খালি করার এন্ডপয়েন্ট (JSON + MongoDB)
+app.post('/api/model-tests/clear-mcqs', requireAdmin, async (req, res) => {
+  try {
+    const { examNo } = req.body;
+    const rawNum = parseInt(examNo, 10);
+    if (isNaN(rawNum)) {
+      return res.status(400).json({ success: false, message: 'Invalid exam number' });
+    }
+    const paddedNum = rawNum < 10 ? '0' + rawNum : '' + rawNum;
+    const modelTestTag = 'Model Test ' + paddedNum;
+    const liveExamTag = 'Live Exam ' + paddedNum;
+
+    let clearedJsonCount = 0;
+    const jsonPath = path.join(__dirname, 'database', 'mcqs.json');
+    if (fs.existsSync(jsonPath)) {
+      let mcqs = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+      mcqs = mcqs.map(m => {
+        let changed = false;
+        if (m.modelTestNo && String(m.modelTestNo).includes(paddedNum)) { m.modelTestNo = ''; changed = true; }
+        if (m.liveExamNo && String(m.liveExamNo).includes(paddedNum)) { m.liveExamNo = ''; changed = true; }
+        if (Array.isArray(m.modelTestNos) && m.modelTestNos.some(t => String(t).includes(paddedNum))) {
+          m.modelTestNos = m.modelTestNos.filter(t => !String(t).includes(paddedNum));
+          changed = true;
+        }
+        if (Array.isArray(m.liveExamNos) && m.liveExamNos.some(t => String(t).includes(paddedNum))) {
+          m.liveExamNos = m.liveExamNos.filter(t => !String(t).includes(paddedNum));
+          changed = true;
+        }
+        if (changed) clearedJsonCount++;
+        return m;
+      });
+      fs.writeFileSync(jsonPath, JSON.stringify(mcqs, null, 2), 'utf8');
+    }
+
+    if (isConnected) {
+      const regex = new RegExp(paddedNum);
+      await MCQ.updateMany({ modelTestNo: regex }, { $set: { modelTestNo: '' } });
+      await MCQ.updateMany({ liveExamNo: regex }, { $set: { liveExamNo: '' } });
+      await MCQ.updateMany(
+        { $or: [{ modelTestNos: modelTestTag }, { modelTestNos: liveExamTag }, { liveExamNos: modelTestTag }, { liveExamNos: liveExamTag }] },
+        { $pull: { modelTestNos: { $in: [modelTestTag, liveExamTag] }, liveExamNos: { $in: [modelTestTag, liveExamTag] } } }
+      );
+    }
+
+    res.json({ success: true, clearedCount: clearedJsonCount, message: `Model Test ${paddedNum}-এর সব প্রশ্ন খালি করা হয়েছে।` });
+  } catch (err) {
+    res.status(500).json({ success: false, message: err.message });
+  }
+});
+
 app.post('/api/model-tests', requireAdmin, async (req, res) => {
   try {
     const {
