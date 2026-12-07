@@ -3664,10 +3664,10 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
       if (selectedIds.has(String(m._id))) {
         updatedCount++;
         m.modelTestNo = modelTestTag;
-        m.liveExamNo = liveExamTag;
+        if (m.liveExamNo === liveExamTag) m.liveExamNo = '';
         if (!Array.isArray(m.modelTestNos)) m.modelTestNos = [];
         if (!m.modelTestNos.includes(modelTestTag)) m.modelTestNos.push(modelTestTag);
-        if (!m.modelTestNos.includes(liveExamTag)) m.modelTestNos.push(liveExamTag);
+        m.modelTestNos = m.modelTestNos.filter(t => t !== liveExamTag);
       } else {
         // Remove old modelTestTag / liveExamTag from MCQs no longer selected for this test
         if (m.modelTestNo === modelTestTag) m.modelTestNo = '';
