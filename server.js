@@ -3642,7 +3642,21 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
       (Array.isArray(m.modelTestNos) && m.modelTestNos.some(t => String(t).includes(paddedNum)))
     );
 
-    const finalSelected = pickGroupedQuestions(candidates, targetCount, alreadyAssigned, mcqs);
+    const isUsedInAnyTest = (m) => {
+      if (m.modelTestNo && String(m.modelTestNo).trim() !== '') return true;
+      if (m.liveExamNo && String(m.liveExamNo).trim() !== '') return true;
+      if (Array.isArray(m.modelTestNos) && m.modelTestNos.some(t => t && String(t).trim() !== '')) return true;
+      return false;
+    };
+
+    // Prioritize unused questions so MCQs don't repeat across model tests in the same chapter
+    const unusedCandidates = candidates.filter(m => !isUsedInAnyTest(m));
+    let finalSelected = pickGroupedQuestions(unusedCandidates, targetCount, alreadyAssigned, mcqs);
+
+    // Fallback: if unused questions are fewer than targetCount, fill shortfall from used questions
+    if (finalSelected.length < targetCount) {
+      finalSelected = pickGroupedQuestions(candidates, targetCount, finalSelected, mcqs);
+    }
     const selectedIds = new Set(finalSelected.map(m => String(m._id)));
 
     let updatedCount = 0;
