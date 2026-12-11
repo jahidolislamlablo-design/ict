@@ -3466,10 +3466,10 @@
 
           return chList.some(chapterStr => {
             const ch = String(chapterStr).toLowerCase();
-            if (query.includes('chapter 1') || query === 'chapter 1') return ch.includes('chapter 1') || ch.includes('অধ্যায় ১') || ch.includes('বিশ্ব ও বাংলাদেশ');
-            if (query.includes('chapter 2') || query === 'chapter 2') return ch.includes('chapter 2') || ch.includes('অধ্যায় ২') || ch.includes('কমিউনিকেশন');
-            if (query.includes('১ম')) return ch.includes('সংখ্যা') || ch.includes('number') || ch.includes('১ম');
-            if (query.includes('২য়')) return ch.includes('ডিজিটাল') || ch.includes('digital') || ch.includes('২য়');
+            if (query.includes('chapter 1') || query.includes('১ম অধ্যায়') || query.includes('প্রথম অধ্যায়')) return ch.includes('chapter 1') || ch.includes('অধ্যায় ১') || ch.includes('১ম অধ্যায়') || ch.includes('বিশ্ব ও বাংলাদেশ');
+            if (query.includes('chapter 2') || query.includes('২য় অধ্যায়') || query.includes('দ্বিতীয় অধ্যায়')) return ch.includes('chapter 2') || ch.includes('অধ্যায় ২') || ch.includes('২য় অধ্যায়') || ch.includes('কমিউনিকেশন');
+            if (query.includes('১ম অংশ') || query.includes('সংখ্যা') || (query.includes('chapter 3') && query.includes('১ম'))) return ch.includes('সংখ্যা') || ch.includes('number') || (ch.includes('chapter 3') && ch.includes('১ম'));
+            if (query.includes('২য় অংশ') || query.includes('ডিজিটাল') || (query.includes('chapter 3') && query.includes('২য়'))) return ch.includes('ডিজিটাল') || ch.includes('digital') || (ch.includes('chapter 3') && ch.includes('২য়'));
             if (query.includes('chapter 4') || query === 'chapter 4') return ch.includes('chapter 4') || ch.includes('অধ্যায় ৪') || ch.includes('html');
             if (query.includes('chapter 5') || query === 'chapter 5') return ch.includes('chapter 5') || ch.includes('অধ্যায় ৫') || ch.includes('c program') || ch.includes('প্রোগ্রামিং');
             if (query.includes('chapter 6') || query === 'chapter 6') return ch.includes('chapter 6') || ch.includes('অধ্যায় ৬') || ch.includes('dbms') || ch.includes('ডাটাবেজ');
