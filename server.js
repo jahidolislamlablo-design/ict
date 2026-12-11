@@ -3621,8 +3621,8 @@ async function syncModelTestMCQs(examNo, selectedChapters = [], targetCount = 25
       if (!m.chapter) return false;
       const c = m.chapter;
       return keys.some(k => {
-        if (k === '1') return c.includes('Chapter 1') || c.includes('১ম') || c.includes('তথ্য ও যোগাযোগ');
-        if (k === '2') return c.includes('Chapter 2') || c.includes('২য়') || c.includes('কমিউনিকেশন');
+        if (k === '1') return c.includes('Chapter 1') || c.includes('১ম অধ্যায়') || c.includes('তথ্য ও যোগাযোগ');
+        if (k === '2') return c.includes('Chapter 2') || c.includes('২য় অধ্যায়') || c.includes('কমিউনিকেশন');
         if (k === '3.1') return c.includes('Chapter 3 (১ম') || c.includes('সংখ্যা পদ্ধতি');
         if (k === '3.2') return c.includes('Chapter 3 (২য়') || c.includes('ডিজিটাল ডিভাইস');
         if (k === '4') return c.includes('Chapter 4') || c.includes('৪র্থ') || c.includes('HTML') || c.includes('ওয়েব');
